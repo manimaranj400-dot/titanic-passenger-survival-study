@@ -1,0 +1,1201 @@
+PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked,Title,HasCabin,Deck,FamilySize,IsAlone,FamilyCategory,AgeGroup,FareBand,EmbarkedPort,ClassLabel,SurvivedLabel
+1,0,2,"Mamee, Master. Walter",male,8.2,2,1,PC 83158,47.39,Unknown,C,Master,0,U,4,0,Small (2-4),Child (0-11),High (£25-60),Cherbourg,2nd Class,Did Not Survive
+2,0,1,"Novel, Col. James",male,30.5,0,0,PC 274951,101.85,E51,S,Rare,1,E,1,1,Solo,Adult (30-54),Luxury (£60+),Southampton,1st Class,Did Not Survive
+3,0,2,"Sirayanian, Mr. Harold",male,19.8,1,0,93707,24.12,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+4,1,1,"Rogers, Mrs. Emily",female,30.7,2,2,198208,66.28,Unknown,S,Mrs,0,U,5,0,Large (5+),Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+5,0,2,"Chronopoulos, Mr. Arthur",male,21.2,0,0,CA 51313,21.5,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+6,0,3,"Caldwell, Mr. Joseph",male,38.5,0,3,PC 161722,9.06,Unknown,S,Mr,0,U,4,0,Small (2-4),Adult (30-54),Low (<£10),Southampton,3rd Class,Did Not Survive
+7,0,2,"Icard, Master. Johan",male,12.0,1,1,204081,24.2,Unknown,S,Master,0,U,3,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+8,0,3,"Nasser, Mr. Albert",male,36.0,0,0,SC/Paris 208943,12.39,Unknown,C,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+9,1,2,"Laroche, Mr. John",male,24.3,0,1,175388,20.18,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Survived
+10,0,3,"Kraeff, Mr. Robert",male,34.9,0,0,W./C. 250570,7.09,Unknown,C,Mr,0,U,1,1,Solo,Adult (30-54),Low (<£10),Cherbourg,3rd Class,Did Not Survive
+11,0,3,"Dowdell, Mr. Oscar",male,37.9,0,0,PC 82525,7.82,Unknown,Q,Mr,0,U,1,1,Solo,Adult (30-54),Low (<£10),Queenstown,3rd Class,Did Not Survive
+12,1,1,"Backstrom, Mlle. Helen",female,31.9,1,0,SOTON/OQ 43306,105.56,E120,C,Miss,1,E,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Survived
+13,0,3,"Cumings, Mr. Arthur",male,27.3,0,0,149893,4.5,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+14,1,1,"Braund, Miss. Edith",female,42.9,0,2,S.O./P.P. 65789,89.1,Unknown,S,Miss,0,U,3,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+15,0,3,"Masselmani, Mr. Johan",male,42.3,0,0,288058,9.0,Unknown,Q,Mr,0,U,1,1,Solo,Adult (30-54),Low (<£10),Queenstown,3rd Class,Did Not Survive
+16,0,3,"Arnold-Franchi, Mr. Richard",male,19.9,0,2,SOTON/OQ 51291,15.15,Unknown,S,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+17,0,2,"Rice, Miss. Mary",female,29.7,1,0,S.O./P.P. 96574,35.14,Unknown,S,Miss,0,U,2,0,Small (2-4),Young Adult (18-29),High (£25-60),Southampton,2nd Class,Did Not Survive
+18,0,3,"Bing, Mr. Joseph",male,42.2,1,0,W./C. 350723,11.79,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+19,1,1,"Johnson, Col. Daniel",male,32.8,0,0,SOTON/OQ 125457,116.37,A59,C,Rare,1,A,1,1,Solo,Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Survived
+20,1,1,"Kink, Mrs. Grace",female,39.8,1,0,SC/Paris 122321,166.61,E122,C,Mrs,1,E,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Survived
+21,0,2,"Saundercock, Mr. Charles",male,64.1,1,1,STON/O2. 232077,36.15,Unknown,S,Mr,0,U,3,0,Small (2-4),Senior (55+),High (£25-60),Southampton,2nd Class,Did Not Survive
+22,1,3,"Slocovski, Miss. Emily",female,14.6,1,0,67288,10.42,Unknown,Q,Miss,0,U,2,0,Small (2-4),Teen (12-17),Medium (£10-25),Queenstown,3rd Class,Survived
+23,0,3,"Mamee, Master. Edgar",male,12.0,1,2,242328,20.17,Unknown,S,Master,0,U,4,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+24,1,3,"Bing, Miss. Florence",female,40.7,0,0,133930,15.57,Unknown,S,Miss,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Survived
+25,0,3,"Palsson, Mrs. Helen",female,22.3,0,0,149042,8.7,Unknown,C,Mrs,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Cherbourg,3rd Class,Did Not Survive
+26,1,1,"Staneff, Mrs. Violet",female,51.9,0,2,A/5 124137,93.69,Unknown,C,Mrs,0,U,3,0,Small (2-4),Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Survived
+27,0,2,"Palsson, Mr. John",male,40.3,0,0,S.O./P.P. 288463,24.58,F21,C,Mr,1,F,1,1,Solo,Adult (30-54),Medium (£10-25),Cherbourg,2nd Class,Did Not Survive
+28,1,1,"Spencer, Miss. Marie",female,28.0,0,2,SOTON/OQ 139087,279.91,A21,C,Miss,1,A,3,0,Small (2-4),Young Adult (18-29),Luxury (£60+),Cherbourg,1st Class,Survived
+29,0,3,"Meyer, Master. Robert",male,12.0,3,2,174722,94.99,Unknown,S,Master,0,U,6,0,Large (5+),Teen (12-17),Luxury (£60+),Southampton,3rd Class,Did Not Survive
+30,1,3,"Kraeff, Rev. Thomas",male,36.8,2,0,305170,11.69,Unknown,S,Rare,0,U,3,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Survived
+31,0,3,"Lennon, Miss. Marguerite",female,53.4,0,0,239734,17.12,Unknown,S,Miss,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+32,1,1,"Celotti, Mr. Owen",male,27.8,0,0,W./C. 64309,94.08,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Luxury (£60+),Southampton,1st Class,Survived
+33,0,3,"Moen, Miss. Anna",female,12.0,3,1,386235,14.74,Unknown,S,Miss,0,U,5,0,Large (5+),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+34,1,1,"Wheadon, Mr. John",male,45.2,0,0,A/5 33114,134.16,B68,C,Mr,1,B,1,1,Solo,Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Survived
+35,0,3,"Staneff, Master. Owen",male,12.0,4,2,296046,26.7,F38,S,Master,1,F,7,0,Large (5+),Teen (12-17),High (£25-60),Southampton,3rd Class,Did Not Survive
+36,0,2,"Moran, Mrs. Martha",female,31.2,0,0,PC 359665,21.95,F105,S,Mrs,1,F,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+37,1,3,"Spencer, Master. Albert",male,12.0,0,2,102826,6.83,Unknown,S,Master,0,U,3,0,Small (2-4),Teen (12-17),Low (<£10),Southampton,3rd Class,Survived
+38,1,3,"Woolner, Mr. Walter",male,42.8,0,1,66673,14.46,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Survived
+39,1,1,"Icard, Mr. Martin",male,39.0,2,0,PC 126876,80.52,B103,C,Mr,1,B,3,0,Small (2-4),Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Survived
+40,0,3,"Mamee, Mr. Martin",male,23.3,4,2,S.O./P.P. 183617,12.68,Unknown,S,Mr,0,U,7,0,Large (5+),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+41,1,1,"Meyer, Mr. James",male,29.6,0,0,STON/O2. 238796,103.83,E30,S,Mr,1,E,1,1,Solo,Young Adult (18-29),Luxury (£60+),Southampton,1st Class,Survived
+42,0,3,"West, Mr. Owen",male,27.0,1,1,370110,17.54,Unknown,C,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+43,0,2,"Johnson, Mr. Daniel",male,37.2,1,0,W./C. 75339,28.42,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,2nd Class,Did Not Survive
+44,1,1,"Ostby, Miss. Mabel",female,56.5,0,1,CA 358614,92.05,Unknown,C,Miss,0,U,2,0,Small (2-4),Senior (55+),Luxury (£60+),Cherbourg,1st Class,Survived
+45,0,3,"Ahlin, Mr. Karl",male,15.2,0,0,A/5 120196,14.97,Unknown,S,Mr,0,U,1,1,Solo,Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+46,0,3,"Goodwin, Mr. Robert",male,25.1,0,0,395855,12.56,Unknown,C,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+47,0,2,"Devaney, Mr. Henry",male,35.4,0,0,PC 362738,20.35,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+48,1,1,"Skoog, Miss. Marguerite",female,28.0,0,1,W./C. 311817,177.63,D127,C,Miss,1,D,2,0,Small (2-4),Young Adult (18-29),Luxury (£60+),Cherbourg,1st Class,Survived
+49,1,1,"Andersson, Mrs. Hilda",female,57.3,0,0,S.O./P.P. 253557,68.14,B32,C,Mrs,1,B,1,1,Solo,Senior (55+),Luxury (£60+),Cherbourg,1st Class,Survived
+50,1,1,"Staneff, Mr. Patrick",male,38.7,1,0,SOTON/OQ 387106,94.55,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+51,0,3,"Fynney, Mr. Ernest",male,14.9,4,0,344318,19.21,Unknown,S,Mr,0,U,5,0,Large (5+),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+52,0,3,"Goodwin, Mr. Thomas",male,25.9,1,0,STON/O2. 177619,11.17,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+53,1,3,"Masselmani, Mrs. Bertha",female,37.1,0,0,294484,4.5,Unknown,S,Mrs,0,U,1,1,Solo,Adult (30-54),Low (<£10),Southampton,3rd Class,Survived
+54,0,3,"Dowdell, Mr. William",male,29.6,0,2,209429,17.82,Unknown,S,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+55,0,3,"Rugg, Mr. Frank",male,23.6,0,0,SC/Paris 25217,12.22,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+56,0,3,"Harris, Mr. Edward",male,24.1,0,0,216580,15.08,Unknown,C,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+57,0,3,"Harris, Mrs. Ethel",female,28.9,0,1,PC 248393,5.2,Unknown,Q,Mrs,0,U,2,0,Small (2-4),Young Adult (18-29),Low (<£10),Queenstown,3rd Class,Did Not Survive
+58,0,3,"Rugg, Mr. Alfred",male,31.7,0,0,292810,11.04,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+59,1,3,"Celotti, Miss. Lily",female,21.8,3,1,114522,28.73,Unknown,S,Miss,0,U,5,0,Large (5+),Young Adult (18-29),High (£25-60),Southampton,3rd Class,Survived
+60,0,3,"Vestrom, Miss. Bertha",female,38.1,0,0,STON/O2. 97969,14.48,Unknown,S,Miss,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+61,0,3,"Fynney, Mr. Richard",male,27.0,2,2,A/5 311883,19.37,Unknown,C,Mr,0,U,5,0,Large (5+),Young Adult (18-29),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+62,0,3,"Nasser, Master. Walter",male,12.0,2,1,A/5 368748,7.66,Unknown,S,Master,0,U,4,0,Small (2-4),Teen (12-17),Low (<£10),Southampton,3rd Class,Did Not Survive
+63,1,1,"Lennon, Mr. Oscar",male,38.7,1,0,W./C. 188903,123.63,D126,S,Mr,1,D,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+64,0,1,"Icard, Mr. George",male,36.5,0,0,W./C. 151600,34.8,E124,S,Mr,1,E,1,1,Solo,Adult (30-54),High (£25-60),Southampton,1st Class,Did Not Survive
+65,1,1,"Laroche, Mr. Walter",male,28.1,1,2,SC/Paris 137854,125.02,E98,C,Mr,1,E,4,0,Small (2-4),Young Adult (18-29),Luxury (£60+),Cherbourg,1st Class,Survived
+66,0,3,"Moubarek, Mr. Robert",male,27.0,0,0,A/5 322556,24.83,Unknown,C,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+67,0,3,"Sandstrom, Miss. Grace",female,32.2,0,0,135998,8.73,Unknown,C,Miss,0,U,1,1,Solo,Adult (30-54),Low (<£10),Cherbourg,3rd Class,Did Not Survive
+68,0,3,"Bonnell, Mr. Samuel",male,16.0,0,0,170540,6.44,Unknown,S,Mr,0,U,1,1,Solo,Teen (12-17),Low (<£10),Southampton,3rd Class,Did Not Survive
+69,1,1,"Moen, Mr. Daniel",male,62.0,1,0,A/5 141807,151.64,B81,S,Mr,1,B,2,0,Small (2-4),Senior (55+),Luxury (£60+),Southampton,1st Class,Survived
+70,0,3,"Sloper, Master. Joseph",male,12.5,1,1,SC/Paris 154965,39.3,Unknown,C,Master,0,U,3,0,Small (2-4),Teen (12-17),High (£25-60),Cherbourg,3rd Class,Did Not Survive
+71,0,2,"Saundercock, Master. Joseph",male,12.0,0,1,A/5 129266,13.3,Unknown,Q,Master,0,U,2,0,Small (2-4),Teen (12-17),Medium (£10-25),Queenstown,2nd Class,Did Not Survive
+72,0,1,"Moran, Mr. John",male,38.7,0,2,344427,48.58,Unknown,S,Mr,0,U,3,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,1st Class,Did Not Survive
+73,0,3,"Skoog, Mr. Ernest",male,18.2,0,0,142371,12.06,Unknown,Q,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+74,0,3,"Nasser, Mr. John",male,17.1,0,0,169297,10.71,Unknown,S,Mr,0,U,1,1,Solo,Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+75,0,1,"Sheerlinck, Mr. Frank",male,47.1,0,0,SC/Paris 165898,30.97,Unknown,C,Mr,0,U,1,1,Solo,Adult (30-54),High (£25-60),Cherbourg,1st Class,Did Not Survive
+76,1,2,"Carrau, Miss. Emily",female,28.7,0,0,PC 337950,22.68,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Survived
+77,1,3,"Nasser, Mrs. Helen",female,28.9,1,3,321328,11.83,Unknown,S,Mrs,0,U,5,0,Large (5+),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+78,0,3,"Icard, Miss. Marguerite",female,26.3,0,1,337710,9.76,Unknown,S,Miss,0,U,2,0,Small (2-4),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+79,1,1,"Todoroff, Miss. Anna",female,28.0,1,0,41267,55.65,C74,S,Miss,1,C,2,0,Small (2-4),Young Adult (18-29),High (£25-60),Southampton,1st Class,Survived
+80,1,2,"Ostby, Master. Harold",male,12.0,1,1,S.O./P.P. 293105,23.15,Unknown,S,Master,0,U,3,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,2nd Class,Survived
+81,1,1,"Laroche, Mrs. Edith",female,39.8,1,0,PC 363526,25.22,Unknown,C,Mrs,0,U,2,0,Small (2-4),Adult (30-54),High (£25-60),Cherbourg,1st Class,Survived
+82,1,1,"Chaffee, Mr. Harold",male,38.7,1,1,256677,375.77,D72,C,Mr,1,D,3,0,Small (2-4),Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Survived
+83,1,2,"Moubarek, Mr. Henry",male,30.8,1,1,CA 184749,34.1,Unknown,S,Mr,0,U,3,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,2nd Class,Survived
+84,1,1,"Nye, Mlle. Mabel",female,34.2,1,0,S.O./P.P. 29239,51.55,C65,C,Miss,1,C,2,0,Small (2-4),Adult (30-54),High (£25-60),Cherbourg,1st Class,Survived
+85,0,3,"Kink, Mr. Owen",male,30.2,0,0,226660,20.56,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+86,0,3,"Goodwin, Mr. John",male,27.0,0,0,161010,11.92,Unknown,Q,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+87,1,3,"McDermott, Miss. Grace",female,15.6,0,0,299538,6.83,Unknown,Q,Miss,0,U,1,1,Solo,Teen (12-17),Low (<£10),Queenstown,3rd Class,Survived
+88,0,3,"Hewlett, Mr. George",male,13.1,4,2,276795,22.51,Unknown,Q,Mr,0,U,7,0,Large (5+),Teen (12-17),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+89,0,3,"Icard, Mr. George",male,27.0,1,0,276464,5.58,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+90,0,3,"Rugg, Miss. Sarah",female,12.0,2,2,158289,6.47,Unknown,Q,Miss,0,U,5,0,Large (5+),Teen (12-17),Low (<£10),Queenstown,3rd Class,Did Not Survive
+91,0,1,"Masselmani, Master. Hugh",male,6.3,4,1,S.O./P.P. 263934,98.35,E140,S,Master,1,E,6,0,Large (5+),Child (0-11),Luxury (£60+),Southampton,1st Class,Did Not Survive
+92,0,1,"Spencer, Mr. Anders",male,34.2,0,2,176816,52.99,D99,C,Mr,1,D,3,0,Small (2-4),Adult (30-54),High (£25-60),Cherbourg,1st Class,Did Not Survive
+93,0,1,"Masselmani, Mr. Peter",male,40.8,0,0,SOTON/OQ 184060,74.67,Unknown,C,Mr,0,U,1,1,Solo,Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Did Not Survive
+94,0,3,"Icard, Mr. Owen",male,22.1,0,0,353293,4.5,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+95,0,1,"Ilett, Mr. Karl",male,38.7,1,0,W./C. 289771,45.25,C125,S,Mr,1,C,2,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,1st Class,Did Not Survive
+96,1,1,"Backstrom, Mlle. Mabel",female,2.9,2,1,342266,91.36,A114,S,Miss,1,A,4,0,Small (2-4),Child (0-11),Luxury (£60+),Southampton,1st Class,Survived
+97,1,1,"Laroche, Miss. Elisabeth",female,3.1,2,2,STON/O2. 235803,50.97,E106,S,Miss,1,E,5,0,Large (5+),Child (0-11),High (£25-60),Southampton,1st Class,Survived
+98,0,3,"Sandstrom, Mr. Anders",male,32.4,0,0,SOTON/OQ 85034,5.97,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Low (<£10),Southampton,3rd Class,Did Not Survive
+99,0,2,"Harris, Mr. Samuel",male,22.7,0,0,48724,13.14,Unknown,C,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Cherbourg,2nd Class,Did Not Survive
+100,0,3,"Novel, Master. Alfred",male,12.0,1,2,168398,17.07,Unknown,S,Master,0,U,4,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+101,0,3,"Caldwell, Mr. Martin",male,26.6,0,0,164785,4.86,G102,S,Mr,1,G,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+102,0,3,"McCarthy, Mr. Peter",male,27.0,4,0,130648,10.93,Unknown,S,Mr,0,U,5,0,Large (5+),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+103,0,1,"Chaffee, Mr. Edward",male,40.8,0,0,W./C. 30668,46.04,D9,S,Mr,1,D,1,1,Solo,Adult (30-54),High (£25-60),Southampton,1st Class,Did Not Survive
+104,1,1,"Nicola-Yarred, Mr. Patrick",male,41.6,0,0,292805,112.16,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+105,0,3,"Beesley, Mr. Alfred",male,31.5,0,0,164739,5.57,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Low (<£10),Southampton,3rd Class,Did Not Survive
+106,1,2,"Vander Planke, Miss. Clara",female,16.6,0,0,CA 302192,22.36,Unknown,S,Miss,0,U,1,1,Solo,Teen (12-17),Medium (£10-25),Southampton,2nd Class,Survived
+107,0,3,"Icard, Miss. Julia",female,18.2,0,0,316477,7.64,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+108,1,1,"Skoog, Countess. Laina",female,37.5,1,0,STON/O2. 329858,198.42,A119,S,Rare,1,A,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+109,0,3,"Williams, Mr. James",male,27.0,0,0,SC/Paris 70880,13.86,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+110,1,1,"Andreasson, Miss. Louise",female,43.4,1,0,CA 353367,101.24,D105,S,Miss,1,D,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+111,1,2,"O'Dwyer, Mrs. Elsie",female,35.6,0,0,PC 200151,12.3,F95,S,Mrs,1,F,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Survived
+112,0,3,"Faunthorpe, Mr. Harold",male,27.0,2,1,SC/Paris 58063,9.27,Unknown,Q,Mr,0,U,4,0,Small (2-4),Young Adult (18-29),Low (<£10),Queenstown,3rd Class,Did Not Survive
+113,1,1,"Devaney, Master. Walter",male,2.9,0,1,306001,49.68,E54,C,Master,1,E,2,0,Small (2-4),Child (0-11),High (£25-60),Cherbourg,1st Class,Survived
+114,0,2,"Vander Planke, Mr. Owen",male,31.6,1,0,78153,23.12,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+115,1,1,"Rice, Mrs. Florence",female,46.3,0,1,PC 318728,137.55,B68,C,Mrs,1,B,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Survived
+116,0,2,"Johnson, Mr. Ernest",male,20.6,0,1,STON/O2. 279084,10.64,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+117,1,1,"Christmann, Miss. Catherine",female,49.3,0,0,261124,20.67,Unknown,S,Miss,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,1st Class,Survived
+118,0,3,"Goodwin, Miss. Marguerite",female,33.5,0,0,44436,22.69,Unknown,C,Miss,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+119,0,3,"Nosworthy, Mr. Samuel",male,45.0,0,0,61998,8.39,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Low (<£10),Southampton,3rd Class,Did Not Survive
+120,0,3,"Moen, Mr. Robert",male,27.0,3,4,226957,19.68,Unknown,Q,Mr,0,U,8,0,Large (5+),Young Adult (18-29),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+121,1,1,"Novel, Lady. Rose",female,37.2,0,0,370092,318.66,Unknown,C,Rare,0,U,1,1,Solo,Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Survived
+122,0,3,"Saundercock, Mr. Johan",male,27.2,0,2,317476,8.87,Unknown,S,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+123,0,2,"Andreasson, Mr. Oscar",male,31.2,0,0,160800,18.48,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+124,0,1,"Christmann, Mr. Ernest",male,22.9,0,0,S.O./P.P. 202707,163.39,C58,C,Mr,1,C,1,1,Solo,Young Adult (18-29),Luxury (£60+),Cherbourg,1st Class,Did Not Survive
+125,0,3,"Ilett, Master. William",male,12.0,3,2,354893,20.14,Unknown,S,Master,0,U,6,0,Large (5+),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+126,1,3,"Turpin, Mrs. Sarah",female,33.9,1,0,306915,9.94,Unknown,S,Mrs,0,U,2,0,Small (2-4),Adult (30-54),Low (<£10),Southampton,3rd Class,Survived
+127,0,3,"Bonnell, Mr. Robert",male,27.0,1,1,92527,18.79,Unknown,S,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+128,0,3,"Sandstrom, Master. John",male,12.0,1,2,SOTON/OQ 36089,16.08,Unknown,S,Master,0,U,4,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+129,0,3,"Goodwin, Mr. Victor",male,20.3,0,0,69673,7.91,Unknown,Q,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Queenstown,3rd Class,Did Not Survive
+130,0,3,"Hood, Mr. Richard",male,20.3,0,0,SOTON/OQ 38721,12.37,F55,S,Mr,1,F,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+131,0,1,"Hewlett, Mr. Owen",male,30.5,0,0,209338,96.99,B129,S,Mr,1,B,1,1,Solo,Adult (30-54),Luxury (£60+),Southampton,1st Class,Did Not Survive
+132,0,3,"Faunthorpe, Mr. James",male,20.2,0,0,50822,17.37,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+133,0,2,"Rugg, Mr. Samuel",male,47.5,0,0,180272,30.19,Unknown,C,Mr,0,U,1,1,Solo,Adult (30-54),High (£25-60),Cherbourg,2nd Class,Did Not Survive
+134,0,2,"Arnold-Franchi, Mr. Henry",male,32.9,0,1,137567,13.21,Unknown,Q,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Queenstown,2nd Class,Did Not Survive
+135,1,2,"Rogers, Mrs. Clara",female,26.7,0,2,50044,26.97,Unknown,C,Mrs,0,U,3,0,Small (2-4),Young Adult (18-29),High (£25-60),Cherbourg,2nd Class,Survived
+136,0,3,"Lennon, Mr. Martin",male,27.0,0,0,87432,8.44,Unknown,C,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Cherbourg,3rd Class,Did Not Survive
+137,1,1,"Celotti, Mrs. Marguerite",female,37.3,0,0,W./C. 269059,52.84,E115,C,Mrs,1,E,1,1,Solo,Adult (30-54),High (£25-60),Cherbourg,1st Class,Survived
+138,0,3,"Ilett, Mr. Patrick",male,32.1,0,0,89145,31.9,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),High (£25-60),Southampton,3rd Class,Did Not Survive
+139,1,2,"Waelens, Mr. John",male,23.1,1,0,172743,16.72,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Survived
+140,0,3,"Slocovski, Mr. Henry",male,20.3,0,0,252594,7.07,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+141,1,2,"Caldwell, Master. Joseph",male,1.3,1,1,STON/O2. 327197,45.52,Unknown,S,Master,0,U,3,0,Small (2-4),Child (0-11),High (£25-60),Southampton,2nd Class,Survived
+142,1,3,"Rogers, Miss. Elizabeth",female,42.3,0,2,PC 380997,12.37,Unknown,S,Miss,0,U,3,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Survived
+143,0,3,"Panula, Mr. Samuel",male,27.0,0,1,365937,10.53,Unknown,Q,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+144,0,3,"Saundercock, Master. Anders",male,6.0,2,1,W./C. 325988,18.84,Unknown,S,Master,0,U,4,0,Small (2-4),Child (0-11),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+145,0,3,"Lennon, Mr. Richard",male,39.0,1,0,215498,9.37,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Low (<£10),Southampton,3rd Class,Did Not Survive
+146,1,1,"Slocovski, Countess. Sarah",female,41.0,0,1,348703,122.05,E93,S,Rare,1,E,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+147,1,2,"Rogers, Miss. Violet",female,17.6,0,1,91235,36.44,D130,Q,Miss,1,D,2,0,Small (2-4),Teen (12-17),High (£25-60),Queenstown,2nd Class,Survived
+148,0,3,"Allen, Mr. Daniel",male,46.9,0,0,323129,10.93,Unknown,Q,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+149,0,3,"Beesley, Master. Hugh",male,12.0,0,2,STON/O2. 364608,7.92,Unknown,C,Master,0,U,3,0,Small (2-4),Teen (12-17),Low (<£10),Cherbourg,3rd Class,Did Not Survive
+150,0,3,"Sirayanian, Mr. Frank",male,24.6,0,0,SC/Paris 111720,12.41,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+151,0,2,"Cann, Mr. Anders",male,28.6,0,0,CA 94965,16.72,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+152,0,3,"Slocovski, Miss. Jane",female,28.3,0,0,63786,15.35,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+153,0,3,"Fynney, Mrs. Ellen",female,40.1,1,0,239361,12.98,Unknown,C,Mrs,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+154,1,1,"Futrelle, Major. Victor",male,30.2,2,0,PC 212462,72.91,Unknown,S,Rare,0,U,3,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+155,1,3,"Celotti, Miss. Sarah",female,21.8,0,4,A/5 257702,14.61,Unknown,S,Miss,0,U,5,0,Large (5+),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+156,0,3,"Braund, Rev. Henry",male,38.4,1,0,297731,13.3,Unknown,S,Rare,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+157,0,2,"Spencer, Mr. Richard",male,32.9,0,0,PC 230109,50.81,Unknown,C,Mr,0,U,1,1,Solo,Adult (30-54),High (£25-60),Cherbourg,2nd Class,Did Not Survive
+158,1,3,"Nye, Miss. Laina",female,29.0,3,0,386724,8.73,Unknown,S,Miss,0,U,4,0,Small (2-4),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Survived
+159,0,3,"Rugg, Mr. Frederick",male,45.1,0,4,STON/O2. 45483,18.09,Unknown,S,Mr,0,U,5,0,Large (5+),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+160,1,3,"Heikkinen, Mr. Anders",male,27.0,0,0,CA 205717,11.9,Unknown,Q,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Queenstown,3rd Class,Survived
+161,0,2,"Christmann, Mr. Charles",male,38.4,0,0,STON/O2. 79945,9.93,F87,S,Mr,1,F,1,1,Solo,Adult (30-54),Low (<£10),Southampton,2nd Class,Did Not Survive
+162,0,2,"Harris, Miss. Jane",female,50.8,0,0,43082,14.21,Unknown,S,Miss,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+163,1,3,"Emir, Mrs. Lily",female,43.9,2,0,CA 294704,7.73,Unknown,S,Mrs,0,U,3,0,Small (2-4),Adult (30-54),Low (<£10),Southampton,3rd Class,Survived
+164,0,2,"McCarthy, Master. Daniel",male,12.0,2,2,A/5 75260,34.15,Unknown,S,Master,0,U,5,0,Large (5+),Teen (12-17),High (£25-60),Southampton,2nd Class,Did Not Survive
+165,0,3,"Harper, Mr. Daniel",male,30.0,3,0,270845,9.64,Unknown,S,Mr,0,U,4,0,Small (2-4),Adult (30-54),Low (<£10),Southampton,3rd Class,Did Not Survive
+166,1,2,"Novel, Miss. Elizabeth",female,16.5,0,0,295985,24.87,Unknown,S,Miss,0,U,1,1,Solo,Teen (12-17),Medium (£10-25),Southampton,2nd Class,Survived
+167,1,1,"Sirayanian, Miss. Hilda",female,15.5,1,0,SC/Paris 194311,207.34,C112,S,Miss,1,C,2,0,Small (2-4),Teen (12-17),Luxury (£60+),Southampton,1st Class,Survived
+168,1,2,"Nasser, Mr. Karl",male,17.1,0,1,W./C. 93879,27.23,Unknown,C,Mr,0,U,2,0,Small (2-4),Teen (12-17),High (£25-60),Cherbourg,2nd Class,Survived
+169,0,3,"Allen, Mr. Edward",male,26.9,2,0,202061,27.92,Unknown,C,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),High (£25-60),Cherbourg,3rd Class,Did Not Survive
+170,1,3,"Sirayanian, Miss. Julia",female,21.5,0,1,310900,26.63,Unknown,S,Miss,0,U,2,0,Small (2-4),Young Adult (18-29),High (£25-60),Southampton,3rd Class,Survived
+171,1,1,"Vestrom, Mlle. Laina",female,26.2,0,0,S.O./P.P. 212892,110.06,Unknown,C,Miss,0,U,1,1,Solo,Young Adult (18-29),Luxury (£60+),Cherbourg,1st Class,Survived
+172,1,1,"O'Dwyer, Mr. Samuel",male,44.4,1,0,PC 74297,29.13,A116,S,Mr,1,A,2,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,1st Class,Survived
+173,0,3,"Dean, Master. Patrick",male,12.0,0,2,382003,16.54,Unknown,Q,Master,0,U,3,0,Small (2-4),Teen (12-17),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+174,0,3,"Ford, Mr. Frederick",male,38.7,0,0,73628,6.39,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Low (<£10),Southampton,3rd Class,Did Not Survive
+175,1,2,"Arnold-Franchi, Miss. Julia",female,20.2,0,0,S.O./P.P. 78037,24.2,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Survived
+176,0,3,"Stewart, Mr. Victor",male,26.5,0,0,48666,9.33,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+177,1,1,"Jenkin, Mrs. Martha",female,62.5,2,0,S.O./P.P. 345436,44.28,B111,S,Mrs,1,B,3,0,Small (2-4),Senior (55+),High (£25-60),Southampton,1st Class,Survived
+178,0,3,"Jenkin, Mr. George",male,26.2,0,0,PC 191415,13.87,Unknown,C,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+179,1,3,"Emir, Miss. Ellen",female,7.0,0,2,S.O./P.P. 58983,12.14,Unknown,S,Miss,0,U,3,0,Small (2-4),Child (0-11),Medium (£10-25),Southampton,3rd Class,Survived
+180,0,3,"Christmann, Mr. Daniel",male,15.6,0,2,24875,16.34,Unknown,S,Mr,0,U,3,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+181,0,2,"Fortune, Mr. Victor",male,35.0,1,0,271115,21.42,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+182,0,2,"Glynn, Mr. Karl",male,33.4,1,0,371031,24.87,E107,C,Mr,1,E,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Cherbourg,2nd Class,Did Not Survive
+183,1,1,"Kraeff, Lady. Rose",female,38.4,1,1,CA 78559,100.15,E28,C,Rare,1,E,3,0,Small (2-4),Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Survived
+184,0,3,"Glynn, Mr. George",male,25.3,0,0,CA 332635,12.34,Unknown,C,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+185,1,1,"Caldwell, Mr. Patrick",male,38.8,2,0,S.O./P.P. 254745,106.95,C128,S,Mr,1,C,3,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+186,0,2,"Spencer, Mr. Robert",male,13.5,2,2,36497,25.3,Unknown,S,Mr,0,U,5,0,Large (5+),Teen (12-17),High (£25-60),Southampton,2nd Class,Did Not Survive
+187,1,1,"Cann, Mr. Owen",male,38.7,3,0,A/5 391423,58.18,D94,Q,Mr,1,D,4,0,Small (2-4),Adult (30-54),High (£25-60),Queenstown,1st Class,Survived
+188,0,3,"Arnold-Franchi, Mrs. Mabel",female,27.2,1,0,298283,6.02,Unknown,S,Mrs,0,U,2,0,Small (2-4),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+189,0,3,"Saundercock, Master. Karl",male,12.0,1,1,STON/O2. 302464,18.3,Unknown,S,Master,0,U,3,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+190,1,3,"Crease, Miss. Lily",female,21.8,0,0,STON/O2. 258378,12.51,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+191,0,3,"Carrau, Mr. Patrick",male,27.0,0,0,397616,9.76,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+192,0,1,"Moubarek, Rev. Richard",male,31.7,1,0,STON/O2. 363268,42.53,D79,S,Rare,1,D,2,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,1st Class,Did Not Survive
+193,0,3,"Futrelle, Mr. Ernest",male,17.0,1,0,313287,12.07,Unknown,C,Mr,0,U,2,0,Small (2-4),Teen (12-17),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+194,1,1,"Backstrom, Mr. Anders",male,68.6,1,1,310191,70.86,Unknown,C,Mr,0,U,3,0,Small (2-4),Senior (55+),Luxury (£60+),Cherbourg,1st Class,Survived
+195,1,1,"Masselmani, Mlle. Louise",female,28.0,0,0,S.O./P.P. 330590,42.82,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),High (£25-60),Southampton,1st Class,Survived
+196,1,1,"Williams, Master. Robert",male,6.3,2,1,S.O./P.P. 180419,48.84,Unknown,S,Master,0,U,4,0,Small (2-4),Child (0-11),High (£25-60),Southampton,1st Class,Survived
+197,1,1,"Icard, Lady. Sarah",female,54.4,0,0,SOTON/OQ 263849,40.31,B72,S,Rare,1,B,1,1,Solo,Adult (30-54),High (£25-60),Southampton,1st Class,Survived
+198,1,2,"Ahlin, Miss. Mabel",female,47.5,0,0,SC/Paris 176220,29.53,Unknown,S,Miss,0,U,1,1,Solo,Adult (30-54),High (£25-60),Southampton,2nd Class,Survived
+199,0,3,"Cann, Mr. Arthur",male,27.0,0,3,216848,25.53,Unknown,C,Mr,0,U,4,0,Small (2-4),Young Adult (18-29),High (£25-60),Cherbourg,3rd Class,Did Not Survive
+200,0,3,"Cann, Mr. Henry",male,32.4,0,2,144450,5.95,Unknown,S,Mr,0,U,3,0,Small (2-4),Adult (30-54),Low (<£10),Southampton,3rd Class,Did Not Survive
+201,0,3,"Staneff, Master. Harold",male,12.0,1,1,SOTON/OQ 398440,5.83,Unknown,Q,Master,0,U,3,0,Small (2-4),Teen (12-17),Low (<£10),Queenstown,3rd Class,Did Not Survive
+202,0,3,"Ford, Mr. Frank",male,27.0,1,2,386102,20.19,Unknown,Q,Mr,0,U,4,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+203,1,3,"Fynney, Miss. Louise",female,21.8,0,0,259403,12.86,Unknown,C,Miss,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Cherbourg,3rd Class,Survived
+204,0,3,"Slocovski, Mr. John",male,24.2,0,0,SOTON/OQ 131750,37.79,Unknown,C,Mr,0,U,1,1,Solo,Young Adult (18-29),High (£25-60),Cherbourg,3rd Class,Did Not Survive
+205,0,3,"McGowan, Mr. Victor",male,27.0,0,0,218139,7.92,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+206,0,3,"Nicola-Yarred, Rev. James",male,34.7,0,0,66256,11.79,Unknown,S,Rare,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+207,0,3,"Hood, Master. Peter",male,12.0,1,1,80359,6.77,Unknown,S,Master,0,U,3,0,Small (2-4),Teen (12-17),Low (<£10),Southampton,3rd Class,Did Not Survive
+208,1,1,"Fynney, Miss. Nora",female,22.3,1,2,396199,53.71,C50,S,Miss,1,C,4,0,Small (2-4),Young Adult (18-29),High (£25-60),Southampton,1st Class,Survived
+209,0,3,"Novel, Mr. Patrick",male,29.3,0,0,106878,11.38,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+210,0,3,"Harper, Master. Walter",male,1.2,2,2,149981,26.73,Unknown,S,Master,0,U,5,0,Large (5+),Child (0-11),High (£25-60),Southampton,3rd Class,Did Not Survive
+211,0,3,"Celotti, Master. Johan",male,3.3,3,2,42571,32.9,Unknown,C,Master,0,U,6,0,Large (5+),Child (0-11),High (£25-60),Cherbourg,3rd Class,Did Not Survive
+212,1,3,"Turpin, Miss. Margaret",female,21.8,0,0,202698,13.01,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+213,0,3,"McDermott, Miss. Julia",female,12.0,4,2,256849,11.75,Unknown,Q,Miss,0,U,7,0,Large (5+),Teen (12-17),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+214,0,2,"Dean, Mr. Henry",male,33.3,0,0,S.O./P.P. 378976,21.17,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+215,1,1,"Crease, Miss. Alice",female,21.3,1,0,96264,23.66,E114,S,Miss,1,E,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,1st Class,Survived
+216,1,3,"Bonnell, Miss. Elsie",female,22.8,1,0,279089,12.88,Unknown,S,Miss,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+217,1,3,"Turpin, Mr. William",male,27.0,1,1,124243,15.53,Unknown,S,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+218,0,3,"Palsson, Master. Thomas",male,1.2,0,1,257501,6.64,F47,Q,Master,1,F,2,0,Small (2-4),Child (0-11),Low (<£10),Queenstown,3rd Class,Did Not Survive
+219,0,3,"Slocovski, Mr. Victor",male,36.3,0,1,245162,8.39,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Low (<£10),Southampton,3rd Class,Did Not Survive
+220,1,1,"Christmann, Miss. Mary",female,12.0,1,2,STON/O2. 72197,144.06,E101,S,Miss,1,E,4,0,Small (2-4),Teen (12-17),Luxury (£60+),Southampton,1st Class,Survived
+221,0,3,"Braund, Master. William",male,12.0,2,2,252747,8.83,Unknown,S,Master,0,U,5,0,Large (5+),Teen (12-17),Low (<£10),Southampton,3rd Class,Did Not Survive
+222,0,1,"Glynn, Mr. Edgar",male,44.6,0,0,26891,62.14,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Luxury (£60+),Southampton,1st Class,Did Not Survive
+223,0,3,"Heikkinen, Master. Walter",male,12.8,3,2,321397,14.22,G13,S,Master,1,G,6,0,Large (5+),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+224,1,3,"Bing, Miss. Bertha",female,12.1,0,2,83471,19.53,Unknown,S,Miss,0,U,3,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Survived
+225,0,3,"Kraeff, Mr. Patrick",male,32.8,0,0,356141,19.47,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+226,1,1,"Waelens, Mlle. Ethel",female,28.8,0,0,S.O./P.P. 269848,51.08,C98,C,Miss,1,C,1,1,Solo,Young Adult (18-29),High (£25-60),Cherbourg,1st Class,Survived
+227,1,1,"Masselmani, Mrs. Catherine",female,33.9,3,0,S.O./P.P. 258260,44.6,B77,C,Mrs,1,B,4,0,Small (2-4),Adult (30-54),High (£25-60),Cherbourg,1st Class,Survived
+228,1,3,"Palsson, Miss. Louise",female,28.8,1,0,80303,6.15,Unknown,S,Miss,0,U,2,0,Small (2-4),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Survived
+229,1,2,"Sirayanian, Miss. Julia",female,28.7,2,2,PC 37020,25.51,Unknown,S,Miss,0,U,5,0,Large (5+),Young Adult (18-29),High (£25-60),Southampton,2nd Class,Survived
+230,0,3,"Asplund, Mr. Robert",male,26.6,0,1,184569,11.75,Unknown,C,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+231,0,3,"Hewlett, Miss. Jane",female,18.9,0,0,217949,11.43,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+232,0,3,"Chronopoulos, Mr. Martin",male,27.0,0,4,SC/Paris 254320,7.45,Unknown,Q,Mr,0,U,5,0,Large (5+),Young Adult (18-29),Low (<£10),Queenstown,3rd Class,Did Not Survive
+233,1,1,"Fortune, Mr. Johan",male,34.4,0,0,PC 398629,39.76,C107,S,Mr,1,C,1,1,Solo,Adult (30-54),High (£25-60),Southampton,1st Class,Survived
+234,0,3,"Moutal, Miss. Grace",female,28.9,0,0,369056,10.06,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+235,0,3,"Moubarek, Master. Edgar",male,12.0,0,2,STON/O2. 98743,9.65,Unknown,S,Master,0,U,3,0,Small (2-4),Teen (12-17),Low (<£10),Southampton,3rd Class,Did Not Survive
+236,0,3,"Slocovski, Miss. Elisabeth",female,12.0,2,1,48970,14.51,Unknown,S,Miss,0,U,4,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+237,0,1,"Backstrom, Col. Frank",male,37.2,0,0,124672,64.31,C16,C,Rare,1,C,1,1,Solo,Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Did Not Survive
+238,0,3,"Stewart, Rev. Peter",male,34.7,0,0,225659,14.52,G71,S,Rare,1,G,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+239,1,3,"Chaffee, Miss. Hilda",female,33.3,2,0,66107,6.04,Unknown,S,Miss,0,U,3,0,Small (2-4),Adult (30-54),Low (<£10),Southampton,3rd Class,Survived
+240,1,3,"Wheadon, Miss. Martha",female,21.8,1,2,STON/O2. 222875,12.91,Unknown,S,Miss,0,U,4,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+241,1,3,"Sandstrom, Mr. James",male,30.3,2,1,S.O./P.P. 259563,19.19,Unknown,S,Mr,0,U,4,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Survived
+242,1,1,"West, Miss. Sarah",female,32.5,0,0,S.O./P.P. 32309,27.21,E122,C,Miss,1,E,1,1,Solo,Adult (30-54),High (£25-60),Cherbourg,1st Class,Survived
+243,0,2,"Mamee, Mr. James",male,40.3,0,1,STON/O2. 18209,29.22,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,2nd Class,Did Not Survive
+244,1,1,"Faunthorpe, Mr. Thomas",male,41.0,0,1,SOTON/OQ 214030,74.56,E85,S,Mr,1,E,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+245,0,3,"Coxon, Mr. Henry",male,25.6,0,0,38152,14.07,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+246,0,2,"Carrau, Miss. Marie",female,66.1,0,0,STON/O2. 25532,20.23,Unknown,S,Miss,0,U,1,1,Solo,Senior (55+),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+247,0,3,"Moen, Master. Anders",male,12.0,2,1,366355,12.71,Unknown,S,Master,0,U,4,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+248,0,3,"Glynn, Master. Thomas",male,12.0,2,2,209229,12.14,Unknown,Q,Master,0,U,5,0,Large (5+),Teen (12-17),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+249,0,2,"Andersson, Rev. Henry",male,31.3,0,0,A/5 243169,8.45,Unknown,S,Rare,0,U,1,1,Solo,Adult (30-54),Low (<£10),Southampton,2nd Class,Did Not Survive
+250,1,2,"Sirayanian, Miss. Louise",female,13.1,2,1,195553,20.25,Unknown,S,Miss,0,U,4,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,2nd Class,Survived
+251,0,2,"Cumings, Mr. Samuel",male,66.7,0,0,390026,26.28,Unknown,C,Mr,0,U,1,1,Solo,Senior (55+),High (£25-60),Cherbourg,2nd Class,Did Not Survive
+252,0,3,"Beesley, Master. Anders",male,12.0,2,2,A/5 167879,8.35,Unknown,S,Master,0,U,5,0,Large (5+),Teen (12-17),Low (<£10),Southampton,3rd Class,Did Not Survive
+253,1,2,"Ahlin, Miss. Jane",female,12.0,2,2,STON/O2. 141963,28.58,Unknown,C,Miss,0,U,5,0,Large (5+),Teen (12-17),High (£25-60),Cherbourg,2nd Class,Survived
+254,0,3,"Icard, Mr. Charles",male,17.7,0,0,CA 184177,20.79,Unknown,S,Mr,0,U,1,1,Solo,Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+255,1,1,"West, Mr. Edward",male,31.0,0,2,PC 261139,160.2,D82,S,Mr,1,D,3,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+256,0,1,"Caldwell, Mr. Walter",male,38.7,4,2,CA 201373,162.09,E52,C,Mr,1,E,7,0,Large (5+),Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Did Not Survive
+257,0,1,"Moen, Mr. William",male,27.4,0,0,PC 239876,299.86,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Luxury (£60+),Southampton,1st Class,Did Not Survive
+258,1,3,"Woolner, Mrs. Violet",female,34.1,1,0,A/5 355329,7.68,Unknown,S,Mrs,0,U,2,0,Small (2-4),Adult (30-54),Low (<£10),Southampton,3rd Class,Survived
+259,0,3,"Sheerlinck, Master. Ernest",male,12.0,3,2,290162,7.34,Unknown,S,Master,0,U,6,0,Large (5+),Teen (12-17),Low (<£10),Southampton,3rd Class,Did Not Survive
+260,0,3,"Arnold-Franchi, Mr. Henry",male,27.0,1,0,W./C. 196126,7.61,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+261,0,1,"Slocovski, Mr. Karl",male,31.9,0,0,CA 65545,74.4,C57,C,Mr,1,C,1,1,Solo,Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Did Not Survive
+262,0,3,"Caldwell, Master. Frank",male,12.0,1,2,215066,13.97,Unknown,S,Master,0,U,4,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+263,0,1,"Futrelle, Mr. Ernest",male,38.7,2,0,70853,41.6,Unknown,S,Mr,0,U,3,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,1st Class,Did Not Survive
+264,1,3,"Fortune, Mr. Ernest",male,20.9,3,0,SC/Paris 177200,7.13,Unknown,S,Mr,0,U,4,0,Small (2-4),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Survived
+265,0,2,"Rogers, Master. Charles",male,2.1,2,2,W./C. 96168,34.97,Unknown,S,Master,0,U,5,0,Large (5+),Child (0-11),High (£25-60),Southampton,2nd Class,Did Not Survive
+266,0,2,"Devaney, Mr. Oscar",male,19.2,0,0,PC 222361,8.74,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,2nd Class,Did Not Survive
+267,0,3,"Carrau, Mr. Joseph",male,50.5,0,0,12333,25.31,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),High (£25-60),Southampton,3rd Class,Did Not Survive
+268,0,3,"Johnson, Mr. Charles",male,27.0,0,0,201780,12.94,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+269,1,3,"Hood, Miss. Rose",female,29.0,0,1,317759,8.15,Unknown,Q,Miss,0,U,2,0,Small (2-4),Young Adult (18-29),Low (<£10),Queenstown,3rd Class,Survived
+270,0,3,"Chaffee, Mr. Richard",male,29.8,0,2,362379,22.94,Unknown,S,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+271,1,2,"Coxon, Miss. Anna",female,21.8,0,0,CA 322698,27.7,E109,S,Miss,1,E,1,1,Solo,Young Adult (18-29),High (£25-60),Southampton,2nd Class,Survived
+272,0,3,"Slocovski, Mr. Frederick",male,31.6,0,3,83555,13.32,Unknown,S,Mr,0,U,4,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+273,0,3,"Cumings, Mr. Peter",male,32.4,0,2,304430,10.92,Unknown,S,Mr,0,U,3,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+274,0,3,"Goodwin, Mr. Peter",male,15.8,0,0,125620,15.46,Unknown,S,Mr,0,U,1,1,Solo,Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+275,0,1,"Icard, Mr. Peter",male,38.7,0,0,150450,109.34,C139,C,Mr,1,C,1,1,Solo,Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Did Not Survive
+276,0,3,"Bing, Miss. Bertha",female,35.0,0,1,W./C. 139777,19.01,Unknown,S,Miss,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+277,0,1,"Bonnell, Mr. Hugh",male,35.7,0,0,PC 120036,41.18,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),High (£25-60),Southampton,1st Class,Did Not Survive
+278,0,3,"Backstrom, Master. Oscar",male,12.0,0,2,118328,16.26,Unknown,Q,Master,0,U,3,0,Small (2-4),Teen (12-17),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+279,1,1,"Sheerlinck, Mr. Albert",male,15.2,0,0,A/5 310278,40.76,E25,S,Mr,1,E,1,1,Solo,Teen (12-17),High (£25-60),Southampton,1st Class,Survived
+280,0,2,"Palsson, Mr. Harold",male,38.4,2,0,377749,38.56,Unknown,S,Mr,0,U,3,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,2nd Class,Did Not Survive
+281,1,1,"Chaffee, Master. Karl",male,6.3,2,2,SC/Paris 84538,133.69,C107,C,Master,1,C,5,0,Large (5+),Child (0-11),Luxury (£60+),Cherbourg,1st Class,Survived
+282,1,2,"Bonnell, Miss. Marie",female,36.2,0,0,A/5 374224,21.52,Unknown,S,Miss,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Survived
+283,0,2,"Braund, Mr. Henry",male,20.4,0,0,SC/Paris 342839,13.56,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+284,1,1,"O'Dwyer, Mlle. Hilda",female,28.0,1,0,A/5 179274,77.74,Unknown,S,Miss,0,U,2,0,Small (2-4),Young Adult (18-29),Luxury (£60+),Southampton,1st Class,Survived
+285,1,2,"Moubarek, Master. Daniel",male,12.0,3,1,W./C. 35380,30.32,F118,S,Master,1,F,5,0,Large (5+),Teen (12-17),High (£25-60),Southampton,2nd Class,Survived
+286,0,2,"Icard, Mr. Owen",male,35.1,0,0,CA 116073,9.39,Unknown,C,Mr,0,U,1,1,Solo,Adult (30-54),Low (<£10),Cherbourg,2nd Class,Did Not Survive
+287,0,3,"Mamee, Mr. Henry",male,37.0,4,1,STON/O2. 358393,18.33,Unknown,S,Mr,0,U,6,0,Large (5+),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+288,1,2,"Uruchurtu, Miss. Hilda",female,38.1,0,0,10569,18.55,Unknown,S,Miss,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Survived
+289,0,2,"Goodwin, Rev. Owen",male,31.3,0,0,STON/O2. 73225,15.61,Unknown,S,Rare,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+290,1,3,"Harper, Miss. Elizabeth",female,2.7,2,2,STON/O2. 202708,30.75,Unknown,C,Miss,0,U,5,0,Large (5+),Child (0-11),High (£25-60),Cherbourg,3rd Class,Survived
+291,1,2,"Williams, Mr. George",male,51.4,1,0,SOTON/OQ 14443,21.44,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Survived
+292,1,1,"Masselmani, Mlle. Louise",female,27.2,0,0,PC 55449,29.53,Unknown,C,Miss,0,U,1,1,Solo,Young Adult (18-29),High (£25-60),Cherbourg,1st Class,Survived
+293,1,1,"Lennon, Miss. Hilda",female,21.9,0,0,139911,99.66,A64,S,Miss,1,A,1,1,Solo,Young Adult (18-29),Luxury (£60+),Southampton,1st Class,Survived
+294,0,3,"Coxon, Mr. William",male,25.4,0,0,168151,9.08,Unknown,Q,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Queenstown,3rd Class,Did Not Survive
+295,1,3,"Slocovski, Miss. Elisabeth",female,44.1,0,1,135483,18.26,Unknown,S,Miss,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Survived
+296,0,3,"Hood, Mr. Owen",male,16.1,0,0,79197,14.18,Unknown,S,Mr,0,U,1,1,Solo,Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+297,1,3,"McGowan, Mr. Ernest",male,33.5,0,0,18750,22.25,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Survived
+298,0,3,"Faunthorpe, Miss. Mabel",female,23.9,3,2,227806,15.29,Unknown,S,Miss,0,U,6,0,Large (5+),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+299,1,1,"Masselmani, Mr. Harold",male,28.8,0,0,PC 91462,79.69,D17,S,Mr,1,D,1,1,Solo,Young Adult (18-29),Luxury (£60+),Southampton,1st Class,Survived
+300,0,3,"Spencer, Mr. John",male,20.7,1,0,70810,10.43,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+301,0,3,"McGowan, Master. Arthur",male,12.0,0,1,377787,11.95,F89,S,Master,1,F,2,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+302,0,2,"Beesley, Mr. Johan",male,32.9,1,0,A/5 394269,16.42,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+303,1,2,"Holverson, Miss. Marguerite",female,12.0,0,2,SOTON/OQ 339007,26.47,E131,S,Miss,1,E,3,0,Small (2-4),Teen (12-17),High (£25-60),Southampton,2nd Class,Survived
+304,1,2,"Panula, Mr. Albert",male,34.3,0,0,310895,18.84,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Survived
+305,1,3,"Cumings, Master. Walter",male,12.0,2,2,STON/O2. 210791,15.85,Unknown,Q,Master,0,U,5,0,Large (5+),Teen (12-17),Medium (£10-25),Queenstown,3rd Class,Survived
+306,0,3,"Celotti, Master. Victor",male,3.1,2,2,PC 228238,15.47,Unknown,S,Master,0,U,5,0,Large (5+),Child (0-11),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+307,0,1,"Hewlett, Mr. John",male,38.7,0,2,220200,113.26,D73,S,Mr,1,D,3,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Did Not Survive
+308,0,3,"Icard, Master. Owen",male,12.0,0,2,A/5 305597,9.09,Unknown,S,Master,0,U,3,0,Small (2-4),Teen (12-17),Low (<£10),Southampton,3rd Class,Did Not Survive
+309,1,2,"Nye, Miss. Alice",female,34.4,1,2,S.O./P.P. 138517,13.71,E7,S,Miss,1,E,4,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Survived
+310,0,3,"Cumings, Rev. Daniel",male,34.7,0,1,396967,21.84,Unknown,S,Rare,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+311,1,2,"Moubarek, Mr. John",male,13.0,4,1,383110,30.04,Unknown,S,Mr,0,U,6,0,Large (5+),Teen (12-17),High (£25-60),Southampton,2nd Class,Survived
+312,1,2,"Woolner, Miss. Julia",female,27.2,0,0,314491,64.58,D101,C,Miss,1,D,1,1,Solo,Young Adult (18-29),Luxury (£60+),Cherbourg,2nd Class,Survived
+313,0,2,"Rice, Mr. Walter",male,42.7,2,1,STON/O2. 216020,27.67,Unknown,C,Mr,0,U,4,0,Small (2-4),Adult (30-54),High (£25-60),Cherbourg,2nd Class,Did Not Survive
+314,1,1,"Nasser, Miss. Alice",female,12.0,1,1,SOTON/OQ 67133,81.41,B116,C,Miss,1,B,3,0,Small (2-4),Teen (12-17),Luxury (£60+),Cherbourg,1st Class,Survived
+315,0,2,"Fortune, Mrs. Elsie",female,31.2,1,0,A/5 72869,27.52,F78,S,Mrs,1,F,2,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,2nd Class,Did Not Survive
+316,1,3,"Laroche, Master. George",male,3.5,1,1,PC 196511,10.44,Unknown,S,Master,0,U,3,0,Small (2-4),Child (0-11),Medium (£10-25),Southampton,3rd Class,Survived
+317,1,1,"McGowan, Mlle. Laina",female,28.4,2,0,S.O./P.P. 298421,80.23,D27,S,Miss,1,D,3,0,Small (2-4),Young Adult (18-29),Luxury (£60+),Southampton,1st Class,Survived
+318,1,1,"Todoroff, Miss. Mary",female,8.2,4,1,CA 205160,205.63,A67,S,Miss,1,A,6,0,Large (5+),Child (0-11),Luxury (£60+),Southampton,1st Class,Survived
+319,1,2,"Emir, Miss. Elsie",female,45.1,1,1,183827,14.93,E13,S,Miss,1,E,3,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Survived
+320,0,3,"Faunthorpe, Master. Peter",male,12.0,2,2,W./C. 233694,20.04,Unknown,S,Master,0,U,5,0,Large (5+),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+321,1,1,"Masselmani, Countess. Lily",female,37.2,0,0,PC 349360,111.37,D123,S,Rare,1,D,1,1,Solo,Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+322,0,3,"Emir, Miss. Grace",female,21.8,4,2,20239,24.22,Unknown,S,Miss,0,U,7,0,Large (5+),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+323,1,3,"Moubarek, Mr. Martin",male,24.3,2,0,213623,7.25,Unknown,S,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Survived
+324,0,3,"Mamee, Master. John",male,7.9,2,2,257298,26.84,Unknown,C,Master,0,U,5,0,Large (5+),Child (0-11),High (£25-60),Cherbourg,3rd Class,Did Not Survive
+325,0,2,"Saundercock, Mr. Walter",male,39.2,0,0,A/5 289807,10.41,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+326,0,3,"Todoroff, Mrs. Sofia",female,31.3,0,0,101075,16.22,Unknown,C,Mrs,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+327,0,1,"Waelens, Master. William",male,12.0,0,2,STON/O2. 307612,190.25,E49,C,Master,1,E,3,0,Small (2-4),Teen (12-17),Luxury (£60+),Cherbourg,1st Class,Did Not Survive
+328,1,2,"Bing, Mr. Richard",male,44.1,0,0,57320,37.61,F57,C,Mr,1,F,1,1,Solo,Adult (30-54),High (£25-60),Cherbourg,2nd Class,Survived
+329,0,3,"Carrau, Mr. Joseph",male,20.7,0,0,179653,5.7,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+330,0,3,"Vestrom, Mr. Johan",male,17.5,0,1,W./C. 217406,5.45,Unknown,S,Mr,0,U,2,0,Small (2-4),Teen (12-17),Low (<£10),Southampton,3rd Class,Did Not Survive
+331,0,3,"West, Mr. Peter",male,23.3,3,0,S.O./P.P. 373625,27.37,Unknown,S,Mr,0,U,4,0,Small (2-4),Young Adult (18-29),High (£25-60),Southampton,3rd Class,Did Not Survive
+332,1,1,"McGowan, Mrs. Sofia",female,39.8,0,0,A/5 76767,73.77,A101,S,Mrs,1,A,1,1,Solo,Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+333,1,1,"Sloper, Mr. Patrick",male,34.7,1,0,PC 345359,41.57,D37,S,Mr,1,D,2,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,1st Class,Survived
+334,1,2,"Kraeff, Miss. Helen",female,28.7,0,0,381702,20.06,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Survived
+335,0,3,"Fortune, Master. Walter",male,1.3,4,1,193753,32.93,Unknown,S,Master,0,U,6,0,Large (5+),Child (0-11),High (£25-60),Southampton,3rd Class,Did Not Survive
+336,1,2,"Rugg, Miss. Helen",female,28.7,2,0,SC/Paris 208554,33.79,Unknown,S,Miss,0,U,3,0,Small (2-4),Young Adult (18-29),High (£25-60),Southampton,2nd Class,Survived
+337,0,2,"Caldwell, Mr. Frank",male,32.9,1,2,27517,28.01,Unknown,S,Mr,0,U,4,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,2nd Class,Did Not Survive
+338,0,3,"Beesley, Master. Anders",male,0.7,2,1,296809,13.87,Unknown,S,Master,0,U,4,0,Small (2-4),Child (0-11),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+339,1,2,"Stewart, Mrs. Laina",female,37.4,2,0,W./C. 96506,22.79,Unknown,S,Mrs,0,U,3,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Survived
+340,1,1,"Asplund, Countess. Louise",female,36.1,0,0,A/5 356343,131.1,B25,C,Rare,1,B,1,1,Solo,Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Survived
+341,0,3,"Masselmani, Mr. John",male,27.0,0,2,164428,9.53,Unknown,S,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+342,0,2,"Fortune, Mr. Albert",male,28.9,1,0,258287,16.66,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+343,0,3,"Christmann, Mr. Alfred",male,31.3,3,0,106931,10.46,Unknown,C,Mr,0,U,4,0,Small (2-4),Adult (30-54),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+344,1,3,"Goodwin, Miss. Nora",female,6.0,0,1,305827,12.37,Unknown,C,Miss,0,U,2,0,Small (2-4),Child (0-11),Medium (£10-25),Cherbourg,3rd Class,Survived
+345,0,2,"Lennon, Mr. Victor",male,33.6,1,1,SOTON/OQ 129282,22.13,Unknown,C,Mr,0,U,3,0,Small (2-4),Adult (30-54),Medium (£10-25),Cherbourg,2nd Class,Did Not Survive
+346,0,2,"Chronopoulos, Mr. Ernest",male,16.1,1,2,PC 259698,12.85,Unknown,S,Mr,0,U,4,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+347,1,3,"Caldwell, Master. George",male,1.6,3,1,SC/Paris 100638,18.35,Unknown,Q,Master,0,U,5,0,Large (5+),Child (0-11),Medium (£10-25),Queenstown,3rd Class,Survived
+348,1,1,"Moran, Mrs. Hilda",female,39.8,1,0,W./C. 238271,86.54,B67,S,Mrs,1,B,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+349,0,2,"Bonnell, Mr. Anders",male,69.6,0,0,S.O./P.P. 180984,22.27,Unknown,S,Mr,0,U,1,1,Solo,Senior (55+),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+350,0,2,"Ilett, Master. Victor",male,10.5,1,1,227287,29.53,F26,C,Master,1,F,3,0,Small (2-4),Child (0-11),High (£25-60),Cherbourg,2nd Class,Did Not Survive
+351,0,3,"Cann, Master. Martin",male,12.0,3,2,148483,14.08,Unknown,S,Master,0,U,6,0,Large (5+),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+352,1,3,"Mamee, Master. Karl",male,7.6,0,2,SOTON/OQ 366942,11.39,Unknown,S,Master,0,U,3,0,Small (2-4),Child (0-11),Medium (£10-25),Southampton,3rd Class,Survived
+353,1,1,"Spencer, Mr. John",male,51.9,0,0,STON/O2. 20607,108.06,C80,S,Mr,1,C,1,1,Solo,Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+354,1,1,"Saundercock, Mr. Frank",male,72.5,0,0,SC/Paris 178227,81.54,D23,S,Mr,1,D,1,1,Solo,Senior (55+),Luxury (£60+),Southampton,1st Class,Survived
+355,1,1,"Moubarek, Countess. Julia",female,52.5,0,0,44402,272.64,E104,C,Rare,1,E,1,1,Solo,Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Survived
+356,0,3,"Futrelle, Master. Frederick",male,12.0,3,2,PC 40213,17.44,Unknown,S,Master,0,U,6,0,Large (5+),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+357,0,3,"Mamee, Mr. Johan",male,14.3,1,0,343137,10.57,Unknown,S,Mr,0,U,2,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+358,1,1,"Sirayanian, Mlle. Ethel",female,33.7,1,0,SOTON/OQ 299057,69.01,B67,S,Miss,1,B,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+359,0,3,"Harper, Mr. John",male,28.6,1,1,122364,22.55,Unknown,S,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+360,0,2,"Woolner, Master. William",male,12.0,3,2,W./C. 14665,21.89,Unknown,S,Master,0,U,6,0,Large (5+),Teen (12-17),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+361,1,2,"Todoroff, Miss. Edith",female,29.2,0,1,A/5 383681,21.44,Unknown,S,Miss,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Survived
+362,0,3,"Lennon, Mr. Edgar",male,17.8,0,1,365045,15.52,Unknown,S,Mr,0,U,2,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+363,1,1,"Christmann, Master. Johan",male,4.4,0,1,S.O./P.P. 349393,197.38,C77,S,Master,1,C,2,0,Small (2-4),Child (0-11),Luxury (£60+),Southampton,1st Class,Survived
+364,0,1,"Mamee, Mr. Patrick",male,51.7,1,0,W./C. 166652,83.02,E62,S,Mr,1,E,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Did Not Survive
+365,0,3,"Sheerlinck, Mr. Karl",male,30.3,0,0,388160,9.7,F76,C,Mr,1,F,1,1,Solo,Adult (30-54),Low (<£10),Cherbourg,3rd Class,Did Not Survive
+366,1,1,"Allen, Mrs. Alice",female,45.5,1,1,PC 369828,137.83,D92,C,Mrs,1,D,3,0,Small (2-4),Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Survived
+367,0,3,"Staneff, Mr. Frederick",male,29.0,0,0,398454,7.9,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+368,0,2,"Dean, Mr. Daniel",male,16.2,0,1,PC 196270,21.01,Unknown,S,Mr,0,U,2,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+369,0,2,"Panula, Mr. Alfred",male,23.3,1,1,SC/Paris 71751,15.14,Unknown,S,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+370,0,3,"Nasser, Mr. Ernest",male,24.6,0,0,366881,5.28,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+371,0,3,"Williams, Mrs. Alice",female,28.9,1,1,249899,13.53,Unknown,C,Mrs,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+372,1,2,"Devaney, Mrs. Ethel",female,28.9,1,0,12471,21.3,Unknown,S,Mrs,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Survived
+373,0,3,"Fynney, Mr. Peter",male,39.4,0,2,77845,7.76,Unknown,Q,Mr,0,U,3,0,Small (2-4),Adult (30-54),Low (<£10),Queenstown,3rd Class,Did Not Survive
+374,1,1,"Harper, Mrs. Florence",female,39.8,0,0,PC 393075,64.41,A83,Q,Mrs,1,A,1,1,Solo,Adult (30-54),Luxury (£60+),Queenstown,1st Class,Survived
+375,1,1,"Braund, Master. Walter",male,4.3,3,2,PC 373606,75.78,Unknown,S,Master,0,U,6,0,Large (5+),Child (0-11),Luxury (£60+),Southampton,1st Class,Survived
+376,1,1,"Turpin, Mrs. Helen",female,39.8,1,0,166343,153.56,Unknown,S,Mrs,0,U,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+377,0,3,"West, Mr. Edward",male,28.2,0,4,198350,31.36,Unknown,S,Mr,0,U,5,0,Large (5+),Young Adult (18-29),High (£25-60),Southampton,3rd Class,Did Not Survive
+378,0,3,"Heikkinen, Mr. Frank",male,31.3,3,2,120724,6.52,Unknown,S,Mr,0,U,6,0,Large (5+),Adult (30-54),Low (<£10),Southampton,3rd Class,Did Not Survive
+379,1,1,"Celotti, Mrs. Lily",female,46.9,0,0,W./C. 144107,86.92,E13,Q,Mrs,1,E,1,1,Solo,Adult (30-54),Luxury (£60+),Queenstown,1st Class,Survived
+380,1,3,"Heikkinen, Miss. Elisabeth",female,49.1,1,0,209362,9.44,Unknown,S,Miss,0,U,2,0,Small (2-4),Adult (30-54),Low (<£10),Southampton,3rd Class,Survived
+381,0,3,"Dean, Mr. Owen",male,32.1,0,0,357331,12.23,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+382,0,1,"Andersson, Mr. Arthur",male,60.1,1,1,SC/Paris 114148,165.22,C134,C,Mr,1,C,3,0,Small (2-4),Senior (55+),Luxury (£60+),Cherbourg,1st Class,Did Not Survive
+383,0,3,"Fynney, Mr. James",male,28.1,0,2,370817,26.39,Unknown,S,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),High (£25-60),Southampton,3rd Class,Did Not Survive
+384,0,2,"Vestrom, Mrs. Violet",female,28.8,0,0,278280,12.07,F26,S,Mrs,1,F,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+385,0,3,"Nicola-Yarred, Mr. Alfred",male,32.9,0,1,30680,13.93,Unknown,Q,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+386,0,3,"Vestrom, Mr. Charles",male,18.9,4,1,15071,11.99,Unknown,S,Mr,0,U,6,0,Large (5+),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+387,0,1,"Goodwin, Miss. Ellen",female,28.0,0,0,STON/O2. 189685,25.84,D103,S,Miss,1,D,1,1,Solo,Young Adult (18-29),High (£25-60),Southampton,1st Class,Did Not Survive
+388,0,3,"Stewart, Miss. Louise",female,24.4,0,1,69274,9.41,Unknown,C,Miss,0,U,2,0,Small (2-4),Young Adult (18-29),Low (<£10),Cherbourg,3rd Class,Did Not Survive
+389,0,1,"Andersson, Mr. Victor",male,27.1,1,0,SOTON/OQ 365673,33.5,E98,S,Mr,1,E,2,0,Small (2-4),Young Adult (18-29),High (£25-60),Southampton,1st Class,Did Not Survive
+390,1,1,"Rice, Mr. Ernest",male,37.6,0,0,CA 241047,38.78,C81,S,Mr,1,C,1,1,Solo,Adult (30-54),High (£25-60),Southampton,1st Class,Survived
+391,0,3,"Caldwell, Mr. Frank",male,27.0,0,0,187366,7.21,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+392,0,2,"Glynn, Mr. Ernest",male,28.2,0,0,W./C. 346280,37.2,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),High (£25-60),Southampton,2nd Class,Did Not Survive
+393,0,3,"McCarthy, Mr. Owen",male,30.0,1,4,SC/Paris 269960,20.12,Unknown,Q,Mr,0,U,6,0,Large (5+),Adult (30-54),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+394,1,1,"Mamee, Mr. John",male,38.7,0,1,CA 221433,190.89,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+395,1,2,"Bonnell, Mr. Peter",male,50.9,0,0,270766,38.23,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),High (£25-60),Southampton,2nd Class,Survived
+396,0,3,"Moen, Master. Owen",male,12.0,2,1,326776,7.97,Unknown,S,Master,0,U,4,0,Small (2-4),Teen (12-17),Low (<£10),Southampton,3rd Class,Did Not Survive
+397,0,2,"Celotti, Mr. Edgar",male,33.7,0,1,STON/O2. 38455,19.31,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+398,1,1,"Sheerlinck, Lady. Jane",female,44.3,1,0,SC/Paris 69781,76.0,B1,S,Rare,1,B,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+399,1,1,"Nicola-Yarred, Mr. Johan",male,44.7,0,0,268171,65.87,D28,C,Mr,1,D,1,1,Solo,Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Survived
+400,0,3,"Faunthorpe, Miss. Bertha",female,29.8,0,0,385803,19.49,Unknown,C,Miss,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+401,0,1,"Chaffee, Mlle. Margaret",female,37.6,0,0,SC/Paris 355220,60.93,E35,S,Miss,1,E,1,1,Solo,Adult (30-54),Luxury (£60+),Southampton,1st Class,Did Not Survive
+402,1,1,"Moen, Mlle. Hilda",female,28.0,0,0,S.O./P.P. 102905,125.16,B33,S,Miss,1,B,1,1,Solo,Young Adult (18-29),Luxury (£60+),Southampton,1st Class,Survived
+403,0,3,"Laroche, Master. Anders",male,12.0,4,2,329288,17.21,Unknown,S,Master,0,U,7,0,Large (5+),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+404,0,2,"Nicola-Yarred, Miss. Elsie",female,22.9,0,0,226397,16.53,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+405,1,2,"Moen, Mr. Patrick",male,17.7,0,1,S.O./P.P. 341655,16.44,Unknown,S,Mr,0,U,2,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,2nd Class,Survived
+406,0,1,"Chaffee, Mr. Edward",male,31.7,0,2,274185,69.46,C30,C,Mr,1,C,3,0,Small (2-4),Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Did Not Survive
+407,1,1,"Andreasson, Mr. Victor",male,40.0,0,2,S.O./P.P. 159908,105.45,Unknown,S,Mr,0,U,3,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+408,0,3,"Nosworthy, Miss. Anna",female,12.0,3,2,A/5 94376,10.88,Unknown,S,Miss,0,U,6,0,Large (5+),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+409,1,3,"Nicola-Yarred, Miss. Bertha",female,21.8,2,2,SC/Paris 63729,14.0,Unknown,S,Miss,0,U,5,0,Large (5+),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+410,0,2,"Slocovski, Mr. Anders",male,43.3,2,0,A/5 373298,29.33,Unknown,S,Mr,0,U,3,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,2nd Class,Did Not Survive
+411,1,1,"Dean, Miss. Rose",female,42.6,0,2,399897,40.43,E114,S,Miss,1,E,3,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,1st Class,Survived
+412,0,2,"Slocovski, Mr. Johan",male,46.1,1,0,S.O./P.P. 397160,14.48,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+413,0,2,"McGowan, Mr. Thomas",male,45.1,0,0,395393,19.41,Unknown,C,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Cherbourg,2nd Class,Did Not Survive
+414,0,2,"Rice, Mr. Albert",male,34.6,0,0,A/5 12959,8.97,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Low (<£10),Southampton,2nd Class,Did Not Survive
+415,0,3,"Laroche, Miss. Elisabeth",female,36.3,0,0,357021,11.47,Unknown,S,Miss,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+416,0,3,"Kraeff, Master. Frank",male,7.4,3,1,282947,12.37,Unknown,S,Master,0,U,5,0,Large (5+),Child (0-11),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+417,0,3,"Bonnell, Mr. Martin",male,14.1,4,0,STON/O2. 183574,18.78,Unknown,S,Mr,0,U,5,0,Large (5+),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+418,0,1,"Staneff, Mr. Owen",male,67.5,0,0,PC 346731,61.05,E63,S,Mr,1,E,1,1,Solo,Senior (55+),Luxury (£60+),Southampton,1st Class,Did Not Survive
+419,1,1,"Vestrom, Mr. Anders",male,35.9,0,0,280987,35.71,Unknown,C,Mr,0,U,1,1,Solo,Adult (30-54),High (£25-60),Cherbourg,1st Class,Survived
+420,0,3,"Moran, Mr. Samuel",male,37.7,0,0,S.O./P.P. 53172,8.26,Unknown,C,Mr,0,U,1,1,Solo,Adult (30-54),Low (<£10),Cherbourg,3rd Class,Did Not Survive
+421,0,1,"Braund, Mr. Thomas",male,29.0,0,1,PC 369349,51.48,A53,S,Mr,1,A,2,0,Small (2-4),Young Adult (18-29),High (£25-60),Southampton,1st Class,Did Not Survive
+422,0,2,"West, Mr. Thomas",male,36.0,0,2,22453,48.37,Unknown,S,Mr,0,U,3,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,2nd Class,Did Not Survive
+423,1,2,"Wheadon, Miss. Marguerite",female,7.4,4,2,PC 145606,26.05,Unknown,S,Miss,0,U,7,0,Large (5+),Child (0-11),High (£25-60),Southampton,2nd Class,Survived
+424,1,2,"Harper, Miss. Margaret",female,38.0,1,0,W./C. 387637,27.25,Unknown,S,Miss,0,U,2,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,2nd Class,Survived
+425,0,2,"Nasser, Mr. Martin",male,32.9,0,0,161957,16.62,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+426,1,2,"Goodwin, Mrs. Sofia",female,22.3,0,0,W./C. 26158,20.92,Unknown,S,Mrs,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Survived
+427,1,1,"Bing, Mrs. Mabel",female,16.5,0,0,W./C. 392376,76.44,A37,S,Mrs,1,A,1,1,Solo,Teen (12-17),Luxury (£60+),Southampton,1st Class,Survived
+428,1,3,"Chronopoulos, Mrs. Elizabeth",female,27.7,1,0,390600,15.06,Unknown,S,Mrs,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+429,0,1,"Fynney, Mr. Frederick",male,55.0,0,0,PC 70095,88.08,E14,C,Mr,1,E,1,1,Solo,Senior (55+),Luxury (£60+),Cherbourg,1st Class,Did Not Survive
+430,0,3,"Harris, Master. Thomas",male,12.0,2,1,141432,17.22,Unknown,S,Master,0,U,4,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+431,0,3,"Rice, Mr. Walter",male,27.0,3,0,111448,20.96,Unknown,S,Mr,0,U,4,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+432,0,3,"Dowdell, Mr. George",male,45.3,1,0,STON/O2. 234556,15.19,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+433,0,2,"Slocovski, Mr. Oscar",male,14.1,0,0,STON/O2. 80414,21.49,Unknown,S,Mr,0,U,1,1,Solo,Teen (12-17),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+434,0,1,"Turpin, Mr. Peter",male,52.9,0,0,SOTON/OQ 52977,165.69,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Luxury (£60+),Southampton,1st Class,Did Not Survive
+435,0,3,"Meyer, Miss. Marguerite",female,12.0,0,2,275907,12.78,Unknown,S,Miss,0,U,3,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+436,0,3,"O'Dwyer, Mr. James",male,27.0,0,0,292946,9.3,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+437,1,2,"Waelens, Mrs. Mabel",female,28.5,1,1,S.O./P.P. 277602,17.57,E129,S,Mrs,1,E,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Survived
+438,1,3,"Carrau, Miss. Helen",female,23.8,0,2,103923,9.01,Unknown,Q,Miss,0,U,3,0,Small (2-4),Young Adult (18-29),Low (<£10),Queenstown,3rd Class,Survived
+439,1,2,"Stewart, Mr. Martin",male,13.1,2,2,SC/Paris 131503,21.79,E60,S,Mr,1,E,5,0,Large (5+),Teen (12-17),Medium (£10-25),Southampton,2nd Class,Survived
+440,1,1,"Arnold-Franchi, Miss. Sofia",female,28.0,1,0,SC/Paris 34346,25.72,C27,S,Miss,1,C,2,0,Small (2-4),Young Adult (18-29),High (£25-60),Southampton,1st Class,Survived
+441,0,3,"Meyer, Master. Frederick",male,12.0,3,2,CA 201520,11.96,Unknown,S,Master,0,U,6,0,Large (5+),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+442,0,2,"Todoroff, Mrs. Marie",female,43.0,1,1,STON/O2. 265255,15.12,Unknown,S,Mrs,0,U,3,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+443,1,3,"Goodwin, Miss. Helen",female,12.0,0,2,157225,29.62,Unknown,S,Miss,0,U,3,0,Small (2-4),Teen (12-17),High (£25-60),Southampton,3rd Class,Survived
+444,0,3,"Hewlett, Mr. Frank",male,53.0,0,0,262453,4.5,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Low (<£10),Southampton,3rd Class,Did Not Survive
+445,0,3,"Woolner, Mr. William",male,27.5,1,0,SOTON/OQ 94478,8.66,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+446,0,3,"Beesley, Mr. Alfred",male,36.2,0,0,222575,20.81,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+447,1,3,"Christmann, Mrs. Mabel",female,12.0,3,1,257156,21.82,Unknown,S,Mrs,0,U,5,0,Large (5+),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Survived
+448,0,3,"Dowdell, Mr. Frederick",male,28.7,1,0,97934,26.38,Unknown,C,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),High (£25-60),Cherbourg,3rd Class,Did Not Survive
+449,0,3,"Uruchurtu, Mr. Anders",male,20.1,0,0,PC 284051,12.37,Unknown,Q,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+450,0,3,"Saundercock, Mr. Frederick",male,37.5,4,0,30466,23.67,Unknown,S,Mr,0,U,5,0,Large (5+),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+451,0,3,"Christmann, Master. Edward",male,12.0,4,1,292741,12.06,Unknown,S,Master,0,U,6,0,Large (5+),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+452,0,2,"Jenkin, Mr. Victor",male,37.9,1,0,375765,23.88,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+453,1,2,"Nosworthy, Mr. Martin",male,32.9,1,0,SOTON/OQ 61231,18.97,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Survived
+454,0,3,"Sandstrom, Mr. Samuel",male,33.3,0,0,145164,14.03,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+455,0,1,"Hewlett, Mr. Owen",male,50.5,0,0,STON/O2. 224352,96.38,B110,S,Mr,1,B,1,1,Solo,Adult (30-54),Luxury (£60+),Southampton,1st Class,Did Not Survive
+456,1,2,"Novel, Miss. Julia",female,28.7,2,0,W./C. 218380,16.57,Unknown,S,Miss,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Survived
+457,0,3,"Panula, Master. Ernest",male,12.0,1,1,A/5 312855,11.42,Unknown,S,Master,0,U,3,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+458,0,1,"Christmann, Mr. Arthur",male,38.7,1,2,62574,16.71,D87,Q,Mr,1,D,4,0,Small (2-4),Adult (30-54),Medium (£10-25),Queenstown,1st Class,Did Not Survive
+459,0,2,"McCarthy, Mr. Albert",male,52.4,1,0,W./C. 12773,23.62,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+460,1,1,"Bonnell, Mr. Thomas",male,38.7,1,1,SOTON/OQ 29794,145.58,D134,S,Mr,1,D,3,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+461,0,3,"McGowan, Master. Peter",male,0.8,1,2,115752,12.48,Unknown,S,Master,0,U,4,0,Small (2-4),Child (0-11),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+462,1,3,"Sheerlinck, Mr. Frank",male,22.3,0,0,198607,17.84,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+463,1,1,"Ostby, Mlle. Martha",female,70.4,1,0,SOTON/OQ 115020,285.23,A24,C,Miss,1,A,2,0,Small (2-4),Senior (55+),Luxury (£60+),Cherbourg,1st Class,Survived
+464,0,3,"Dowdell, Master. Martin",male,12.0,3,2,A/5 128644,10.89,Unknown,Q,Master,0,U,6,0,Large (5+),Teen (12-17),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+465,0,1,"Meyer, Mr. Frederick",male,68.7,0,0,273805,65.36,A132,C,Mr,1,A,1,1,Solo,Senior (55+),Luxury (£60+),Cherbourg,1st Class,Did Not Survive
+466,0,2,"Caldwell, Mr. Alfred",male,43.4,0,0,CA 305262,11.85,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+467,1,3,"Dean, Mr. Edgar",male,13.3,0,1,262691,4.64,Unknown,S,Mr,0,U,2,0,Small (2-4),Teen (12-17),Low (<£10),Southampton,3rd Class,Survived
+468,1,2,"Chaffee, Mr. Frank",male,20.5,1,0,CA 195124,13.58,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Survived
+469,1,1,"Bonnell, Mr. Karl",male,26.9,2,0,300744,415.64,Unknown,C,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Luxury (£60+),Cherbourg,1st Class,Survived
+470,1,2,"Holverson, Miss. Ethel",female,49.9,0,0,W./C. 109702,23.98,Unknown,S,Miss,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Survived
+471,0,3,"Fortune, Mr. Frank",male,16.9,0,0,SOTON/OQ 196660,9.09,Unknown,Q,Mr,0,U,1,1,Solo,Teen (12-17),Low (<£10),Queenstown,3rd Class,Did Not Survive
+472,0,3,"Christmann, Mr. Peter",male,27.0,0,0,293888,7.46,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+473,0,3,"Caldwell, Mr. Harold",male,27.0,0,1,277981,24.61,Unknown,C,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+474,0,3,"Novel, Master. Ernest",male,12.0,0,2,27072,4.5,Unknown,S,Master,0,U,3,0,Small (2-4),Teen (12-17),Low (<£10),Southampton,3rd Class,Did Not Survive
+475,0,3,"Hewlett, Mr. Edgar",male,22.5,1,3,W./C. 120494,10.61,Unknown,Q,Mr,0,U,5,0,Large (5+),Young Adult (18-29),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+476,1,2,"Sloper, Mrs. Edith",female,22.4,0,1,SC/Paris 331432,12.71,Unknown,S,Mrs,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Survived
+477,1,2,"Panula, Mr. Johan",male,35.5,0,0,A/5 246311,20.41,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Survived
+478,0,3,"Saundercock, Mr. Harold",male,30.9,0,3,209692,21.28,Unknown,S,Mr,0,U,4,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+479,1,1,"Cumings, Mr. Frederick",male,19.7,0,0,W./C. 281060,96.22,C125,C,Mr,1,C,1,1,Solo,Young Adult (18-29),Luxury (£60+),Cherbourg,1st Class,Survived
+480,1,1,"Faunthorpe, Mr. Charles",male,36.4,0,0,A/5 259843,50.91,Unknown,C,Mr,0,U,1,1,Solo,Adult (30-54),High (£25-60),Cherbourg,1st Class,Survived
+481,1,1,"Arnold-Franchi, Master. Alfred",male,6.3,1,2,STON/O2. 20399,283.78,C51,S,Master,1,C,4,0,Small (2-4),Child (0-11),Luxury (£60+),Southampton,1st Class,Survived
+482,0,1,"Cann, Mr. Martin",male,38.7,1,0,SC/Paris 51108,213.53,C119,S,Mr,1,C,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Did Not Survive
+483,1,3,"Rogers, Miss. Louise",female,19.7,0,0,47404,6.51,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Survived
+484,1,2,"Holverson, Mrs. Marie",female,31.2,0,0,SC/Paris 200402,28.74,Unknown,S,Mrs,0,U,1,1,Solo,Adult (30-54),High (£25-60),Southampton,2nd Class,Survived
+485,0,2,"Heikkinen, Mr. Edward",male,32.9,0,0,W./C. 141935,33.16,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),High (£25-60),Southampton,2nd Class,Did Not Survive
+486,1,2,"Andersson, Mrs. Emily",female,25.4,0,1,SC/Paris 297537,25.22,E135,S,Mrs,1,E,2,0,Small (2-4),Young Adult (18-29),High (£25-60),Southampton,2nd Class,Survived
+487,0,3,"Masselmani, Miss. Elizabeth",female,23.0,0,1,172199,9.85,Unknown,Q,Miss,0,U,2,0,Small (2-4),Young Adult (18-29),Low (<£10),Queenstown,3rd Class,Did Not Survive
+488,0,1,"Hood, Major. Albert",male,42.6,0,1,STON/O2. 259642,68.58,E70,S,Rare,1,E,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Did Not Survive
+489,0,2,"Bing, Miss. Ethel",female,35.7,1,0,SC/Paris 340850,15.35,Unknown,S,Miss,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+490,1,2,"Chronopoulos, Mr. Richard",male,36.6,3,0,SC/Paris 292941,17.47,Unknown,S,Mr,0,U,4,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Survived
+491,1,1,"Masselmani, Mrs. Catherine",female,29.7,1,0,S.O./P.P. 81460,35.96,D137,S,Mrs,1,D,2,0,Small (2-4),Young Adult (18-29),High (£25-60),Southampton,1st Class,Survived
+492,0,3,"Stewart, Rev. Richard",male,23.9,0,0,163575,7.27,Unknown,S,Rare,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+493,1,1,"Staneff, Mr. Oscar",male,42.7,0,0,W./C. 214327,147.17,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+494,0,3,"Jenkin, Miss. Ellen",female,12.0,1,1,150940,40.26,Unknown,S,Miss,0,U,3,0,Small (2-4),Teen (12-17),High (£25-60),Southampton,3rd Class,Did Not Survive
+495,1,2,"Ford, Miss. Nora",female,12.0,2,1,A/5 377249,32.17,Unknown,S,Miss,0,U,4,0,Small (2-4),Teen (12-17),High (£25-60),Southampton,2nd Class,Survived
+496,1,1,"Chronopoulos, Miss. Laina",female,1.5,2,2,157909,131.38,D3,S,Miss,1,D,5,0,Large (5+),Child (0-11),Luxury (£60+),Southampton,1st Class,Survived
+497,1,1,"Rogers, Mrs. Louise",female,39.8,0,1,SC/Paris 204719,188.1,A85,C,Mrs,1,A,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Survived
+498,0,3,"Holverson, Mr. Karl",male,19.8,0,0,110764,13.27,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+499,0,3,"Glynn, Master. Anders",male,7.0,0,1,242239,6.56,Unknown,S,Master,0,U,2,0,Small (2-4),Child (0-11),Low (<£10),Southampton,3rd Class,Did Not Survive
+500,1,1,"Saundercock, Lady. Bertha",female,55.6,0,0,STON/O2. 93158,50.41,A134,S,Rare,1,A,1,1,Solo,Senior (55+),High (£25-60),Southampton,1st Class,Survived
+501,0,3,"Arnold-Franchi, Mr. John",male,53.3,1,0,133714,18.48,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+502,1,3,"Hewlett, Miss. Marie",female,29.3,0,0,314651,10.49,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+503,0,1,"Bonnell, Mr. Walter",male,26.9,0,0,SOTON/OQ 187430,152.08,Unknown,C,Mr,0,U,1,1,Solo,Young Adult (18-29),Luxury (£60+),Cherbourg,1st Class,Did Not Survive
+504,0,3,"Slocovski, Master. George",male,8.7,3,2,66304,19.92,Unknown,S,Master,0,U,6,0,Large (5+),Child (0-11),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+505,0,3,"Lennon, Mr. Hugh",male,15.2,0,0,CA 197782,18.74,Unknown,S,Mr,0,U,1,1,Solo,Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+506,1,1,"Staneff, Mlle. Mabel",female,48.9,0,0,PC 307114,67.59,C83,S,Miss,1,C,1,1,Solo,Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+507,1,3,"Moen, Miss. Helen",female,16.7,0,3,A/5 148070,18.07,Unknown,C,Miss,0,U,4,0,Small (2-4),Teen (12-17),Medium (£10-25),Cherbourg,3rd Class,Survived
+508,0,1,"Sloper, Mr. William",male,27.7,0,1,SOTON/OQ 135192,57.08,A138,S,Mr,1,A,2,0,Small (2-4),Young Adult (18-29),High (£25-60),Southampton,1st Class,Did Not Survive
+509,1,3,"Moen, Miss. Anna",female,30.4,1,0,W./C. 178833,6.01,Unknown,Q,Miss,0,U,2,0,Small (2-4),Adult (30-54),Low (<£10),Queenstown,3rd Class,Survived
+510,1,2,"Rice, Miss. Ethel",female,30.2,1,0,PC 66127,23.64,Unknown,S,Miss,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Survived
+511,0,3,"Christmann, Mr. Peter",male,34.7,0,1,144185,14.09,Unknown,Q,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+512,1,2,"Fortune, Master. Peter",male,2.3,0,2,255397,46.29,Unknown,C,Master,0,U,3,0,Small (2-4),Child (0-11),High (£25-60),Cherbourg,2nd Class,Survived
+513,1,2,"Rugg, Mr. Johan",male,32.9,0,0,333450,47.67,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),High (£25-60),Southampton,2nd Class,Survived
+514,1,3,"O'Dwyer, Mrs. Emily",female,31.7,0,1,CA 109331,24.19,Unknown,C,Mrs,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Cherbourg,3rd Class,Survived
+515,0,2,"Staneff, Mr. Victor",male,22.1,0,1,W./C. 312285,39.84,Unknown,C,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),High (£25-60),Cherbourg,2nd Class,Did Not Survive
+516,0,2,"Beesley, Mr. Frederick",male,27.9,1,0,S.O./P.P. 186953,24.4,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+517,0,2,"Kraeff, Mr. Patrick",male,33.6,0,1,CA 342000,71.22,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,2nd Class,Did Not Survive
+518,1,1,"O'Dwyer, Mr. Anders",male,35.4,1,0,A/5 198748,54.77,Unknown,Q,Mr,0,U,2,0,Small (2-4),Adult (30-54),High (£25-60),Queenstown,1st Class,Survived
+519,0,3,"Cann, Mr. William",male,31.3,0,0,168251,7.22,E55,S,Mr,1,E,1,1,Solo,Adult (30-54),Low (<£10),Southampton,3rd Class,Did Not Survive
+520,1,3,"Coxon, Miss. Ellen",female,34.9,0,0,309194,5.72,Unknown,S,Miss,0,U,1,1,Solo,Adult (30-54),Low (<£10),Southampton,3rd Class,Survived
+521,1,1,"Williams, Mrs. Edith",female,39.8,0,0,SOTON/OQ 140996,85.83,C24,S,Mrs,1,C,1,1,Solo,Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+522,0,2,"Nasser, Master. Patrick",male,12.0,1,2,SC/Paris 100650,20.18,Unknown,S,Master,0,U,4,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+523,0,1,"Saundercock, Sir. Richard",male,55.8,0,0,39319,40.11,Unknown,Q,Rare,0,U,1,1,Solo,Senior (55+),High (£25-60),Queenstown,1st Class,Did Not Survive
+524,0,3,"Hewlett, Mr. Frank",male,28.6,0,4,15994,18.43,Unknown,Q,Mr,0,U,5,0,Large (5+),Young Adult (18-29),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+525,0,3,"Kraeff, Miss. Anna",female,13.3,0,1,90319,7.51,Unknown,Q,Miss,0,U,2,0,Small (2-4),Teen (12-17),Low (<£10),Queenstown,3rd Class,Did Not Survive
+526,1,2,"Sheerlinck, Miss. Elizabeth",female,19.2,0,0,A/5 216738,9.46,E22,S,Miss,1,E,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,2nd Class,Survived
+527,0,2,"Meyer, Master. Henry",male,12.0,0,2,CA 273099,21.71,Unknown,S,Master,0,U,3,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+528,0,2,"Emir, Mr. Peter",male,32.9,0,0,SOTON/OQ 112812,19.86,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+529,1,1,"Holverson, Mr. Oscar",male,46.3,0,1,68998,71.59,D94,C,Mr,1,D,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Survived
+530,1,3,"Futrelle, Mr. Richard",male,27.0,0,0,SC/Paris 336726,4.5,Unknown,Q,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Queenstown,3rd Class,Survived
+531,0,3,"Panula, Mr. George",male,14.3,0,0,68915,15.1,Unknown,S,Mr,0,U,1,1,Solo,Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+532,1,3,"Cann, Mr. Owen",male,14.8,0,0,169969,9.92,Unknown,S,Mr,0,U,1,1,Solo,Teen (12-17),Low (<£10),Southampton,3rd Class,Survived
+533,1,1,"Fortune, Countess. Edith",female,32.3,3,0,374417,100.85,A97,S,Rare,1,A,4,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+534,0,3,"Beesley, Master. John",male,2.0,4,2,SOTON/OQ 152229,9.56,Unknown,S,Master,0,U,7,0,Large (5+),Child (0-11),Low (<£10),Southampton,3rd Class,Did Not Survive
+535,0,3,"Holverson, Mrs. Julia",female,28.9,0,2,350478,11.47,Unknown,S,Mrs,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+536,1,1,"Kraeff, Mr. Peter",male,38.7,1,0,114267,40.12,D6,S,Mr,1,D,2,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,1st Class,Survived
+537,0,3,"Moubarek, Mr. Karl",male,31.7,0,0,W./C. 194503,8.14,Unknown,C,Mr,0,U,1,1,Solo,Adult (30-54),Low (<£10),Cherbourg,3rd Class,Did Not Survive
+538,1,1,"Mamee, Mr. John",male,38.7,0,0,300948,59.49,Unknown,C,Mr,0,U,1,1,Solo,Adult (30-54),High (£25-60),Cherbourg,1st Class,Survived
+539,1,2,"Williams, Miss. Elizabeth",female,29.2,0,2,S.O./P.P. 365464,21.66,Unknown,C,Miss,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Cherbourg,2nd Class,Survived
+540,1,3,"Masselmani, Miss. Hilda",female,26.7,0,0,182640,19.04,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+541,0,2,"Dean, Mr. Joseph",male,21.0,1,0,A/5 370989,14.09,Unknown,C,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Cherbourg,2nd Class,Did Not Survive
+542,1,3,"Vander Planke, Miss. Helen",female,15.0,0,3,387194,19.53,Unknown,S,Miss,0,U,4,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Survived
+543,0,3,"Kraeff, Mr. Victor",male,22.1,1,0,W./C. 397102,25.72,Unknown,C,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),High (£25-60),Cherbourg,3rd Class,Did Not Survive
+544,0,3,"Carrau, Miss. Ellen",female,18.4,1,1,322664,12.29,Unknown,S,Miss,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+545,0,3,"Stewart, Mr. Edward",male,18.3,1,0,383303,13.42,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+546,0,1,"Fynney, Mrs. Alice",female,61.0,1,0,CA 17871,42.54,Unknown,S,Mrs,0,U,2,0,Small (2-4),Senior (55+),High (£25-60),Southampton,1st Class,Did Not Survive
+547,1,3,"Emir, Mrs. Bertha",female,36.8,0,0,240311,11.38,Unknown,S,Mrs,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Survived
+548,1,1,"Glynn, Mrs. Hilda",female,39.8,0,0,328730,27.6,D81,C,Mrs,1,D,1,1,Solo,Adult (30-54),High (£25-60),Cherbourg,1st Class,Survived
+549,0,3,"Chronopoulos, Mr. James",male,27.0,0,1,32238,19.83,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+550,0,2,"Moran, Mr. Anders",male,28.6,0,0,W./C. 35845,27.2,Unknown,C,Mr,0,U,1,1,Solo,Young Adult (18-29),High (£25-60),Cherbourg,2nd Class,Did Not Survive
+551,0,3,"Cann, Mr. Edgar",male,22.1,0,0,371734,12.61,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+552,0,2,"Crease, Mr. Arthur",male,41.7,1,2,SOTON/OQ 374964,34.74,Unknown,C,Mr,0,U,4,0,Small (2-4),Adult (30-54),High (£25-60),Cherbourg,2nd Class,Did Not Survive
+553,0,3,"Icard, Master. Joseph",male,6.8,0,1,57280,12.21,Unknown,S,Master,0,U,2,0,Small (2-4),Child (0-11),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+554,0,3,"Hewlett, Mr. Henry",male,31.4,0,0,200286,17.99,Unknown,Q,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+555,0,3,"Carrau, Mr. Albert",male,28.2,0,1,185737,8.29,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+556,1,2,"McGowan, Miss. Elisabeth",female,28.7,4,2,A/5 392815,13.53,Unknown,S,Miss,0,U,7,0,Large (5+),Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Survived
+557,0,3,"Rice, Master. Joseph",male,12.0,4,1,A/5 16400,19.73,Unknown,S,Master,0,U,6,0,Large (5+),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+558,0,3,"Nye, Master. Walter",male,10.7,2,2,W./C. 259410,11.02,Unknown,S,Master,0,U,5,0,Large (5+),Child (0-11),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+559,1,1,"Moen, Master. Harold",male,3.0,1,2,SOTON/OQ 339586,102.6,B13,C,Master,1,B,4,0,Small (2-4),Child (0-11),Luxury (£60+),Cherbourg,1st Class,Survived
+560,1,1,"Vander Planke, Countess. Lily",female,36.9,1,0,A/5 183597,50.78,Unknown,S,Rare,0,U,2,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,1st Class,Survived
+561,0,2,"Chaffee, Master. Samuel",male,12.0,1,1,SOTON/OQ 356514,17.09,Unknown,S,Master,0,U,3,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+562,0,3,"Icard, Mr. Johan",male,44.7,0,0,A/5 179251,4.5,Unknown,Q,Mr,0,U,1,1,Solo,Adult (30-54),Low (<£10),Queenstown,3rd Class,Did Not Survive
+563,0,3,"Moen, Mrs. Marguerite",female,31.5,0,0,A/5 182600,14.8,Unknown,S,Mrs,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+564,0,3,"Andersson, Mr. Henry",male,36.6,0,0,380569,12.52,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+565,0,3,"Ilett, Mr. Martin",male,30.8,0,0,270254,12.83,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+566,0,2,"Carrau, Mr. Frank",male,39.9,0,0,PC 10828,16.28,E31,C,Mr,1,E,1,1,Solo,Adult (30-54),Medium (£10-25),Cherbourg,2nd Class,Did Not Survive
+567,1,3,"Rugg, Miss. Louise",female,12.0,1,2,W./C. 121326,17.1,E73,C,Miss,1,E,4,0,Small (2-4),Teen (12-17),Medium (£10-25),Cherbourg,3rd Class,Survived
+568,0,3,"Moen, Miss. Rose",female,21.8,0,4,STON/O2. 188971,13.52,Unknown,S,Miss,0,U,5,0,Large (5+),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+569,0,1,"Asplund, Mr. Daniel",male,38.7,0,0,SC/Paris 258774,26.79,Unknown,C,Mr,0,U,1,1,Solo,Adult (30-54),High (£25-60),Cherbourg,1st Class,Did Not Survive
+570,0,3,"Chronopoulos, Mr. Daniel",male,35.7,0,1,399328,22.25,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+571,0,3,"Staneff, Mr. William",male,40.3,1,2,195385,10.94,Unknown,S,Mr,0,U,4,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+572,0,3,"Nosworthy, Master. Albert",male,12.0,1,2,214244,21.25,Unknown,S,Master,0,U,4,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+573,0,3,"Kraeff, Mr. James",male,27.0,2,0,PC 204816,9.16,Unknown,S,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+574,1,2,"Vestrom, Miss. Julia",female,51.8,0,0,PC 58551,16.91,Unknown,S,Miss,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Survived
+575,0,1,"Asplund, Mr. Daniel",male,29.4,0,1,S.O./P.P. 172717,65.61,B26,S,Mr,1,B,2,0,Small (2-4),Young Adult (18-29),Luxury (£60+),Southampton,1st Class,Did Not Survive
+576,0,3,"Rice, Mr. Robert",male,16.2,0,0,384172,18.58,Unknown,S,Mr,0,U,1,1,Solo,Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+577,1,1,"Sheerlinck, Miss. Elizabeth",female,28.0,1,2,64055,100.09,C6,S,Miss,1,C,4,0,Small (2-4),Young Adult (18-29),Luxury (£60+),Southampton,1st Class,Survived
+578,0,3,"Laroche, Mr. Joseph",male,29.7,0,0,STON/O2. 241271,4.5,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+579,0,3,"Ilett, Mrs. Emily",female,41.3,1,0,STON/O2. 152109,19.67,Unknown,S,Mrs,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+580,1,2,"Nasser, Miss. Catherine",female,28.5,0,0,STON/O2. 293418,32.89,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),High (£25-60),Southampton,2nd Class,Survived
+581,0,2,"Andersson, Mr. Anders",male,23.2,0,2,CA 215477,28.75,Unknown,C,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),High (£25-60),Cherbourg,2nd Class,Did Not Survive
+582,0,3,"Sirayanian, Mr. Martin",male,27.0,0,0,383764,8.23,Unknown,Q,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Queenstown,3rd Class,Did Not Survive
+583,1,3,"Harris, Miss. Mary",female,21.8,0,2,376267,6.03,Unknown,S,Miss,0,U,3,0,Small (2-4),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Survived
+584,0,2,"Harris, Mr. Ernest",male,65.4,1,0,PC 85351,28.49,Unknown,C,Mr,0,U,2,0,Small (2-4),Senior (55+),High (£25-60),Cherbourg,2nd Class,Did Not Survive
+585,1,3,"Andreasson, Mr. Daniel",male,27.0,3,0,247650,10.52,Unknown,S,Mr,0,U,4,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+586,1,3,"Beesley, Miss. Mabel",female,12.0,2,1,76791,6.62,Unknown,S,Miss,0,U,4,0,Small (2-4),Teen (12-17),Low (<£10),Southampton,3rd Class,Survived
+587,0,2,"Staneff, Mr. Thomas",male,30.8,0,2,S.O./P.P. 251683,27.07,Unknown,S,Mr,0,U,3,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,2nd Class,Did Not Survive
+588,1,1,"Stewart, Col. Anders",male,40.1,2,0,SOTON/OQ 236045,83.6,Unknown,C,Rare,0,U,3,0,Small (2-4),Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Survived
+589,0,3,"Spencer, Master. Frederick",male,12.0,4,1,50839,12.65,Unknown,C,Master,0,U,6,0,Large (5+),Teen (12-17),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+590,0,3,"Sheerlinck, Mr. Edgar",male,27.0,0,0,SC/Paris 102365,14.36,Unknown,C,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+591,0,3,"Sheerlinck, Mr. Anders",male,48.8,0,1,42234,8.01,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Low (<£10),Southampton,3rd Class,Did Not Survive
+592,0,3,"Ford, Master. Owen",male,12.0,3,2,356492,11.92,Unknown,S,Master,0,U,6,0,Large (5+),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+593,0,3,"Emir, Mr. Robert",male,16.4,0,0,SOTON/OQ 366284,10.83,Unknown,S,Mr,0,U,1,1,Solo,Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+594,0,3,"Lennon, Mr. Henry",male,27.0,0,2,277609,9.25,Unknown,S,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+595,0,3,"Moen, Rev. John",male,34.7,2,0,198347,5.56,Unknown,S,Rare,0,U,3,0,Small (2-4),Adult (30-54),Low (<£10),Southampton,3rd Class,Did Not Survive
+596,1,3,"Waelens, Miss. Marie",female,17.9,0,0,222878,10.04,Unknown,S,Miss,0,U,1,1,Solo,Teen (12-17),Medium (£10-25),Southampton,3rd Class,Survived
+597,1,2,"Asplund, Master. Anders",male,12.0,1,2,STON/O2. 228751,11.25,F33,S,Master,1,F,4,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,2nd Class,Survived
+598,1,2,"Moubarek, Mrs. Hilda",female,8.0,2,1,346720,21.19,Unknown,S,Mrs,0,U,4,0,Small (2-4),Child (0-11),Medium (£10-25),Southampton,2nd Class,Survived
+599,0,3,"Novel, Mr. Frederick",male,31.4,0,1,245953,13.69,Unknown,C,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+600,1,1,"Nye, Miss. Grace",female,1.3,1,1,A/5 225397,161.47,Unknown,C,Miss,0,U,3,0,Small (2-4),Child (0-11),Luxury (£60+),Cherbourg,1st Class,Survived
+601,1,1,"Stewart, Miss. Julia",female,4.8,2,1,SC/Paris 372019,58.14,E72,S,Miss,1,E,4,0,Small (2-4),Child (0-11),High (£25-60),Southampton,1st Class,Survived
+602,0,3,"Bonnell, Miss. Grace",female,17.5,0,0,360600,4.5,Unknown,Q,Miss,0,U,1,1,Solo,Teen (12-17),Low (<£10),Queenstown,3rd Class,Did Not Survive
+603,0,3,"McCarthy, Mr. Daniel",male,20.2,1,0,SC/Paris 278783,12.92,Unknown,C,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+604,1,1,"Nicola-Yarred, Mrs. Mabel",female,55.3,1,0,SOTON/OQ 169420,38.05,E67,S,Mrs,1,E,2,0,Small (2-4),Senior (55+),High (£25-60),Southampton,1st Class,Survived
+605,1,2,"McCarthy, Mr. Samuel",male,32.9,0,1,SOTON/OQ 24312,24.86,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Survived
+606,1,3,"Mamee, Master. Alfred",male,12.0,2,2,A/5 154293,24.61,Unknown,S,Master,0,U,5,0,Large (5+),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Survived
+607,1,3,"Waelens, Miss. Anna",female,24.6,0,0,146971,10.71,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+608,1,2,"Allen, Miss. Sarah",female,28.7,0,0,322236,23.21,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Survived
+609,0,1,"Harper, Mr. Walter",male,41.9,1,0,120549,181.92,C14,C,Mr,1,C,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Did Not Survive
+610,0,3,"Beesley, Master. Edgar",male,12.0,2,1,A/5 259700,19.07,Unknown,S,Master,0,U,4,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+611,1,1,"Harper, Master. Ernest",male,12.0,0,2,A/5 86100,257.11,D4,S,Master,1,D,3,0,Small (2-4),Teen (12-17),Luxury (£60+),Southampton,1st Class,Survived
+612,0,3,"Kraeff, Mr. James",male,17.8,0,0,195507,13.65,Unknown,S,Mr,0,U,1,1,Solo,Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+613,0,3,"Devaney, Mr. Harold",male,29.2,0,0,W./C. 316276,6.79,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+614,1,3,"Waelens, Mr. Joseph",male,27.0,1,3,104328,25.14,Unknown,S,Mr,0,U,5,0,Large (5+),Young Adult (18-29),High (£25-60),Southampton,3rd Class,Survived
+615,1,3,"Woolner, Miss. Emily",female,7.3,4,2,194295,27.3,Unknown,S,Miss,0,U,7,0,Large (5+),Child (0-11),High (£25-60),Southampton,3rd Class,Survived
+616,1,3,"Bonnell, Miss. Elisabeth",female,1.1,1,2,324250,18.76,Unknown,S,Miss,0,U,4,0,Small (2-4),Child (0-11),Medium (£10-25),Southampton,3rd Class,Survived
+617,1,2,"Rice, Miss. Sofia",female,28.7,0,0,W./C. 306783,29.88,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),High (£25-60),Southampton,2nd Class,Survived
+618,0,2,"Nicola-Yarred, Miss. Nora",female,34.5,0,0,344904,9.42,Unknown,S,Miss,0,U,1,1,Solo,Adult (30-54),Low (<£10),Southampton,2nd Class,Did Not Survive
+619,1,1,"Andreasson, Mr. Patrick",male,30.1,0,1,A/5 42708,136.15,C16,C,Mr,1,C,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Survived
+620,0,3,"Johnson, Mr. Peter",male,31.9,0,1,CA 103555,12.37,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+621,0,3,"Carrau, Mr. Charles",male,31.1,0,0,64152,11.98,E65,S,Mr,1,E,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+622,1,1,"Celotti, Mlle. Florence",female,56.0,0,0,A/5 89485,75.0,D1,S,Miss,1,D,1,1,Solo,Senior (55+),Luxury (£60+),Southampton,1st Class,Survived
+623,1,1,"West, Mr. Karl",male,54.9,1,0,293183,265.82,D124,C,Mr,1,D,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Survived
+624,0,1,"Devaney, Mr. Richard",male,38.7,2,0,W./C. 57535,100.22,C21,S,Mr,1,C,3,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Did Not Survive
+625,0,3,"Emir, Mr. Frederick",male,35.5,0,1,356414,21.13,Unknown,C,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+626,0,3,"Samaan, Master. Peter",male,12.0,2,1,W./C. 239629,6.96,Unknown,S,Master,0,U,4,0,Small (2-4),Teen (12-17),Low (<£10),Southampton,3rd Class,Did Not Survive
+627,1,3,"Waelens, Miss. Grace",female,30.3,0,2,S.O./P.P. 347330,8.45,Unknown,S,Miss,0,U,3,0,Small (2-4),Adult (30-54),Low (<£10),Southampton,3rd Class,Survived
+628,0,1,"Heikkinen, Mr. James",male,50.2,1,0,222602,187.96,E118,S,Mr,1,E,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Did Not Survive
+629,0,3,"Dowdell, Mr. Frank",male,27.0,2,1,266321,16.92,Unknown,S,Mr,0,U,4,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+630,0,3,"Celotti, Master. Edward",male,7.4,4,1,W./C. 36192,17.96,Unknown,S,Master,0,U,6,0,Large (5+),Child (0-11),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+631,0,2,"Waelens, Miss. Marguerite",female,34.9,0,0,69863,16.21,Unknown,S,Miss,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+632,1,1,"Novel, Mlle. Sarah",female,45.7,1,1,STON/O2. 73335,171.77,Unknown,S,Miss,0,U,3,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+633,1,3,"O'Dwyer, Miss. Lily",female,21.8,0,0,153599,18.14,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+634,0,3,"Goodwin, Mr. Walter",male,28.3,1,0,341452,10.82,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+635,1,3,"Braund, Mrs. Florence",female,26.9,0,0,W./C. 321285,13.91,Unknown,Q,Mrs,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Queenstown,3rd Class,Survived
+636,0,3,"Coxon, Mr. Edward",male,15.8,0,2,284248,10.07,Unknown,Q,Mr,0,U,3,0,Small (2-4),Teen (12-17),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+637,0,3,"Sheerlinck, Miss. Ethel",female,21.8,1,0,56148,13.31,Unknown,S,Miss,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+638,1,1,"Spencer, Miss. Alice",female,4.8,2,1,S.O./P.P. 60165,92.53,E130,C,Miss,1,E,4,0,Small (2-4),Child (0-11),Luxury (£60+),Cherbourg,1st Class,Survived
+639,0,3,"Mamee, Mr. John",male,27.0,4,2,369265,16.88,Unknown,S,Mr,0,U,7,0,Large (5+),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+640,1,1,"Moran, Mr. John",male,38.7,0,1,CA 141796,48.98,D12,Q,Mr,1,D,2,0,Small (2-4),Adult (30-54),High (£25-60),Queenstown,1st Class,Survived
+641,1,2,"Fynney, Miss. Laina",female,13.9,0,2,47150,15.2,Unknown,Q,Miss,0,U,3,0,Small (2-4),Teen (12-17),Medium (£10-25),Queenstown,2nd Class,Survived
+642,1,1,"Emir, Mr. Patrick",male,38.7,1,0,PC 61413,40.14,D52,S,Mr,1,D,2,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,1st Class,Survived
+643,1,3,"Moubarek, Mrs. Elisabeth",female,19.6,0,0,248546,5.05,Unknown,C,Mrs,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Cherbourg,3rd Class,Survived
+644,0,3,"Samaan, Mr. Harold",male,21.8,1,0,SOTON/OQ 41274,17.91,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+645,0,3,"Rogers, Master. Frank",male,12.0,0,1,326479,14.64,Unknown,S,Master,0,U,2,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+646,1,1,"Caldwell, Mr. Frank",male,39.0,0,2,SC/Paris 123478,31.2,D72,C,Mr,1,D,3,0,Small (2-4),Adult (30-54),High (£25-60),Cherbourg,1st Class,Survived
+647,0,1,"Glynn, Mrs. Rose",female,38.8,0,0,PC 320258,53.01,Unknown,S,Mrs,0,U,1,1,Solo,Adult (30-54),High (£25-60),Southampton,1st Class,Did Not Survive
+648,0,3,"Moran, Mr. James",male,14.4,1,0,274354,8.44,G101,S,Mr,1,G,2,0,Small (2-4),Teen (12-17),Low (<£10),Southampton,3rd Class,Did Not Survive
+649,0,3,"Sirayanian, Master. Peter",male,12.0,3,2,S.O./P.P. 16513,5.79,Unknown,C,Master,0,U,6,0,Large (5+),Teen (12-17),Low (<£10),Cherbourg,3rd Class,Did Not Survive
+650,0,1,"Spencer, Miss. Elizabeth",female,12.0,2,2,W./C. 169822,23.25,D7,C,Miss,1,D,5,0,Large (5+),Teen (12-17),Medium (£10-25),Cherbourg,1st Class,Did Not Survive
+651,0,3,"Ostby, Master. Frederick",male,12.0,1,1,204207,17.24,Unknown,S,Master,0,U,3,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+652,0,3,"Harper, Miss. Sarah",female,33.8,0,0,A/5 375981,7.31,Unknown,S,Miss,0,U,1,1,Solo,Adult (30-54),Low (<£10),Southampton,3rd Class,Did Not Survive
+653,0,2,"Sandstrom, Mr. Daniel",male,22.2,0,2,279870,18.02,Unknown,S,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+654,1,3,"Arnold-Franchi, Mr. Edgar",male,33.2,0,3,349829,8.87,Unknown,S,Mr,0,U,4,0,Small (2-4),Adult (30-54),Low (<£10),Southampton,3rd Class,Survived
+655,0,2,"Devaney, Mr. Walter",male,39.2,0,1,W./C. 260868,19.02,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+656,0,2,"Todoroff, Mr. Patrick",male,49.7,1,0,A/5 274013,12.58,Unknown,Q,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Queenstown,2nd Class,Did Not Survive
+657,0,2,"Moubarek, Miss. Margaret",female,28.7,0,0,S.O./P.P. 365628,26.62,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),High (£25-60),Southampton,2nd Class,Did Not Survive
+658,0,1,"Chaffee, Mr. Thomas",male,45.2,0,0,52032,132.7,B74,S,Mr,1,B,1,1,Solo,Adult (30-54),Luxury (£60+),Southampton,1st Class,Did Not Survive
+659,1,3,"Vestrom, Miss. Anna",female,32.2,0,1,282990,14.77,Unknown,C,Miss,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Cherbourg,3rd Class,Survived
+660,1,3,"Rice, Mr. Ernest",male,27.0,1,1,348000,12.78,E17,S,Mr,1,E,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+661,0,1,"Jenkin, Mr. Daniel",male,71.9,1,0,W./C. 181078,141.2,E114,S,Mr,1,E,2,0,Small (2-4),Senior (55+),Luxury (£60+),Southampton,1st Class,Did Not Survive
+662,1,3,"Turpin, Mr. Albert",male,25.5,0,0,STON/O2. 161071,10.77,Unknown,C,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Cherbourg,3rd Class,Survived
+663,0,3,"Beesley, Master. Albert",male,12.0,2,1,159551,28.09,Unknown,C,Master,0,U,4,0,Small (2-4),Teen (12-17),High (£25-60),Cherbourg,3rd Class,Did Not Survive
+664,1,1,"Masselmani, Mr. Albert",male,38.7,0,0,STON/O2. 311216,82.81,C95,C,Mr,1,C,1,1,Solo,Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Survived
+665,0,3,"Kraeff, Master. Martin",male,12.0,3,1,SC/Paris 293045,14.41,Unknown,S,Master,0,U,5,0,Large (5+),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+666,1,3,"Nye, Miss. Anna",female,1.5,0,1,S.O./P.P. 276028,17.17,Unknown,C,Miss,0,U,2,0,Small (2-4),Child (0-11),Medium (£10-25),Cherbourg,3rd Class,Survived
+667,0,3,"Caldwell, Mr. George",male,17.1,0,0,241790,12.46,Unknown,S,Mr,0,U,1,1,Solo,Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+668,1,1,"Chaffee, Master. Arthur",male,6.7,0,2,A/5 23000,134.31,B115,C,Master,1,B,3,0,Small (2-4),Child (0-11),Luxury (£60+),Cherbourg,1st Class,Survived
+669,0,3,"Asplund, Mr. Frank",male,28.4,3,0,112611,29.66,G115,C,Mr,1,G,4,0,Small (2-4),Young Adult (18-29),High (£25-60),Cherbourg,3rd Class,Did Not Survive
+670,0,3,"Faunthorpe, Mr. Joseph",male,21.2,0,1,278202,11.22,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+671,0,3,"Novel, Master. Johan",male,12.0,3,2,159238,11.27,Unknown,S,Master,0,U,6,0,Large (5+),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+672,0,3,"O'Dwyer, Mr. Hugh",male,18.8,0,0,241999,7.48,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+673,0,3,"Rugg, Master. Edward",male,12.0,1,1,323490,17.52,Unknown,S,Master,0,U,3,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+674,1,1,"Devaney, Mr. Thomas",male,38.7,1,0,CA 56372,31.75,C107,S,Mr,1,C,2,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,1st Class,Survived
+675,0,3,"Williams, Mr. Joseph",male,30.3,1,0,S.O./P.P. 267208,15.95,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+676,0,3,"Staneff, Mr. Edgar",male,27.0,1,0,90752,12.01,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+677,1,2,"Celotti, Mr. Samuel",male,49.9,0,0,SC/Paris 370627,34.07,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),High (£25-60),Southampton,2nd Class,Survived
+678,0,3,"Johnson, Mr. Johan",male,14.4,1,0,145219,13.42,Unknown,S,Mr,0,U,2,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+679,1,1,"Kink, Mr. William",male,43.6,0,0,86617,67.62,B92,S,Mr,1,B,1,1,Solo,Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+680,1,1,"Samaan, Mrs. Elisabeth",female,38.8,0,0,S.O./P.P. 344991,42.83,Unknown,S,Mrs,0,U,1,1,Solo,Adult (30-54),High (£25-60),Southampton,1st Class,Survived
+681,0,2,"Saundercock, Mr. Albert",male,33.4,0,0,STON/O2. 369120,16.5,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+682,0,3,"Chronopoulos, Mr. Martin",male,27.0,0,0,S.O./P.P. 157543,15.5,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+683,1,1,"Andersson, Miss. Bertha",female,14.1,2,0,PC 108784,110.38,Unknown,S,Miss,0,U,3,0,Small (2-4),Teen (12-17),Luxury (£60+),Southampton,1st Class,Survived
+684,1,1,"Chronopoulos, Mr. Arthur",male,38.7,1,1,78803,111.21,Unknown,S,Mr,0,U,3,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+685,0,3,"Goodwin, Mr. Daniel",male,27.0,0,0,126579,7.68,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+686,0,3,"Fortune, Mr. Edward",male,28.3,0,0,68574,9.35,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+687,1,2,"Andersson, Master. James",male,8.9,0,1,W./C. 279210,14.05,Unknown,S,Master,0,U,2,0,Small (2-4),Child (0-11),Medium (£10-25),Southampton,2nd Class,Survived
+688,1,3,"Ahlin, Master. Owen",male,2.5,1,1,74903,23.68,Unknown,S,Master,0,U,3,0,Small (2-4),Child (0-11),Medium (£10-25),Southampton,3rd Class,Survived
+689,0,3,"Lennon, Master. William",male,12.0,0,1,A/5 313956,17.53,Unknown,S,Master,0,U,2,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+690,0,3,"Spencer, Mr. Thomas",male,29.7,0,0,17331,5.15,Unknown,Q,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Queenstown,3rd Class,Did Not Survive
+691,0,3,"Chronopoulos, Mr. Owen",male,29.6,0,0,PC 274343,10.25,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+692,0,3,"Chaffee, Mr. Charles",male,22.2,1,1,CA 232346,11.97,Unknown,S,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+693,0,3,"Hewlett, Mrs. Nora",female,27.5,0,4,STON/O2. 379481,10.61,Unknown,C,Mrs,0,U,5,0,Large (5+),Young Adult (18-29),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+694,1,3,"Harper, Miss. Mabel",female,40.9,0,0,370210,16.62,Unknown,S,Miss,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Survived
+695,0,1,"Novel, Mr. Joseph",male,38.7,0,0,SC/Paris 366060,47.7,A126,C,Mr,1,A,1,1,Solo,Adult (30-54),High (£25-60),Cherbourg,1st Class,Did Not Survive
+696,0,2,"Chaffee, Mrs. Elizabeth",female,32.5,0,0,CA 220042,22.61,Unknown,C,Mrs,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Cherbourg,2nd Class,Did Not Survive
+697,0,3,"Beesley, Mr. Thomas",male,20.4,0,0,PC 321930,7.56,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+698,0,3,"Nye, Miss. Ellen",female,21.8,1,1,321243,10.33,Unknown,S,Miss,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+699,0,3,"Skoog, Mr. Karl",male,39.1,0,0,87266,24.19,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+700,1,1,"Backstrom, Mrs. Mary",female,51.8,0,0,45771,55.09,A46,C,Mrs,1,A,1,1,Solo,Adult (30-54),High (£25-60),Cherbourg,1st Class,Survived
+701,1,1,"Ilett, Master. Charles",male,12.0,2,2,356596,36.46,D120,S,Master,1,D,5,0,Large (5+),Teen (12-17),High (£25-60),Southampton,1st Class,Survived
+702,0,1,"Meyer, Mr. Daniel",male,45.4,0,0,26566,138.34,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Luxury (£60+),Southampton,1st Class,Did Not Survive
+703,1,1,"Nosworthy, Miss. Elsie",female,28.0,3,0,301853,62.51,C43,S,Miss,1,C,4,0,Small (2-4),Young Adult (18-29),Luxury (£60+),Southampton,1st Class,Survived
+704,0,3,"Moubarek, Miss. Margaret",female,26.8,0,2,300342,6.35,Unknown,S,Miss,0,U,3,0,Small (2-4),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+705,0,3,"Crease, Mr. John",male,22.6,0,0,208074,13.08,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+706,0,2,"Futrelle, Mr. James",male,43.1,1,0,STON/O2. 192911,37.44,Unknown,C,Mr,0,U,2,0,Small (2-4),Adult (30-54),High (£25-60),Cherbourg,2nd Class,Did Not Survive
+707,0,2,"Nosworthy, Mr. Charles",male,30.2,0,0,STON/O2. 225969,26.73,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),High (£25-60),Southampton,2nd Class,Did Not Survive
+708,1,2,"Waelens, Miss. Elizabeth",female,31.6,1,2,169861,12.72,D6,S,Miss,1,D,4,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Survived
+709,1,3,"Novel, Miss. Louise",female,21.8,3,1,318275,16.45,F97,S,Miss,1,F,5,0,Large (5+),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+710,0,3,"Moubarek, Master. Charles",male,12.0,1,2,117955,6.06,Unknown,S,Master,0,U,4,0,Small (2-4),Teen (12-17),Low (<£10),Southampton,3rd Class,Did Not Survive
+711,0,3,"Carrau, Master. Richard",male,12.0,2,2,CA 115779,16.32,Unknown,C,Master,0,U,5,0,Large (5+),Teen (12-17),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+712,1,1,"Chronopoulos, Mr. Robert",male,14.9,1,0,SOTON/OQ 220778,228.47,Unknown,C,Mr,0,U,2,0,Small (2-4),Teen (12-17),Luxury (£60+),Cherbourg,1st Class,Survived
+713,0,3,"Dowdell, Mr. Charles",male,26.2,0,0,SOTON/OQ 288430,10.9,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+714,0,3,"Ahlin, Mr. Richard",male,20.0,0,0,114897,11.4,Unknown,Q,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+715,1,1,"Moen, Mr. Frederick",male,34.1,0,0,S.O./P.P. 107800,38.73,B120,C,Mr,1,B,1,1,Solo,Adult (30-54),High (£25-60),Cherbourg,1st Class,Survived
+716,0,2,"West, Mr. John",male,31.6,0,0,STON/O2. 252476,29.15,D77,S,Mr,1,D,1,1,Solo,Adult (30-54),High (£25-60),Southampton,2nd Class,Did Not Survive
+717,0,3,"Johnson, Mr. Robert",male,38.1,3,0,A/5 348712,15.93,Unknown,S,Mr,0,U,4,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+718,1,3,"Masselmani, Miss. Alice",female,13.1,0,1,172812,6.74,Unknown,S,Miss,0,U,2,0,Small (2-4),Teen (12-17),Low (<£10),Southampton,3rd Class,Survived
+719,0,3,"Allen, Master. Joseph",male,12.0,1,1,25278,9.7,Unknown,S,Master,0,U,3,0,Small (2-4),Teen (12-17),Low (<£10),Southampton,3rd Class,Did Not Survive
+720,0,1,"Moran, Mr. Peter",male,46.7,0,0,174576,89.24,A105,S,Mr,1,A,1,1,Solo,Adult (30-54),Luxury (£60+),Southampton,1st Class,Did Not Survive
+721,0,3,"Faunthorpe, Mr. Edward",male,26.9,1,0,272274,12.31,Unknown,C,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+722,0,1,"Hood, Mr. Alfred",male,30.1,0,0,SOTON/OQ 74108,63.46,C85,C,Mr,1,C,1,1,Solo,Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Did Not Survive
+723,0,3,"Spencer, Mr. Oscar",male,39.8,0,0,PC 153941,8.21,Unknown,Q,Mr,0,U,1,1,Solo,Adult (30-54),Low (<£10),Queenstown,3rd Class,Did Not Survive
+724,0,3,"Panula, Mr. Arthur",male,37.3,1,3,367951,16.38,Unknown,S,Mr,0,U,5,0,Large (5+),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+725,0,3,"Skoog, Mr. Johan",male,15.0,0,0,SOTON/OQ 28250,7.05,Unknown,S,Mr,0,U,1,1,Solo,Teen (12-17),Low (<£10),Southampton,3rd Class,Did Not Survive
+726,0,1,"Andreasson, Mr. Walter",male,57.9,2,0,W./C. 377324,56.63,A137,C,Mr,1,A,3,0,Small (2-4),Senior (55+),High (£25-60),Cherbourg,1st Class,Did Not Survive
+727,0,2,"Faunthorpe, Mr. Alfred",male,33.3,0,0,PC 165935,8.69,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Low (<£10),Southampton,2nd Class,Did Not Survive
+728,0,2,"Slocovski, Mr. Victor",male,32.9,0,1,A/5 51992,16.4,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+729,0,1,"Devaney, Master. Oscar",male,12.0,3,2,94066,60.56,E17,S,Master,1,E,6,0,Large (5+),Teen (12-17),Luxury (£60+),Southampton,1st Class,Did Not Survive
+730,0,2,"Laroche, Mr. Edgar",male,38.2,0,2,346264,58.05,Unknown,S,Mr,0,U,3,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,2nd Class,Did Not Survive
+731,0,3,"Ostby, Mr. Joseph",male,40.2,0,0,68105,14.76,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+732,0,3,"Rice, Mr. Victor",male,20.4,0,0,SC/Paris 395441,10.63,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+733,0,3,"Cann, Master. Joseph",male,12.0,1,2,STON/O2. 105362,17.41,Unknown,S,Master,0,U,4,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+734,0,3,"Heikkinen, Mr. William",male,19.4,1,0,338533,31.78,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),High (£25-60),Southampton,3rd Class,Did Not Survive
+735,1,2,"Beesley, Mr. John",male,35.1,0,0,CA 324778,21.1,Unknown,C,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Cherbourg,2nd Class,Survived
+736,0,3,"Hewlett, Mr. Owen",male,43.0,0,2,247873,10.86,Unknown,S,Mr,0,U,3,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+737,1,1,"Holverson, Mlle. Mabel",female,49.6,0,0,236129,39.53,Unknown,S,Miss,0,U,1,1,Solo,Adult (30-54),High (£25-60),Southampton,1st Class,Survived
+738,1,2,"Chaffee, Master. Joseph",male,12.0,2,2,CA 104565,42.79,Unknown,S,Master,0,U,5,0,Large (5+),Teen (12-17),High (£25-60),Southampton,2nd Class,Survived
+739,1,1,"Ilett, Lady. Elsie",female,44.6,1,0,SOTON/OQ 368753,87.59,A3,S,Rare,1,A,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+740,0,3,"Faunthorpe, Master. Robert",male,12.0,1,2,381433,18.76,Unknown,S,Master,0,U,4,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+741,1,1,"McCarthy, Lady. Sarah",female,12.0,1,2,SOTON/OQ 361687,129.67,Unknown,C,Rare,0,U,4,0,Small (2-4),Teen (12-17),Luxury (£60+),Cherbourg,1st Class,Survived
+742,1,2,"Wheadon, Master. Anders",male,3.6,2,2,A/5 216934,15.54,Unknown,S,Master,0,U,5,0,Large (5+),Child (0-11),Medium (£10-25),Southampton,2nd Class,Survived
+743,1,3,"McGowan, Master. Alfred",male,12.0,2,2,SC/Paris 187826,22.57,Unknown,C,Master,0,U,5,0,Large (5+),Teen (12-17),Medium (£10-25),Cherbourg,3rd Class,Survived
+744,0,2,"Vander Planke, Mrs. Edith",female,33.3,0,0,77041,13.96,Unknown,S,Mrs,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+745,1,1,"West, Mrs. Mabel",female,17.6,0,2,A/5 281042,70.85,B81,S,Mrs,1,B,3,0,Small (2-4),Teen (12-17),Luxury (£60+),Southampton,1st Class,Survived
+746,0,3,"Staneff, Mr. Hugh",male,19.7,0,0,PC 106018,8.33,F42,Q,Mr,1,F,1,1,Solo,Young Adult (18-29),Low (<£10),Queenstown,3rd Class,Did Not Survive
+747,0,3,"Nye, Mr. James",male,39.0,0,4,304049,6.86,Unknown,S,Mr,0,U,5,0,Large (5+),Adult (30-54),Low (<£10),Southampton,3rd Class,Did Not Survive
+748,0,1,"Hewlett, Mr. Martin",male,45.6,0,1,98235,39.65,C55,S,Mr,1,C,2,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,1st Class,Did Not Survive
+749,0,2,"Caldwell, Mr. Frederick",male,25.7,1,2,139057,22.45,Unknown,S,Mr,0,U,4,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+750,1,3,"Dean, Master. Arthur",male,2.2,1,1,SOTON/OQ 65611,27.63,Unknown,S,Master,0,U,3,0,Small (2-4),Child (0-11),High (£25-60),Southampton,3rd Class,Survived
+751,1,3,"Christmann, Miss. Jane",female,21.8,0,0,321534,12.42,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+752,0,3,"Sirayanian, Miss. Rose",female,27.2,1,0,308402,10.0,Unknown,C,Miss,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+753,0,3,"Palsson, Mr. Thomas",male,24.6,0,0,58523,5.34,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+754,0,2,"Bonnell, Mr. William",male,23.2,0,0,213687,12.22,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+755,0,1,"Hewlett, Mr. Richard",male,38.7,0,0,A/5 369117,124.7,C25,C,Mr,1,C,1,1,Solo,Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Did Not Survive
+756,0,1,"Harper, Mr. Ernest",male,25.1,2,0,231530,208.96,Unknown,S,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Luxury (£60+),Southampton,1st Class,Did Not Survive
+757,0,3,"Moran, Mr. Daniel",male,41.7,0,3,349534,5.35,Unknown,S,Mr,0,U,4,0,Small (2-4),Adult (30-54),Low (<£10),Southampton,3rd Class,Did Not Survive
+758,0,3,"Hood, Mr. Henry",male,26.5,0,0,260405,15.05,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+759,1,3,"Glynn, Master. Oscar",male,12.0,1,1,298879,13.55,Unknown,S,Master,0,U,3,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Survived
+760,0,3,"Saundercock, Miss. Nora",female,12.0,3,2,142844,13.26,Unknown,S,Miss,0,U,6,0,Large (5+),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+761,0,3,"Christmann, Master. Edgar",male,8.6,1,1,216022,8.37,Unknown,S,Master,0,U,3,0,Small (2-4),Child (0-11),Low (<£10),Southampton,3rd Class,Did Not Survive
+762,0,3,"Icard, Mr. Hugh",male,20.4,2,2,120660,8.06,Unknown,S,Mr,0,U,5,0,Large (5+),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+763,0,1,"Andersson, Rev. Oscar",male,32.0,1,0,16975,90.57,D118,S,Rare,1,D,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Did Not Survive
+764,0,3,"McDermott, Mr. Peter",male,18.8,0,0,333351,11.55,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+765,0,2,"Ahlin, Mr. Henry",male,32.9,0,0,110035,36.6,D49,C,Mr,1,D,1,1,Solo,Adult (30-54),High (£25-60),Cherbourg,2nd Class,Did Not Survive
+766,1,3,"Celotti, Miss. Grace",female,21.8,0,0,292372,4.5,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Survived
+767,0,3,"Heikkinen, Mr. Arthur",male,21.9,0,1,SC/Paris 264304,12.21,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+768,0,3,"Moutal, Mr. Karl",male,18.0,0,2,W./C. 383866,17.18,Unknown,S,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+769,0,3,"Moen, Master. Samuel",male,12.0,4,2,CA 264856,9.04,Unknown,S,Master,0,U,7,0,Large (5+),Teen (12-17),Low (<£10),Southampton,3rd Class,Did Not Survive
+770,0,1,"Moubarek, Mr. Frank",male,51.7,0,0,CA 312201,35.81,A69,C,Mr,1,A,1,1,Solo,Adult (30-54),High (£25-60),Cherbourg,1st Class,Did Not Survive
+771,0,2,"Nye, Mr. Martin",male,31.8,0,0,CA 20908,23.46,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+772,0,3,"Crease, Mr. Frank",male,26.0,0,0,325673,9.42,Unknown,C,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Cherbourg,3rd Class,Did Not Survive
+773,0,1,"Harper, Mr. Victor",male,26.9,0,0,STON/O2. 257634,70.15,Unknown,C,Mr,0,U,1,1,Solo,Young Adult (18-29),Luxury (£60+),Cherbourg,1st Class,Did Not Survive
+774,1,1,"Bonnell, Mr. Ernest",male,39.6,1,0,SOTON/OQ 268047,129.85,D127,C,Mr,1,D,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Survived
+775,1,3,"Heikkinen, Mrs. Martha",female,2.5,2,2,S.O./P.P. 26761,14.77,Unknown,S,Mrs,0,U,5,0,Large (5+),Child (0-11),Medium (£10-25),Southampton,3rd Class,Survived
+776,1,2,"Staneff, Miss. Clara",female,47.6,2,1,STON/O2. 196248,23.72,Unknown,S,Miss,0,U,4,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Survived
+777,0,1,"Coxon, Mr. Charles",male,23.0,1,0,SC/Paris 249670,47.45,Unknown,Q,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),High (£25-60),Queenstown,1st Class,Did Not Survive
+778,0,2,"Carrau, Mr. Charles",male,24.9,0,0,275974,15.38,F31,S,Mr,1,F,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+779,0,3,"Nicola-Yarred, Mr. Hugh",male,23.1,1,0,62058,6.11,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+780,0,3,"Emir, Mr. Hugh",male,24.8,0,0,13453,14.67,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+781,0,3,"Sandstrom, Mr. Harold",male,25.6,1,1,199081,6.8,Unknown,Q,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Low (<£10),Queenstown,3rd Class,Did Not Survive
+782,0,1,"Uruchurtu, Mr. Edward",male,33.1,0,0,CA 250518,51.05,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),High (£25-60),Southampton,1st Class,Did Not Survive
+783,0,3,"Goodwin, Mr. George",male,48.4,0,0,281239,7.57,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Low (<£10),Southampton,3rd Class,Did Not Survive
+784,1,2,"Beesley, Mrs. Hilda",female,45.8,0,0,356122,13.92,Unknown,S,Mrs,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Survived
+785,0,2,"Christmann, Mr. Samuel",male,35.3,0,0,W./C. 377415,19.36,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+786,0,2,"Cumings, Mr. Harold",male,26.9,1,1,SOTON/OQ 86997,14.18,Unknown,S,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+787,1,3,"Ilett, Miss. Elsie",female,21.8,2,0,350135,11.12,Unknown,Q,Miss,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Queenstown,3rd Class,Survived
+788,1,2,"Devaney, Miss. Sofia",female,1.2,1,1,282876,24.56,Unknown,S,Miss,0,U,3,0,Small (2-4),Child (0-11),Medium (£10-25),Southampton,2nd Class,Survived
+789,1,1,"Jenkin, Miss. Sarah",female,31.5,1,1,24623,186.49,Unknown,S,Miss,0,U,3,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+790,1,2,"Ahlin, Miss. Hilda",female,23.5,1,0,393771,15.25,E67,C,Miss,1,E,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Cherbourg,2nd Class,Survived
+791,1,1,"Celotti, Miss. Margaret",female,9.8,1,2,SOTON/OQ 396326,154.75,C61,C,Miss,1,C,4,0,Small (2-4),Child (0-11),Luxury (£60+),Cherbourg,1st Class,Survived
+792,0,2,"Backstrom, Mr. Frank",male,21.6,0,0,A/5 359659,17.34,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+793,0,3,"Jenkin, Mr. Walter",male,14.5,0,2,110954,9.61,Unknown,S,Mr,0,U,3,0,Small (2-4),Teen (12-17),Low (<£10),Southampton,3rd Class,Did Not Survive
+794,1,1,"Woolner, Mrs. Elizabeth",female,39.8,0,0,CA 78190,26.91,D20,S,Mrs,1,D,1,1,Solo,Adult (30-54),High (£25-60),Southampton,1st Class,Survived
+795,0,1,"Jenkin, Mr. Karl",male,13.4,2,2,W./C. 231995,260.49,Unknown,C,Mr,0,U,5,0,Large (5+),Teen (12-17),Luxury (£60+),Cherbourg,1st Class,Did Not Survive
+796,0,3,"Rugg, Mr. Albert",male,27.4,0,1,SC/Paris 77835,10.07,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+797,0,3,"Icard, Mr. Ernest",male,18.3,0,1,S.O./P.P. 203636,10.89,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+798,0,2,"Panula, Mr. Samuel",male,34.3,0,0,71730,15.93,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+799,0,3,"Vander Planke, Mr. George",male,27.0,0,0,169993,6.55,Unknown,Q,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Queenstown,3rd Class,Did Not Survive
+800,0,2,"Hewlett, Mr. Martin",male,42.9,1,0,228929,21.46,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+801,0,2,"Nosworthy, Mr. Ernest",male,41.4,0,1,SOTON/OQ 79630,24.64,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+802,0,2,"Sirayanian, Mr. George",male,23.9,0,0,STON/O2. 56826,15.64,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+803,0,3,"Faunthorpe, Mr. Daniel",male,27.0,0,0,242310,9.62,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+804,0,2,"Caldwell, Mr. Richard",male,37.6,0,0,347596,21.09,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+805,1,1,"McCarthy, Master. Joseph",male,6.3,4,2,SC/Paris 273527,125.55,Unknown,S,Master,0,U,7,0,Large (5+),Child (0-11),Luxury (£60+),Southampton,1st Class,Survived
+806,0,1,"Heikkinen, Mr. Harold",male,37.4,0,0,SOTON/OQ 242904,31.03,E83,S,Mr,1,E,1,1,Solo,Adult (30-54),High (£25-60),Southampton,1st Class,Did Not Survive
+807,1,2,"Heikkinen, Mrs. Sarah",female,22.8,1,0,CA 22612,21.44,Unknown,C,Mrs,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Cherbourg,2nd Class,Survived
+808,1,2,"Saundercock, Mrs. Helen",female,31.2,0,2,143984,24.85,Unknown,S,Mrs,0,U,3,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Survived
+809,0,3,"Palsson, Mr. Patrick",male,33.7,0,0,166250,8.93,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Low (<£10),Southampton,3rd Class,Did Not Survive
+810,0,3,"Nosworthy, Master. Arthur",male,12.0,0,1,PC 323002,30.19,Unknown,S,Master,0,U,2,0,Small (2-4),Teen (12-17),High (£25-60),Southampton,3rd Class,Did Not Survive
+811,1,3,"Vestrom, Mr. Harold",male,23.9,0,0,223425,4.5,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Survived
+812,0,3,"Heikkinen, Mr. Harold",male,21.7,0,0,63220,6.42,Unknown,Q,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Queenstown,3rd Class,Did Not Survive
+813,0,3,"Woolner, Mr. Hugh",male,28.8,1,0,116670,10.24,Unknown,Q,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+814,0,3,"Glynn, Mr. Oscar",male,58.2,0,2,31911,24.88,F75,S,Mr,1,F,3,0,Small (2-4),Senior (55+),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+815,1,1,"Stewart, Miss. Ellen",female,1.8,0,2,W./C. 209309,248.57,Unknown,C,Miss,0,U,3,0,Small (2-4),Child (0-11),Luxury (£60+),Cherbourg,1st Class,Survived
+816,1,1,"Cann, Mrs. Lily",female,26.0,0,0,S.O./P.P. 305216,35.69,A102,Q,Mrs,1,A,1,1,Solo,Young Adult (18-29),High (£25-60),Queenstown,1st Class,Survived
+817,0,1,"Mamee, Mr. Oscar",male,24.6,0,0,STON/O2. 367617,97.39,Unknown,C,Mr,0,U,1,1,Solo,Young Adult (18-29),Luxury (£60+),Cherbourg,1st Class,Did Not Survive
+818,0,2,"Holverson, Mr. Walter",male,32.9,0,0,STON/O2. 189112,37.68,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),High (£25-60),Southampton,2nd Class,Did Not Survive
+819,0,3,"Williams, Mr. Owen",male,20.9,0,0,362691,6.97,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+820,0,2,"Faunthorpe, Mr. Henry",male,32.9,0,0,W./C. 351451,11.49,D114,S,Mr,1,D,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+821,0,3,"Sheerlinck, Mr. Martin",male,36.9,0,0,375444,7.48,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Low (<£10),Southampton,3rd Class,Did Not Survive
+822,1,1,"Cumings, Lady. Clara",female,24.8,0,0,W./C. 381823,36.9,A78,C,Rare,1,A,1,1,Solo,Young Adult (18-29),High (£25-60),Cherbourg,1st Class,Survived
+823,1,2,"Arnold-Franchi, Mrs. Lily",female,31.2,0,0,SOTON/OQ 119621,21.44,F102,S,Mrs,1,F,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Survived
+824,1,3,"Beesley, Miss. Alice",female,28.6,0,0,367765,14.45,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+825,0,2,"Rice, Mr. Alfred",male,32.9,0,1,PC 284244,37.74,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,2nd Class,Did Not Survive
+826,1,1,"Coxon, Master. Alfred",male,5.9,1,2,W./C. 303662,81.04,Unknown,C,Master,0,U,4,0,Small (2-4),Child (0-11),Luxury (£60+),Cherbourg,1st Class,Survived
+827,0,2,"Celotti, Mr. John",male,27.4,0,0,STON/O2. 236779,22.47,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+828,1,3,"Nye, Miss. Julia",female,22.3,0,0,PC 34623,8.18,Unknown,C,Miss,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Cherbourg,3rd Class,Survived
+829,1,3,"Asplund, Master. Daniel",male,12.0,0,2,SOTON/OQ 23302,26.05,Unknown,C,Master,0,U,3,0,Small (2-4),Teen (12-17),High (£25-60),Cherbourg,3rd Class,Survived
+830,0,3,"Glynn, Master. Joseph",male,12.0,4,1,A/5 42948,16.64,Unknown,C,Master,0,U,6,0,Large (5+),Teen (12-17),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+831,0,1,"Waelens, Mr. Daniel",male,50.0,0,0,SC/Paris 134968,434.44,Unknown,C,Mr,0,U,1,1,Solo,Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Did Not Survive
+832,0,3,"Spencer, Mr. Thomas",male,27.0,0,0,60159,9.19,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+833,1,3,"Allen, Miss. Sofia",female,7.9,3,1,44093,10.14,Unknown,C,Miss,0,U,5,0,Large (5+),Child (0-11),Medium (£10-25),Cherbourg,3rd Class,Survived
+834,1,1,"Carrau, Master. Oscar",male,6.7,4,1,63386,152.59,E14,S,Master,1,E,6,0,Large (5+),Child (0-11),Luxury (£60+),Southampton,1st Class,Survived
+835,0,2,"Woolner, Miss. Clara",female,28.7,0,0,W./C. 337159,17.07,E119,S,Miss,1,E,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+836,0,3,"Rogers, Mr. William",male,36.1,1,0,PC 66626,14.31,Unknown,C,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+837,1,3,"Asplund, Miss. Mary",female,21.8,1,0,CA 262391,14.4,Unknown,S,Miss,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+838,1,3,"Palsson, Mrs. Mary",female,28.0,0,0,351681,7.22,Unknown,S,Mrs,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Survived
+839,0,3,"Vander Planke, Mr. Ernest",male,27.0,0,0,STON/O2. 14237,16.0,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+840,1,1,"Staneff, Miss. Elisabeth",female,20.6,1,0,PC 115052,50.17,B18,C,Miss,1,B,2,0,Small (2-4),Young Adult (18-29),High (£25-60),Cherbourg,1st Class,Survived
+841,1,1,"Harris, Mr. Daniel",male,54.2,0,1,STON/O2. 333015,30.9,C42,S,Mr,1,C,2,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,1st Class,Survived
+842,0,3,"Nye, Mr. Frank",male,18.5,0,2,373447,11.34,Unknown,Q,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+843,1,3,"Devaney, Mrs. Sofia",female,49.1,0,2,200220,5.11,F8,Q,Mrs,1,F,3,0,Small (2-4),Adult (30-54),Low (<£10),Queenstown,3rd Class,Survived
+844,0,3,"Backstrom, Mrs. Julia",female,37.0,0,0,PC 158950,10.28,Unknown,S,Mrs,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+845,0,2,"Moen, Mr. Walter",male,24.2,0,0,102315,39.09,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),High (£25-60),Southampton,2nd Class,Did Not Survive
+846,1,3,"Nosworthy, Miss. Margaret",female,21.8,0,1,SC/Paris 135907,17.04,Unknown,S,Miss,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+847,1,3,"Ilett, Miss. Hilda",female,37.0,0,0,78574,4.5,Unknown,S,Miss,0,U,1,1,Solo,Adult (30-54),Low (<£10),Southampton,3rd Class,Survived
+848,1,2,"Sheerlinck, Miss. Hilda",female,29.9,1,1,PC 34219,17.68,Unknown,S,Miss,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Survived
+849,0,3,"Masselmani, Mr. Patrick",male,27.1,0,1,156839,7.8,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+850,0,3,"Fortune, Mr. Henry",male,24.7,0,0,332377,18.08,Unknown,C,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+851,0,3,"Kink, Mr. Johan",male,26.9,1,0,178728,9.62,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+852,0,1,"Skoog, Mr. Harold",male,36.0,1,0,SOTON/OQ 350649,33.49,B52,S,Mr,1,B,2,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,1st Class,Did Not Survive
+853,1,3,"Novel, Miss. Sofia",female,24.0,3,0,206139,17.06,Unknown,S,Miss,0,U,4,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+854,1,1,"Jenkin, Mr. Martin",male,38.7,0,2,S.O./P.P. 335648,204.38,D120,S,Mr,1,D,3,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+855,1,1,"Holverson, Mrs. Sofia",female,41.2,0,0,SC/Paris 132573,109.14,A92,C,Mrs,1,A,1,1,Solo,Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Survived
+856,1,3,"Bing, Master. Henry",male,12.0,2,1,129402,10.12,Unknown,S,Master,0,U,4,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Survived
+857,1,2,"Emir, Mrs. Sarah",female,35.0,1,0,W./C. 153898,13.0,Unknown,S,Mrs,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Survived
+858,0,3,"Bing, Miss. Edith",female,15.8,0,0,STON/O2. 221713,10.64,Unknown,S,Miss,0,U,1,1,Solo,Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+859,0,3,"Celotti, Master. George",male,3.9,1,1,129316,10.06,Unknown,S,Master,0,U,3,0,Small (2-4),Child (0-11),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+860,0,3,"Moen, Mr. Edgar",male,19.3,2,0,55023,17.68,Unknown,S,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+861,0,2,"Fortune, Mr. Hugh",male,30.7,0,0,S.O./P.P. 25783,48.71,Unknown,C,Mr,0,U,1,1,Solo,Adult (30-54),High (£25-60),Cherbourg,2nd Class,Did Not Survive
+862,1,3,"Cumings, Miss. Violet",female,21.8,0,0,188164,12.83,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+863,0,2,"Coxon, Mr. Richard",male,27.7,0,0,307574,19.58,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+864,1,2,"Devaney, Miss. Marie",female,28.7,0,1,PC 214805,19.53,E49,S,Miss,1,E,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Survived
+865,1,3,"Ford, Mr. Richard",male,20.5,0,2,S.O./P.P. 103132,7.54,G126,S,Mr,1,G,3,0,Small (2-4),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Survived
+866,1,3,"Harper, Mrs. Mabel",female,37.0,0,0,S.O./P.P. 46689,7.49,Unknown,S,Mrs,0,U,1,1,Solo,Adult (30-54),Low (<£10),Southampton,3rd Class,Survived
+867,1,3,"Woolner, Mrs. Marie",female,24.9,0,0,S.O./P.P. 229369,6.46,Unknown,S,Mrs,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Survived
+868,0,3,"Rice, Master. Robert",male,12.0,1,1,W./C. 258921,11.07,Unknown,S,Master,0,U,3,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+869,1,1,"Dean, Mrs. Nora",female,30.2,0,0,84811,33.57,D64,S,Mrs,1,D,1,1,Solo,Adult (30-54),High (£25-60),Southampton,1st Class,Survived
+870,0,3,"Icard, Mr. Edgar",male,20.3,0,0,160948,11.1,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+871,1,1,"Ahlin, Miss. Marie",female,31.2,0,0,CA 140618,38.1,E111,C,Miss,1,E,1,1,Solo,Adult (30-54),High (£25-60),Cherbourg,1st Class,Survived
+872,0,3,"Moutal, Mr. Charles",male,39.8,1,0,135669,10.13,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+873,0,3,"Andreasson, Mr. Thomas",male,35.3,0,4,123904,13.18,Unknown,S,Mr,0,U,5,0,Large (5+),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+874,0,2,"Panula, Mr. Thomas",male,26.8,0,0,S.O./P.P. 180924,13.91,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+875,1,1,"Futrelle, Miss. Marguerite",female,7.3,2,1,W./C. 252170,126.43,D50,S,Miss,1,D,4,0,Small (2-4),Child (0-11),Luxury (£60+),Southampton,1st Class,Survived
+876,1,1,"Williams, Mlle. Rose",female,45.0,1,0,SC/Paris 251883,44.67,E63,C,Miss,1,E,2,0,Small (2-4),Adult (30-54),High (£25-60),Cherbourg,1st Class,Survived
+877,0,3,"Mamee, Master. Albert",male,12.3,1,1,328236,10.92,Unknown,S,Master,0,U,3,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+878,1,1,"Nasser, Mr. Owen",male,22.4,1,2,STON/O2. 103291,120.54,A137,C,Mr,1,A,4,0,Small (2-4),Young Adult (18-29),Luxury (£60+),Cherbourg,1st Class,Survived
+879,0,3,"Jenkin, Mr. Charles",male,29.6,0,2,323631,38.15,F52,S,Mr,1,F,3,0,Small (2-4),Young Adult (18-29),High (£25-60),Southampton,3rd Class,Did Not Survive
+880,1,1,"Bonnell, Mrs. Laina",female,27.1,0,0,186746,34.71,Unknown,S,Mrs,0,U,1,1,Solo,Young Adult (18-29),High (£25-60),Southampton,1st Class,Survived
+881,1,1,"Saundercock, Miss. Helen",female,50.9,1,0,CA 278697,53.39,C83,C,Miss,1,C,2,0,Small (2-4),Adult (30-54),High (£25-60),Cherbourg,1st Class,Survived
+882,1,1,"Bing, Miss. Marie",female,23.5,1,1,PC 122082,180.32,C45,S,Miss,1,C,3,0,Small (2-4),Young Adult (18-29),Luxury (£60+),Southampton,1st Class,Survived
+883,1,1,"O'Dwyer, Master. Edgar",male,3.8,0,1,PC 44611,125.99,C95,S,Master,1,C,2,0,Small (2-4),Child (0-11),Luxury (£60+),Southampton,1st Class,Survived
+884,0,3,"Sheerlinck, Mr. Peter",male,36.9,0,2,S.O./P.P. 308427,20.19,Unknown,S,Mr,0,U,3,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+885,0,3,"Harper, Mr. Edward",male,24.4,1,0,370513,15.44,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+886,0,3,"McDermott, Mr. Hugh",male,53.6,0,2,131857,16.59,Unknown,C,Mr,0,U,3,0,Small (2-4),Adult (30-54),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+887,1,3,"Hewlett, Miss. Catherine",female,2.9,1,2,137688,11.2,Unknown,S,Miss,0,U,4,0,Small (2-4),Child (0-11),Medium (£10-25),Southampton,3rd Class,Survived
+888,0,3,"Masselmani, Mr. Anders",male,27.0,0,1,SOTON/OQ 242640,9.8,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+889,1,3,"Moran, Miss. Louise",female,21.8,0,0,130067,9.84,Unknown,Q,Miss,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Queenstown,3rd Class,Survived
+890,1,1,"Andreasson, Miss. Grace",female,29.8,0,0,SOTON/OQ 210008,142.8,B114,C,Miss,1,B,1,1,Solo,Young Adult (18-29),Luxury (£60+),Cherbourg,1st Class,Survived
+891,1,1,"Asplund, Miss. Elisabeth",female,23.3,0,0,PC 75830,62.95,E53,S,Miss,1,E,1,1,Solo,Young Adult (18-29),Luxury (£60+),Southampton,1st Class,Survived
+892,1,3,"Turpin, Miss. Helen",female,12.0,1,2,327640,18.89,Unknown,S,Miss,0,U,4,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Survived
+893,0,3,"Holverson, Master. Ernest",male,12.0,1,1,STON/O2. 218794,14.98,Unknown,S,Master,0,U,3,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+894,0,3,"West, Mr. George",male,16.9,1,0,20386,9.76,Unknown,Q,Mr,0,U,2,0,Small (2-4),Teen (12-17),Low (<£10),Queenstown,3rd Class,Did Not Survive
+895,1,3,"Ahlin, Miss. Anna",female,30.5,0,0,CA 253086,5.93,Unknown,S,Miss,0,U,1,1,Solo,Adult (30-54),Low (<£10),Southampton,3rd Class,Survived
+896,0,3,"Devaney, Mr. Edward",male,27.0,1,0,PC 12191,23.29,G96,C,Mr,1,G,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+897,0,2,"Panula, Mr. Anders",male,17.3,0,0,W./C. 318443,20.75,D32,S,Mr,1,D,1,1,Solo,Teen (12-17),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+898,0,1,"West, Mr. Alfred",male,51.1,2,1,STON/O2. 277181,132.33,C15,S,Mr,1,C,4,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Did Not Survive
+899,1,2,"Glynn, Mr. Ernest",male,30.9,0,0,STON/O2. 340800,22.71,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Survived
+900,0,3,"McDermott, Mr. Edgar",male,20.8,0,3,PC 325699,15.8,Unknown,S,Mr,0,U,4,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+901,1,3,"Bonnell, Miss. Sofia",female,21.8,4,2,52125,8.87,Unknown,S,Miss,0,U,7,0,Large (5+),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Survived
+902,0,3,"Wheadon, Master. Richard",male,12.0,0,2,289551,8.55,Unknown,Q,Master,0,U,3,0,Small (2-4),Teen (12-17),Low (<£10),Queenstown,3rd Class,Did Not Survive
+903,0,3,"Bonnell, Mr. Charles",male,27.0,0,1,190561,18.06,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+904,1,2,"Turpin, Miss. Florence",female,12.0,2,1,60788,20.11,F107,S,Miss,1,F,4,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,2nd Class,Survived
+905,0,2,"Beesley, Mr. Frederick",male,39.7,0,0,113819,14.79,Unknown,C,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Cherbourg,2nd Class,Did Not Survive
+906,0,2,"O'Dwyer, Miss. Ethel",female,13.9,0,1,110602,19.7,Unknown,S,Miss,0,U,2,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+907,1,2,"Ilett, Mrs. Emily",female,14.5,0,0,A/5 54935,16.28,Unknown,S,Mrs,0,U,1,1,Solo,Teen (12-17),Medium (£10-25),Southampton,2nd Class,Survived
+908,1,3,"Stewart, Mr. Peter",male,37.3,0,0,149502,9.23,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Low (<£10),Southampton,3rd Class,Survived
+909,0,3,"Saundercock, Mr. Robert",male,34.4,0,0,SOTON/OQ 282668,19.75,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+910,0,3,"Rogers, Mr. Oscar",male,22.4,0,0,189871,12.97,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+911,0,3,"Nosworthy, Mr. John",male,15.7,0,0,62521,15.02,G103,S,Mr,1,G,1,1,Solo,Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+912,0,3,"McDermott, Mr. Arthur",male,27.3,4,0,PC 203163,10.55,Unknown,Q,Mr,0,U,5,0,Large (5+),Young Adult (18-29),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+913,0,3,"Christmann, Rev. Joseph",male,34.7,1,0,178916,21.13,F12,S,Rare,1,F,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+914,0,3,"Uruchurtu, Master. Peter",male,12.0,0,1,331174,12.11,Unknown,S,Master,0,U,2,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+915,1,2,"Skoog, Mr. Charles",male,52.8,0,0,A/5 328333,9.57,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Low (<£10),Southampton,2nd Class,Survived
+916,0,1,"Crease, Mr. James",male,54.6,0,2,A/5 362878,60.62,Unknown,S,Mr,0,U,3,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Did Not Survive
+917,0,3,"Vestrom, Mr. Ernest",male,27.0,0,0,PC 99355,15.57,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+918,0,1,"Futrelle, Lady. Helen",female,23.6,0,0,CA 156988,37.55,C122,S,Rare,1,C,1,1,Solo,Young Adult (18-29),High (£25-60),Southampton,1st Class,Did Not Survive
+919,0,2,"Chronopoulos, Mr. Peter",male,45.9,0,0,STON/O2. 127338,15.89,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+920,0,3,"Nosworthy, Mr. Anders",male,30.4,1,0,239094,11.03,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+921,1,3,"Bonnell, Miss. Sarah",female,26.7,0,1,70873,18.23,Unknown,Q,Miss,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Queenstown,3rd Class,Survived
+922,0,3,"Braund, Mr. Richard",male,21.1,0,0,213500,4.8,Unknown,Q,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Queenstown,3rd Class,Did Not Survive
+923,0,3,"Rice, Mr. Frank",male,27.9,1,1,SC/Paris 175636,17.04,Unknown,Q,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+924,0,1,"Icard, Mr. George",male,44.6,0,0,W./C. 378557,41.65,C80,C,Mr,1,C,1,1,Solo,Adult (30-54),High (£25-60),Cherbourg,1st Class,Did Not Survive
+925,1,1,"Caldwell, Mr. Ernest",male,38.6,0,0,A/5 379172,149.07,Unknown,C,Mr,0,U,1,1,Solo,Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Survived
+926,0,3,"Fortune, Mr. Frank",male,44.0,0,0,265592,13.21,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+927,0,2,"Fynney, Mr. William",male,50.7,0,0,STON/O2. 231478,6.71,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Low (<£10),Southampton,2nd Class,Did Not Survive
+928,0,3,"Hood, Mr. Samuel",male,27.0,1,2,377582,15.63,Unknown,S,Mr,0,U,4,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+929,1,1,"Dowdell, Lady. Elisabeth",female,26.8,1,1,SC/Paris 353216,153.16,B114,C,Rare,1,B,3,0,Small (2-4),Young Adult (18-29),Luxury (£60+),Cherbourg,1st Class,Survived
+930,0,3,"O'Dwyer, Mr. Joseph",male,23.3,3,0,SOTON/OQ 63450,14.66,Unknown,S,Mr,0,U,4,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+931,1,2,"Novel, Mrs. Helen",female,31.2,4,1,SC/Paris 104179,28.11,Unknown,S,Mrs,0,U,6,0,Large (5+),Adult (30-54),High (£25-60),Southampton,2nd Class,Survived
+932,0,1,"West, Mr. George",male,43.8,0,0,72286,42.12,D78,S,Mr,1,D,1,1,Solo,Adult (30-54),High (£25-60),Southampton,1st Class,Did Not Survive
+933,0,3,"Nosworthy, Mr. Henry",male,27.0,2,3,350950,17.04,Unknown,S,Mr,0,U,6,0,Large (5+),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+934,0,2,"Vestrom, Master. Henry",male,2.7,2,1,266491,31.11,Unknown,S,Master,0,U,4,0,Small (2-4),Child (0-11),High (£25-60),Southampton,2nd Class,Did Not Survive
+935,1,3,"Caldwell, Mrs. Jane",female,28.3,1,0,320839,34.05,Unknown,C,Mrs,0,U,2,0,Small (2-4),Young Adult (18-29),High (£25-60),Cherbourg,3rd Class,Survived
+936,0,3,"Caldwell, Master. Edward",male,12.0,4,1,384220,12.63,Unknown,S,Master,0,U,6,0,Large (5+),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+937,0,3,"Heikkinen, Miss. Marie",female,35.7,0,0,287918,6.92,Unknown,S,Miss,0,U,1,1,Solo,Adult (30-54),Low (<£10),Southampton,3rd Class,Did Not Survive
+938,0,2,"Celotti, Mr. Arthur",male,35.0,0,0,PC 355286,21.33,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+939,0,1,"Staneff, Mr. Hugh",male,51.3,0,0,311508,99.55,B23,S,Mr,1,B,1,1,Solo,Adult (30-54),Luxury (£60+),Southampton,1st Class,Did Not Survive
+940,0,3,"Hewlett, Master. Richard",male,5.4,4,1,S.O./P.P. 99969,12.08,Unknown,S,Master,0,U,6,0,Large (5+),Child (0-11),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+941,0,2,"Jenkin, Miss. Mabel",female,12.0,4,1,SC/Paris 83324,31.76,Unknown,S,Miss,0,U,6,0,Large (5+),Teen (12-17),High (£25-60),Southampton,2nd Class,Did Not Survive
+942,0,3,"Samaan, Mr. Robert",male,18.0,1,0,33454,10.91,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+943,1,2,"Williams, Miss. Bertha",female,45.8,0,0,A/5 77366,15.97,Unknown,S,Miss,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Survived
+944,0,3,"Celotti, Mr. Albert",male,27.0,0,0,A/5 364694,5.92,Unknown,Q,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Queenstown,3rd Class,Did Not Survive
+945,0,3,"Holverson, Master. Joseph",male,9.7,2,2,305510,25.3,Unknown,S,Master,0,U,5,0,Large (5+),Child (0-11),High (£25-60),Southampton,3rd Class,Did Not Survive
+946,1,2,"Masselmani, Mr. Patrick",male,23.1,0,0,CA 208674,12.47,F64,S,Mr,1,F,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Survived
+947,1,2,"Moen, Mrs. Louise",female,31.8,1,1,W./C. 56648,31.3,Unknown,S,Mrs,0,U,3,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,2nd Class,Survived
+948,0,3,"Todoroff, Miss. Ellen",female,12.0,1,1,PC 208512,8.59,Unknown,S,Miss,0,U,3,0,Small (2-4),Teen (12-17),Low (<£10),Southampton,3rd Class,Did Not Survive
+949,1,3,"Turpin, Miss. Violet",female,13.6,1,1,SOTON/OQ 157847,9.21,Unknown,S,Miss,0,U,3,0,Small (2-4),Teen (12-17),Low (<£10),Southampton,3rd Class,Survived
+950,0,3,"Harper, Master. Frederick",male,12.0,3,2,W./C. 288754,18.01,Unknown,S,Master,0,U,6,0,Large (5+),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+951,0,3,"Meyer, Mr. Owen",male,27.0,1,0,354752,14.15,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+952,0,3,"Ford, Master. Johan",male,4.9,2,2,140606,33.02,Unknown,S,Master,0,U,5,0,Large (5+),Child (0-11),High (£25-60),Southampton,3rd Class,Did Not Survive
+953,0,2,"Samaan, Mr. Edgar",male,18.7,1,0,A/5 234272,18.05,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+954,0,3,"Ford, Master. Henry",male,12.0,2,1,223130,23.59,Unknown,S,Master,0,U,4,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+955,1,1,"Spencer, Master. Henry",male,6.3,1,2,311631,172.9,C127,S,Master,1,C,4,0,Small (2-4),Child (0-11),Luxury (£60+),Southampton,1st Class,Survived
+956,0,3,"Chaffee, Miss. Mary",female,21.8,0,0,364824,22.26,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+957,1,2,"Braund, Miss. Hilda",female,17.5,0,0,STON/O2. 138044,21.93,Unknown,S,Miss,0,U,1,1,Solo,Teen (12-17),Medium (£10-25),Southampton,2nd Class,Survived
+958,0,2,"Hood, Master. James",male,12.0,0,2,SOTON/OQ 245222,10.9,Unknown,S,Master,0,U,3,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+959,1,1,"Todoroff, Col. Frederick",male,66.3,1,0,S.O./P.P. 195226,205.82,Unknown,S,Rare,0,U,2,0,Small (2-4),Senior (55+),Luxury (£60+),Southampton,1st Class,Survived
+960,0,3,"Vestrom, Master. Daniel",male,12.0,0,1,140948,8.38,Unknown,S,Master,0,U,2,0,Small (2-4),Teen (12-17),Low (<£10),Southampton,3rd Class,Did Not Survive
+961,0,3,"Stewart, Mr. Samuel",male,29.9,0,0,W./C. 308237,9.34,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+962,0,1,"Kink, Mr. James",male,64.6,0,0,SC/Paris 40144,38.73,E118,S,Mr,1,E,1,1,Solo,Senior (55+),High (£25-60),Southampton,1st Class,Did Not Survive
+963,1,3,"Sloper, Master. Karl",male,12.0,2,2,235865,10.89,Unknown,S,Master,0,U,5,0,Large (5+),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Survived
+964,0,3,"Hewlett, Rev. Peter",male,14.6,0,0,141142,20.81,Unknown,C,Rare,0,U,1,1,Solo,Teen (12-17),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+965,1,2,"Sloper, Miss. Ellen",female,12.9,3,2,SC/Paris 354079,43.39,Unknown,C,Miss,0,U,6,0,Large (5+),Teen (12-17),High (£25-60),Cherbourg,2nd Class,Survived
+966,0,3,"Samaan, Mr. Joseph",male,24.6,0,2,216855,9.91,Unknown,S,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+967,1,2,"Stewart, Miss. Ellen",female,13.7,2,1,SC/Paris 298423,18.03,Unknown,S,Miss,0,U,4,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,2nd Class,Survived
+968,1,1,"Ostby, Mrs. Sofia",female,39.8,0,0,21089,25.07,C129,S,Mrs,1,C,1,1,Solo,Adult (30-54),High (£25-60),Southampton,1st Class,Survived
+969,0,3,"Rogers, Master. Oscar",male,12.0,0,1,396626,14.38,F75,S,Master,1,F,2,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+970,1,2,"Ilett, Miss. Anna",female,20.1,0,0,140792,26.57,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),High (£25-60),Southampton,2nd Class,Survived
+971,1,1,"Andreasson, Mrs. Hilda",female,32.8,0,0,377601,95.93,E47,C,Mrs,1,E,1,1,Solo,Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Survived
+972,0,3,"Masselmani, Mr. Frank",male,16.8,0,1,153582,6.58,Unknown,S,Mr,0,U,2,0,Small (2-4),Teen (12-17),Low (<£10),Southampton,3rd Class,Did Not Survive
+973,0,3,"Bonnell, Mr. John",male,46.6,0,0,377084,7.59,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Low (<£10),Southampton,3rd Class,Did Not Survive
+974,1,2,"Kink, Miss. Hilda",female,30.1,0,0,A/5 67700,13.77,Unknown,S,Miss,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Survived
+975,0,3,"Kraeff, Mr. John",male,35.9,0,1,W./C. 178631,5.36,Unknown,Q,Mr,0,U,2,0,Small (2-4),Adult (30-54),Low (<£10),Queenstown,3rd Class,Did Not Survive
+976,1,3,"Sloper, Mr. Alfred",male,27.0,0,0,A/5 68473,15.71,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+977,1,1,"Devaney, Mr. Johan",male,38.7,1,0,SOTON/OQ 287276,87.56,B71,Q,Mr,1,B,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Queenstown,1st Class,Survived
+978,1,2,"Rice, Mrs. Margaret",female,31.2,2,0,W./C. 109842,63.34,Unknown,S,Mrs,0,U,3,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,2nd Class,Survived
+979,1,3,"Ilett, Mrs. Sarah",female,28.9,0,2,115905,16.56,Unknown,S,Mrs,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+980,0,2,"Wheadon, Miss. Martha",female,28.7,0,0,SC/Paris 340230,12.37,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+981,1,1,"Crease, Mrs. Laina",female,65.2,0,1,A/5 375274,139.56,Unknown,S,Mrs,0,U,2,0,Small (2-4),Senior (55+),Luxury (£60+),Southampton,1st Class,Survived
+982,1,1,"Coxon, Master. Joseph",male,4.9,2,2,CA 269536,175.59,E20,C,Master,1,E,5,0,Large (5+),Child (0-11),Luxury (£60+),Cherbourg,1st Class,Survived
+983,0,1,"Harper, Mr. Karl",male,26.1,0,0,93887,42.25,E3,C,Mr,1,E,1,1,Solo,Young Adult (18-29),High (£25-60),Cherbourg,1st Class,Did Not Survive
+984,1,2,"Hood, Master. Alfred",male,12.0,1,2,A/5 125519,36.03,Unknown,S,Master,0,U,4,0,Small (2-4),Teen (12-17),High (£25-60),Southampton,2nd Class,Survived
+985,1,1,"Chronopoulos, Mrs. Grace",female,39.8,1,2,W./C. 87667,73.37,Unknown,S,Mrs,0,U,4,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+986,0,3,"McCarthy, Mrs. Grace",female,15.0,3,0,W./C. 192170,18.62,Unknown,S,Mrs,0,U,4,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+987,0,3,"Moen, Mr. Alfred",male,42.5,0,0,330592,28.78,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),High (£25-60),Southampton,3rd Class,Did Not Survive
+988,0,3,"Samaan, Master. Frank",male,6.5,2,1,156638,17.07,Unknown,S,Master,0,U,4,0,Small (2-4),Child (0-11),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+989,0,1,"Dowdell, Mr. Charles",male,21.6,0,2,W./C. 144922,121.39,Unknown,C,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Luxury (£60+),Cherbourg,1st Class,Did Not Survive
+990,1,1,"Todoroff, Mr. Patrick",male,60.8,0,1,CA 91600,184.95,D95,C,Mr,1,D,2,0,Small (2-4),Senior (55+),Luxury (£60+),Cherbourg,1st Class,Survived
+991,0,3,"Icard, Mr. Frederick",male,34.5,1,2,SOTON/OQ 267172,7.19,Unknown,S,Mr,0,U,4,0,Small (2-4),Adult (30-54),Low (<£10),Southampton,3rd Class,Did Not Survive
+992,1,2,"McGowan, Miss. Marie",female,30.0,0,0,PC 46413,26.78,E63,S,Miss,1,E,1,1,Solo,Adult (30-54),High (£25-60),Southampton,2nd Class,Survived
+993,0,3,"Hood, Mr. Edward",male,26.9,0,0,326299,18.28,Unknown,C,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+994,1,3,"Slocovski, Miss. Lily",female,6.5,0,1,150329,14.17,Unknown,C,Miss,0,U,2,0,Small (2-4),Child (0-11),Medium (£10-25),Cherbourg,3rd Class,Survived
+995,1,3,"Andersson, Mrs. Sarah",female,15.6,1,0,SOTON/OQ 242954,20.99,Unknown,S,Mrs,0,U,2,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Survived
+996,0,3,"Bing, Mr. Harold",male,42.2,1,0,63904,8.98,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Low (<£10),Southampton,3rd Class,Did Not Survive
+997,0,3,"Braund, Master. Frank",male,12.0,2,1,CA 212051,35.03,Unknown,S,Master,0,U,4,0,Small (2-4),Teen (12-17),High (£25-60),Southampton,3rd Class,Did Not Survive
+998,1,2,"Harper, Miss. Margaret",female,16.5,0,0,127714,23.46,E92,S,Miss,1,E,1,1,Solo,Teen (12-17),Medium (£10-25),Southampton,2nd Class,Survived
+999,1,1,"Sandstrom, Miss. Lily",female,34.8,0,0,CA 288124,30.58,B109,S,Miss,1,B,1,1,Solo,Adult (30-54),High (£25-60),Southampton,1st Class,Survived
+1000,0,2,"Cann, Mr. Martin",male,44.5,0,0,A/5 271751,13.08,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+1001,0,3,"Nasser, Mr. Owen",male,42.2,1,0,353856,9.53,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Low (<£10),Southampton,3rd Class,Did Not Survive
+1002,1,2,"Stewart, Mr. Thomas",male,24.7,0,0,CA 391004,13.14,Unknown,Q,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Queenstown,2nd Class,Survived
+1003,0,3,"Harper, Mr. Martin",male,26.3,0,0,373552,9.73,Unknown,C,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Cherbourg,3rd Class,Did Not Survive
+1004,1,1,"Celotti, Mr. Walter",male,28.1,1,0,S.O./P.P. 289849,96.44,E59,C,Mr,1,E,2,0,Small (2-4),Young Adult (18-29),Luxury (£60+),Cherbourg,1st Class,Survived
+1005,1,3,"Caldwell, Mr. Frank",male,27.0,0,2,116577,4.63,Unknown,S,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Survived
+1006,0,3,"Vestrom, Mr. John",male,27.0,1,0,164506,6.02,Unknown,C,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Low (<£10),Cherbourg,3rd Class,Did Not Survive
+1007,0,3,"Rugg, Mr. Walter",male,27.0,0,0,71465,10.38,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1008,0,3,"Novel, Master. Johan",male,9.7,1,1,357470,17.06,Unknown,S,Master,0,U,3,0,Small (2-4),Child (0-11),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1009,0,3,"Vander Planke, Mr. Johan",male,27.0,0,0,308415,11.42,Unknown,C,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+1010,1,1,"Williams, Mr. Richard",male,38.6,0,0,SC/Paris 348085,120.93,C29,C,Mr,1,C,1,1,Solo,Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Survived
+1011,0,3,"McGowan, Master. Albert",male,12.0,3,2,CA 366465,12.38,Unknown,Q,Master,0,U,6,0,Large (5+),Teen (12-17),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+1012,0,3,"Caldwell, Mr. Richard",male,35.7,0,0,92208,15.56,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1013,1,3,"O'Dwyer, Mr. Karl",male,16.3,0,0,303231,22.94,Unknown,S,Mr,0,U,1,1,Solo,Teen (12-17),Medium (£10-25),Southampton,3rd Class,Survived
+1014,0,2,"Celotti, Mr. Karl",male,31.0,0,0,38663,40.56,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),High (£25-60),Southampton,2nd Class,Did Not Survive
+1015,1,3,"Nasser, Miss. Julia",female,25.1,0,2,24705,18.71,Unknown,S,Miss,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+1016,0,3,"Cumings, Mrs. Catherine",female,22.8,0,3,136004,14.31,Unknown,C,Mrs,0,U,4,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+1017,0,2,"Stewart, Mr. James",male,19.3,1,0,171797,18.16,E73,S,Mr,1,E,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+1018,0,3,"Faunthorpe, Mr. Martin",male,27.0,0,0,61055,17.92,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1019,0,3,"Masselmani, Mr. William",male,37.9,0,3,SOTON/OQ 29612,15.92,Unknown,S,Mr,0,U,4,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1020,0,3,"Bonnell, Mr. Frank",male,20.1,0,2,352999,18.26,Unknown,S,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1021,0,1,"McDermott, Mr. Daniel",male,37.4,1,1,A/5 198909,127.56,D11,S,Mr,1,D,3,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Did Not Survive
+1022,1,2,"Fortune, Mr. Thomas",male,32.9,1,1,SOTON/OQ 339142,57.8,Unknown,S,Mr,0,U,3,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,2nd Class,Survived
+1023,1,3,"Turpin, Miss. Elizabeth",female,21.8,2,0,98980,12.37,Unknown,S,Miss,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+1024,0,2,"Bonnell, Mrs. Marguerite",female,31.2,0,0,SC/Paris 145236,29.81,Unknown,S,Mrs,0,U,1,1,Solo,Adult (30-54),High (£25-60),Southampton,2nd Class,Did Not Survive
+1025,0,3,"Williams, Mr. Arthur",male,27.0,2,0,200564,12.12,Unknown,S,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1026,0,3,"Rice, Mr. Hugh",male,24.4,0,1,174440,14.68,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1027,1,1,"Dean, Mr. James",male,38.7,0,0,PC 376868,123.57,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+1028,0,2,"Fynney, Mr. Karl",male,28.5,0,0,PC 213540,20.61,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+1029,1,2,"Chronopoulos, Miss. Nora",female,19.1,0,0,393662,13.82,E111,S,Miss,1,E,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Survived
+1030,1,1,"McDermott, Mrs. Violet",female,40.5,1,0,SC/Paris 69939,73.64,A140,C,Mrs,1,A,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Survived
+1031,0,3,"Kraeff, Master. James",male,12.0,2,2,209378,26.76,Unknown,S,Master,0,U,5,0,Large (5+),Teen (12-17),High (£25-60),Southampton,3rd Class,Did Not Survive
+1032,0,3,"O'Dwyer, Mr. John",male,25.0,0,0,W./C. 231732,7.5,Unknown,C,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Cherbourg,3rd Class,Did Not Survive
+1033,1,2,"Ostby, Miss. Elizabeth",female,4.4,2,1,SC/Paris 230055,20.83,Unknown,S,Miss,0,U,4,0,Small (2-4),Child (0-11),Medium (£10-25),Southampton,2nd Class,Survived
+1034,0,3,"Bonnell, Mrs. Hilda",female,28.9,0,0,96262,14.13,Unknown,S,Mrs,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1035,0,2,"Fynney, Mr. Oscar",male,43.8,0,0,SOTON/OQ 214020,11.37,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+1036,0,3,"Andreasson, Mr. George",male,20.4,1,0,395014,12.67,Unknown,Q,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+1037,0,1,"Icard, Lady. Anna",female,46.1,1,1,363341,81.2,E1,Q,Rare,1,E,3,0,Small (2-4),Adult (30-54),Luxury (£60+),Queenstown,1st Class,Did Not Survive
+1038,0,3,"Ford, Mr. Hugh",male,21.3,1,0,29129,12.16,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1039,0,2,"Beesley, Mr. Anders",male,30.4,0,1,PC 110222,24.0,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+1040,0,3,"Heikkinen, Miss. Catherine",female,23.9,1,0,75402,16.09,Unknown,S,Miss,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1041,1,1,"Samaan, Master. Oscar",male,12.0,2,2,S.O./P.P. 186069,186.13,B118,S,Master,1,B,5,0,Large (5+),Teen (12-17),Luxury (£60+),Southampton,1st Class,Survived
+1042,0,3,"Bing, Mrs. Hilda",female,34.7,0,0,370998,9.38,Unknown,S,Mrs,0,U,1,1,Solo,Adult (30-54),Low (<£10),Southampton,3rd Class,Did Not Survive
+1043,1,3,"Saundercock, Master. Henry",male,12.0,2,1,64427,8.42,Unknown,S,Master,0,U,4,0,Small (2-4),Teen (12-17),Low (<£10),Southampton,3rd Class,Survived
+1044,1,1,"Ilett, Mr. Charles",male,38.7,0,0,360072,27.79,D55,S,Mr,1,D,1,1,Solo,Adult (30-54),High (£25-60),Southampton,1st Class,Survived
+1045,0,3,"Emir, Master. Ernest",male,12.0,2,2,193822,22.13,Unknown,S,Master,0,U,5,0,Large (5+),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1046,0,3,"Faunthorpe, Mr. Owen",male,34.7,0,1,276108,14.54,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1047,0,3,"Rugg, Miss. Grace",female,12.3,2,1,27130,7.77,E96,S,Miss,1,E,4,0,Small (2-4),Teen (12-17),Low (<£10),Southampton,3rd Class,Did Not Survive
+1048,0,3,"Kraeff, Master. Daniel",male,12.0,1,2,SOTON/OQ 235454,12.09,Unknown,S,Master,0,U,4,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1049,0,3,"McCarthy, Mrs. Hilda",female,36.8,1,0,391740,25.58,Unknown,S,Mrs,0,U,2,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,3rd Class,Did Not Survive
+1050,0,3,"Saundercock, Master. Edward",male,12.0,1,2,341056,13.36,Unknown,S,Master,0,U,4,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1051,0,3,"Moen, Mr. Albert",male,18.4,0,0,23442,16.52,Unknown,C,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+1052,1,3,"Bing, Master. Henry",male,0.6,1,1,23259,12.3,Unknown,S,Master,0,U,3,0,Small (2-4),Child (0-11),Medium (£10-25),Southampton,3rd Class,Survived
+1053,0,1,"Samaan, Mr. Frederick",male,32.7,0,0,A/5 111622,112.19,B97,C,Mr,1,B,1,1,Solo,Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Did Not Survive
+1054,0,3,"Vander Planke, Master. William",male,12.0,4,1,313748,8.42,Unknown,S,Master,0,U,6,0,Large (5+),Teen (12-17),Low (<£10),Southampton,3rd Class,Did Not Survive
+1055,0,1,"Vander Planke, Mr. Samuel",male,49.2,0,0,269126,108.4,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Luxury (£60+),Southampton,1st Class,Did Not Survive
+1056,1,3,"Heikkinen, Miss. Louise",female,12.0,1,1,50009,10.17,Unknown,S,Miss,0,U,3,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Survived
+1057,0,3,"Sirayanian, Mr. Albert",male,27.9,0,4,355855,11.27,Unknown,Q,Mr,0,U,5,0,Large (5+),Young Adult (18-29),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+1058,0,2,"Lennon, Miss. Jane",female,45.2,1,0,SOTON/OQ 296514,23.92,F66,S,Miss,1,F,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+1059,1,3,"Heikkinen, Miss. Anna",female,1.6,0,1,PC 25465,11.53,Unknown,S,Miss,0,U,2,0,Small (2-4),Child (0-11),Medium (£10-25),Southampton,3rd Class,Survived
+1060,0,1,"Holverson, Mr. Harold",male,49.3,1,1,STON/O2. 381239,220.19,C120,C,Mr,1,C,3,0,Small (2-4),Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Did Not Survive
+1061,0,3,"Ostby, Mr. Joseph",male,27.0,0,0,A/5 215953,11.81,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1062,0,3,"Fortune, Mr. Peter",male,14.6,0,0,322648,8.08,Unknown,C,Mr,0,U,1,1,Solo,Teen (12-17),Low (<£10),Cherbourg,3rd Class,Did Not Survive
+1063,0,3,"Novel, Mr. Joseph",male,29.6,0,0,W./C. 43694,7.73,Unknown,C,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Cherbourg,3rd Class,Did Not Survive
+1064,1,2,"Woolner, Mr. Samuel",male,15.1,1,0,W./C. 288133,15.71,Unknown,S,Mr,0,U,2,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,2nd Class,Survived
+1065,1,3,"Sloper, Miss. Martha",female,21.8,0,1,STON/O2. 205016,15.86,Unknown,S,Miss,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+1066,1,3,"Devaney, Miss. Bertha",female,33.3,1,0,131974,12.68,Unknown,S,Miss,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Survived
+1067,0,3,"Andersson, Mr. Harold",male,16.0,0,1,361978,7.31,Unknown,S,Mr,0,U,2,0,Small (2-4),Teen (12-17),Low (<£10),Southampton,3rd Class,Did Not Survive
+1068,0,3,"Kraeff, Mr. Patrick",male,23.6,0,0,SC/Paris 271436,6.19,Unknown,Q,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Queenstown,3rd Class,Did Not Survive
+1069,0,2,"Sheerlinck, Miss. Rose",female,24.7,0,0,PC 312206,13.64,D2,S,Miss,1,D,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+1070,1,2,"Ostby, Miss. Lily",female,28.7,0,0,S.O./P.P. 30510,13.67,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Survived
+1071,0,2,"Rugg, Mr. Richard",male,32.9,2,0,STON/O2. 219895,34.94,E127,S,Mr,1,E,3,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,2nd Class,Did Not Survive
+1072,0,3,"Icard, Mr. Peter",male,38.3,0,0,73655,14.4,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1073,1,3,"Cumings, Miss. Mary",female,12.0,1,2,CA 128668,14.85,Unknown,S,Miss,0,U,4,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Survived
+1074,1,3,"Chronopoulos, Mr. Owen",male,36.7,0,0,146151,6.51,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Low (<£10),Southampton,3rd Class,Survived
+1075,0,2,"Meyer, Miss. Sarah",female,28.9,0,1,CA 151511,37.0,Unknown,S,Miss,0,U,2,0,Small (2-4),Young Adult (18-29),High (£25-60),Southampton,2nd Class,Did Not Survive
+1076,0,1,"Kraeff, Mr. George",male,38.7,1,0,CA 343920,98.75,A134,C,Mr,1,A,2,0,Small (2-4),Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Did Not Survive
+1077,0,2,"Mamee, Mr. Patrick",male,32.9,0,0,SC/Paris 128400,21.05,E22,S,Mr,1,E,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+1078,0,2,"Slocovski, Mr. Robert",male,26.9,0,0,269315,22.7,D56,S,Mr,1,D,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+1079,0,3,"Rogers, Mr. Robert",male,37.3,0,3,279445,18.21,Unknown,S,Mr,0,U,4,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1080,1,1,"Masselmani, Miss. Emily",female,43.8,0,1,STON/O2. 212152,50.25,Unknown,S,Miss,0,U,2,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,1st Class,Survived
+1081,0,3,"Asplund, Mr. Thomas",male,37.8,0,0,A/5 312641,15.38,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1082,0,2,"Spencer, Mr. William",male,20.9,0,2,149857,17.21,F136,S,Mr,1,F,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+1083,1,3,"Sandstrom, Miss. Martha",female,16.3,0,4,S.O./P.P. 235888,10.9,Unknown,C,Miss,0,U,5,0,Large (5+),Teen (12-17),Medium (£10-25),Cherbourg,3rd Class,Survived
+1084,1,3,"Celotti, Miss. Sofia",female,21.8,0,1,164143,19.96,Unknown,S,Miss,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+1085,1,1,"Jenkin, Mrs. Hilda",female,35.6,0,2,348870,181.14,A57,S,Mrs,1,A,3,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+1086,0,2,"Spencer, Mr. Thomas",male,34.8,0,0,A/5 128732,15.9,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+1087,1,2,"Todoroff, Miss. Ellen",female,66.4,1,0,116732,27.19,Unknown,S,Miss,0,U,2,0,Small (2-4),Senior (55+),High (£25-60),Southampton,2nd Class,Survived
+1088,0,3,"Saundercock, Mr. Frederick",male,29.9,0,1,259958,21.97,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1089,0,3,"Dean, Mr. Thomas",male,35.1,3,0,SC/Paris 84361,40.46,Unknown,S,Mr,0,U,4,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,3rd Class,Did Not Survive
+1090,1,2,"Meyer, Master. Thomas",male,7.2,3,2,366097,17.29,Unknown,S,Master,0,U,6,0,Large (5+),Child (0-11),Medium (£10-25),Southampton,2nd Class,Survived
+1091,0,3,"Braund, Mr. Peter",male,43.0,1,0,33685,17.54,Unknown,C,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+1092,0,3,"Hood, Mr. Albert",male,27.0,1,0,62424,20.23,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1093,1,3,"Bing, Master. Alfred",male,12.0,4,1,142926,11.58,Unknown,S,Master,0,U,6,0,Large (5+),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Survived
+1094,0,3,"Jenkin, Mr. Ernest",male,24.8,0,1,391794,15.43,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1095,1,1,"Vander Planke, Miss. Martha",female,51.7,0,1,SOTON/OQ 398503,51.66,D93,S,Miss,1,D,2,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,1st Class,Survived
+1096,1,1,"Nosworthy, Countess. Emily",female,39.7,0,0,SC/Paris 286250,185.06,C85,C,Rare,1,C,1,1,Solo,Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Survived
+1097,0,3,"Turpin, Mr. Joseph",male,43.4,3,0,189974,11.27,Unknown,S,Mr,0,U,4,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1098,1,2,"Lennon, Mr. Samuel",male,32.9,0,1,271581,29.58,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,2nd Class,Survived
+1099,0,3,"Nicola-Yarred, Mr. Albert",male,18.6,0,0,A/5 18174,19.4,Unknown,C,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+1100,1,2,"Moubarek, Rev. Richard",male,31.3,0,0,STON/O2. 356162,42.67,Unknown,S,Rare,0,U,1,1,Solo,Adult (30-54),High (£25-60),Southampton,2nd Class,Survived
+1101,1,3,"Crease, Miss. Anna",female,19.1,0,0,PC 236519,9.5,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Survived
+1102,1,1,"Samaan, Mlle. Grace",female,33.5,0,0,CA 219250,99.96,Unknown,S,Miss,0,U,1,1,Solo,Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+1103,1,2,"Turpin, Miss. Ethel",female,42.9,0,0,W./C. 179072,6.3,Unknown,S,Miss,0,U,1,1,Solo,Adult (30-54),Low (<£10),Southampton,2nd Class,Survived
+1104,0,2,"Rugg, Mr. Joseph",male,51.1,0,0,165888,28.97,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),High (£25-60),Southampton,2nd Class,Did Not Survive
+1105,0,3,"West, Master. Charles",male,12.0,2,2,SC/Paris 373925,17.74,Unknown,S,Master,0,U,5,0,Large (5+),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1106,0,1,"Novel, Mr. Edgar",male,31.4,2,2,303029,89.16,D23,S,Mr,1,D,5,0,Large (5+),Adult (30-54),Luxury (£60+),Southampton,1st Class,Did Not Survive
+1107,1,3,"Glynn, Master. Johan",male,12.0,2,1,S.O./P.P. 306523,4.99,Unknown,Q,Master,0,U,4,0,Small (2-4),Teen (12-17),Low (<£10),Queenstown,3rd Class,Survived
+1108,1,2,"Andreasson, Mr. Owen",male,38.3,1,0,S.O./P.P. 251288,9.68,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Low (<£10),Southampton,2nd Class,Survived
+1109,1,3,"Andersson, Miss. Sarah",female,27.1,3,0,306455,7.46,Unknown,Q,Miss,0,U,4,0,Small (2-4),Young Adult (18-29),Low (<£10),Queenstown,3rd Class,Survived
+1110,1,3,"Chaffee, Miss. Elisabeth",female,21.8,2,0,304675,15.89,Unknown,S,Miss,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Survived
+1111,0,3,"Masselmani, Miss. Catherine",female,28.9,0,0,13382,6.14,Unknown,Q,Miss,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Queenstown,3rd Class,Did Not Survive
+1112,1,1,"Masselmani, Miss. Margaret",female,0.6,2,1,PC 117108,79.98,A130,C,Miss,1,A,4,0,Small (2-4),Child (0-11),Luxury (£60+),Cherbourg,1st Class,Survived
+1113,1,1,"Ostby, Countess. Jane",female,20.2,1,0,A/5 331262,123.05,E32,Q,Rare,1,E,2,0,Small (2-4),Young Adult (18-29),Luxury (£60+),Queenstown,1st Class,Survived
+1114,0,3,"Christmann, Mr. Walter",male,29.0,1,0,296618,21.66,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1115,1,3,"Waelens, Miss. Violet",female,12.0,1,2,CA 375770,16.23,Unknown,S,Miss,0,U,4,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Survived
+1116,0,2,"Cann, Master. Edgar",male,12.0,0,2,305808,35.2,Unknown,S,Master,0,U,3,0,Small (2-4),Teen (12-17),High (£25-60),Southampton,2nd Class,Did Not Survive
+1117,0,3,"Christmann, Miss. Elsie",female,21.8,4,1,83035,7.36,Unknown,Q,Miss,0,U,6,0,Large (5+),Young Adult (18-29),Low (<£10),Queenstown,3rd Class,Did Not Survive
+1118,1,1,"Samaan, Mrs. Bertha",female,57.2,1,0,S.O./P.P. 214799,85.83,B39,Q,Mrs,1,B,2,0,Small (2-4),Senior (55+),Luxury (£60+),Queenstown,1st Class,Survived
+1119,0,3,"Williams, Mr. Harold",male,15.7,0,0,216532,8.84,Unknown,S,Mr,0,U,1,1,Solo,Teen (12-17),Low (<£10),Southampton,3rd Class,Did Not Survive
+1120,0,3,"McDermott, Mr. Frederick",male,44.7,0,0,355456,12.11,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1121,1,3,"Lennon, Mr. Karl",male,13.1,1,2,131479,11.37,Unknown,S,Mr,0,U,4,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Survived
+1122,0,2,"Uruchurtu, Mr. Walter",male,28.8,0,0,391767,20.3,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+1123,1,1,"Carrau, Miss. Edith",female,0.7,1,2,241488,89.49,E8,C,Miss,1,E,4,0,Small (2-4),Child (0-11),Luxury (£60+),Cherbourg,1st Class,Survived
+1124,0,3,"Nosworthy, Mr. Edward",male,41.4,1,4,114718,13.05,Unknown,S,Mr,0,U,6,0,Large (5+),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1125,1,1,"Fynney, Mr. Oscar",male,38.7,1,0,PC 55098,53.65,A53,S,Mr,1,A,2,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,1st Class,Survived
+1126,1,2,"Woolner, Miss. Marguerite",female,8.7,3,2,W./C. 392718,26.34,Unknown,S,Miss,0,U,6,0,Large (5+),Child (0-11),High (£25-60),Southampton,2nd Class,Survived
+1127,0,3,"Fortune, Mr. Ernest",male,27.0,1,0,S.O./P.P. 82285,8.42,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+1128,0,3,"Moutal, Mr. Henry",male,27.0,0,0,62907,8.75,Unknown,C,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Cherbourg,3rd Class,Did Not Survive
+1129,0,3,"Todoroff, Master. Samuel",male,12.0,2,1,141796,28.03,Unknown,S,Master,0,U,4,0,Small (2-4),Teen (12-17),High (£25-60),Southampton,3rd Class,Did Not Survive
+1130,0,3,"Cann, Mr. Thomas",male,21.2,0,0,S.O./P.P. 330469,28.91,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),High (£25-60),Southampton,3rd Class,Did Not Survive
+1131,1,3,"Vestrom, Miss. Jane",female,22.7,0,0,352481,12.26,F108,Q,Miss,1,F,1,1,Solo,Young Adult (18-29),Medium (£10-25),Queenstown,3rd Class,Survived
+1132,1,1,"Williams, Miss. Bertha",female,19.6,0,0,STON/O2. 357779,66.6,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),Luxury (£60+),Southampton,1st Class,Survived
+1133,0,3,"Moutal, Mr. James",male,26.2,4,0,CA 323601,9.93,Unknown,S,Mr,0,U,5,0,Large (5+),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+1134,0,3,"Rice, Master. Harold",male,12.0,2,1,64558,27.69,G58,C,Master,1,G,4,0,Small (2-4),Teen (12-17),High (£25-60),Cherbourg,3rd Class,Did Not Survive
+1135,0,3,"Uruchurtu, Mr. William",male,25.6,1,1,PC 290067,9.09,Unknown,S,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+1136,0,3,"Stewart, Master. John",male,9.5,1,2,CA 374611,22.11,Unknown,S,Master,0,U,4,0,Small (2-4),Child (0-11),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1137,0,2,"Hewlett, Mr. Johan",male,23.2,0,0,STON/O2. 238864,13.22,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+1138,1,1,"Woolner, Mrs. Lily",female,5.8,3,1,PC 39823,110.33,B113,C,Mrs,1,B,5,0,Large (5+),Child (0-11),Luxury (£60+),Cherbourg,1st Class,Survived
+1139,1,3,"Celotti, Mrs. Grace",female,12.0,1,2,W./C. 74160,4.8,Unknown,Q,Mrs,0,U,4,0,Small (2-4),Teen (12-17),Low (<£10),Queenstown,3rd Class,Survived
+1140,0,3,"Samaan, Mr. Frank",male,24.7,0,1,STON/O2. 299095,4.92,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+1141,0,2,"Bing, Mr. Charles",male,32.9,0,0,CA 379886,16.97,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+1142,1,2,"Jenkin, Mrs. Clara",female,35.5,1,0,S.O./P.P. 120503,29.0,F37,S,Mrs,1,F,2,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,2nd Class,Survived
+1143,1,3,"Icard, Miss. Margaret",female,21.9,4,0,151714,35.4,Unknown,S,Miss,0,U,5,0,Large (5+),Young Adult (18-29),High (£25-60),Southampton,3rd Class,Survived
+1144,0,3,"Mamee, Mr. Anders",male,14.1,0,0,211674,7.54,Unknown,S,Mr,0,U,1,1,Solo,Teen (12-17),Low (<£10),Southampton,3rd Class,Did Not Survive
+1145,0,2,"Chronopoulos, Miss. Elisabeth",female,44.4,1,0,293927,22.96,Unknown,S,Miss,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+1146,0,1,"Rogers, Mr. Alfred",male,30.8,0,1,188753,37.66,E112,C,Mr,1,E,2,0,Small (2-4),Adult (30-54),High (£25-60),Cherbourg,1st Class,Did Not Survive
+1147,0,1,"Palsson, Mr. Charles",male,38.7,0,2,W./C. 160690,167.52,Unknown,C,Mr,0,U,3,0,Small (2-4),Adult (30-54),Luxury (£60+),Cherbourg,1st Class,Did Not Survive
+1148,0,3,"Moutal, Mr. Alfred",male,16.0,1,0,PC 79139,12.37,Unknown,S,Mr,0,U,2,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1149,0,3,"Glynn, Mr. Samuel",male,19.5,0,0,SOTON/OQ 153796,7.67,Unknown,Q,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Queenstown,3rd Class,Did Not Survive
+1150,0,3,"McDermott, Mr. Owen",male,25.2,0,0,178290,13.94,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1151,0,3,"Cumings, Master. Edgar",male,12.0,3,2,STON/O2. 261767,43.12,Unknown,S,Master,0,U,6,0,Large (5+),Teen (12-17),High (£25-60),Southampton,3rd Class,Did Not Survive
+1152,0,3,"Sandstrom, Mr. Harold",male,32.5,1,0,43577,6.55,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Low (<£10),Southampton,3rd Class,Did Not Survive
+1153,0,2,"Nye, Mr. Edward",male,29.4,0,2,87018,17.55,Unknown,S,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+1154,1,1,"Sloper, Miss. Elsie",female,58.2,1,0,S.O./P.P. 386102,108.23,C66,C,Miss,1,C,2,0,Small (2-4),Senior (55+),Luxury (£60+),Cherbourg,1st Class,Survived
+1155,1,1,"Bing, Mr. James",male,38.7,0,0,275781,222.96,E20,S,Mr,1,E,1,1,Solo,Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+1156,0,3,"Dean, Mr. Victor",male,17.0,1,0,158417,13.02,Unknown,S,Mr,0,U,2,0,Small (2-4),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1157,0,3,"Woolner, Mr. Johan",male,17.0,0,0,336063,15.46,F12,Q,Mr,1,F,1,1,Solo,Teen (12-17),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+1158,0,3,"Andersson, Miss. Bertha",female,12.4,4,1,399044,18.99,Unknown,C,Miss,0,U,6,0,Large (5+),Teen (12-17),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+1159,0,3,"Dowdell, Mr. James",male,49.7,3,1,W./C. 51127,14.5,Unknown,S,Mr,0,U,5,0,Large (5+),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1160,0,3,"Caldwell, Mr. Victor",male,27.0,0,3,S.O./P.P. 36964,24.15,Unknown,S,Mr,0,U,4,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1161,0,3,"Asplund, Mr. Samuel",male,18.5,1,1,STON/O2. 131053,5.91,Unknown,S,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+1162,1,1,"Woolner, Mrs. Julia",female,30.2,0,0,S.O./P.P. 275102,115.67,C124,S,Mrs,1,C,1,1,Solo,Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+1163,0,2,"Moutal, Mr. Edward",male,37.7,0,0,PC 223708,12.66,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+1164,0,3,"Rogers, Master. Patrick",male,12.0,0,1,CA 230737,5.92,Unknown,S,Master,0,U,2,0,Small (2-4),Teen (12-17),Low (<£10),Southampton,3rd Class,Did Not Survive
+1165,0,3,"Emir, Master. Frederick",male,12.0,1,1,18132,31.98,Unknown,S,Master,0,U,3,0,Small (2-4),Teen (12-17),High (£25-60),Southampton,3rd Class,Did Not Survive
+1166,0,3,"Skoog, Mr. Charles",male,15.7,0,0,CA 22546,14.91,Unknown,S,Mr,0,U,1,1,Solo,Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1167,1,2,"Harper, Mrs. Hilda",female,34.9,1,0,CA 375391,16.59,Unknown,S,Mrs,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Survived
+1168,0,1,"Rogers, Miss. Emily",female,26.9,0,0,397316,146.95,Unknown,S,Miss,0,U,1,1,Solo,Young Adult (18-29),Luxury (£60+),Southampton,1st Class,Did Not Survive
+1169,0,2,"West, Mr. Samuel",male,32.3,1,0,394535,16.92,Unknown,C,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Cherbourg,2nd Class,Did Not Survive
+1170,0,3,"Sandstrom, Master. George",male,12.0,2,1,321192,26.02,Unknown,C,Master,0,U,4,0,Small (2-4),Teen (12-17),High (£25-60),Cherbourg,3rd Class,Did Not Survive
+1171,0,2,"McGowan, Mr. Harold",male,36.0,0,0,131772,32.3,Unknown,C,Mr,0,U,1,1,Solo,Adult (30-54),High (£25-60),Cherbourg,2nd Class,Did Not Survive
+1172,0,3,"Dowdell, Mr. Oscar",male,22.0,2,0,85076,10.59,Unknown,Q,Mr,0,U,3,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Queenstown,3rd Class,Did Not Survive
+1173,0,3,"West, Mr. Harold",male,27.0,0,0,62149,12.42,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1174,0,3,"Todoroff, Miss. Helen",female,19.2,0,1,327807,8.24,Unknown,S,Miss,0,U,2,0,Small (2-4),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+1175,0,3,"Fortune, Mr. Albert",male,27.8,0,0,293026,13.67,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1176,0,3,"Panula, Master. Robert",male,12.0,3,2,SOTON/OQ 233610,12.71,Unknown,C,Master,0,U,6,0,Large (5+),Teen (12-17),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive
+1177,1,3,"Vestrom, Master. Arthur",male,12.0,3,1,236631,18.46,Unknown,Q,Master,0,U,5,0,Large (5+),Teen (12-17),Medium (£10-25),Queenstown,3rd Class,Survived
+1178,1,3,"Andreasson, Miss. Margaret",female,12.0,2,2,126623,42.0,Unknown,Q,Miss,0,U,5,0,Large (5+),Teen (12-17),High (£25-60),Queenstown,3rd Class,Survived
+1179,0,3,"Backstrom, Mr. Thomas",male,39.7,0,0,237214,15.11,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1180,0,2,"Staneff, Mr. James",male,40.9,1,0,W./C. 14178,22.25,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,2nd Class,Did Not Survive
+1181,0,3,"Emir, Mr. Alfred",male,29.0,3,0,108096,8.47,Unknown,S,Mr,0,U,4,0,Small (2-4),Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+1182,1,1,"Jenkin, Mrs. Bertha",female,74.1,0,0,267263,130.42,B46,C,Mrs,1,B,1,1,Solo,Senior (55+),Luxury (£60+),Cherbourg,1st Class,Survived
+1183,0,1,"Backstrom, Mr. Walter",male,38.7,1,1,W./C. 104405,39.18,Unknown,S,Mr,0,U,3,0,Small (2-4),Adult (30-54),High (£25-60),Southampton,1st Class,Did Not Survive
+1184,0,3,"Moubarek, Master. Karl",male,12.0,2,2,294905,22.39,Unknown,S,Master,0,U,5,0,Large (5+),Teen (12-17),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1185,1,1,"Cann, Lady. Louise",female,24.8,0,1,PC 357297,252.64,B119,C,Rare,1,B,2,0,Small (2-4),Young Adult (18-29),Luxury (£60+),Cherbourg,1st Class,Survived
+1186,0,2,"Faunthorpe, Mr. Edward",male,23.5,3,0,SC/Paris 266468,40.52,Unknown,S,Mr,0,U,4,0,Small (2-4),Young Adult (18-29),High (£25-60),Southampton,2nd Class,Did Not Survive
+1187,1,1,"O'Dwyer, Mrs. Louise",female,44.8,0,2,STON/O2. 147156,123.56,D101,S,Mrs,1,D,3,0,Small (2-4),Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+1188,0,3,"McCarthy, Master. Harold",male,12.0,1,1,124791,6.93,Unknown,S,Master,0,U,3,0,Small (2-4),Teen (12-17),Low (<£10),Southampton,3rd Class,Did Not Survive
+1189,0,3,"Caldwell, Mr. Albert",male,42.0,0,0,67837,6.71,Unknown,C,Mr,0,U,1,1,Solo,Adult (30-54),Low (<£10),Cherbourg,3rd Class,Did Not Survive
+1190,1,1,"Heikkinen, Miss. Laina",female,36.9,1,0,STON/O2. 194916,15.72,E17,S,Miss,1,E,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,1st Class,Survived
+1191,0,3,"Emir, Mr. Albert",male,27.8,0,0,PC 162141,6.77,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+1192,0,3,"Glynn, Mr. Owen",male,30.4,1,0,S.O./P.P. 63750,24.47,Unknown,S,Mr,0,U,2,0,Small (2-4),Adult (30-54),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1193,1,1,"Futrelle, Miss. Clara",female,27.6,0,0,152846,69.71,D103,C,Miss,1,D,1,1,Solo,Young Adult (18-29),Luxury (£60+),Cherbourg,1st Class,Survived
+1194,1,3,"Sandstrom, Mr. Thomas",male,54.9,0,0,394113,15.39,Unknown,S,Mr,0,U,1,1,Solo,Adult (30-54),Medium (£10-25),Southampton,3rd Class,Survived
+1195,0,3,"Masselmani, Mr. Charles",male,27.0,0,0,111860,16.7,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1196,1,1,"Heikkinen, Mr. Richard",male,30.6,0,0,A/5 353959,128.99,D75,S,Mr,1,D,1,1,Solo,Adult (30-54),Luxury (£60+),Southampton,1st Class,Survived
+1197,1,3,"Mamee, Miss. Jane",female,16.3,3,4,275600,29.83,Unknown,S,Miss,0,U,8,0,Large (5+),Teen (12-17),High (£25-60),Southampton,3rd Class,Survived
+1198,0,3,"Panula, Mr. Charles",male,18.0,1,0,23050,17.93,Unknown,S,Mr,0,U,2,0,Small (2-4),Young Adult (18-29),Medium (£10-25),Southampton,3rd Class,Did Not Survive
+1199,0,3,"Slocovski, Mr. Richard",male,27.5,0,0,53848,8.53,Unknown,S,Mr,0,U,1,1,Solo,Young Adult (18-29),Low (<£10),Southampton,3rd Class,Did Not Survive
+1200,0,3,"Glynn, Mr. Henry",male,25.3,0,0,258258,13.7,Unknown,C,Mr,0,U,1,1,Solo,Young Adult (18-29),Medium (£10-25),Cherbourg,3rd Class,Did Not Survive

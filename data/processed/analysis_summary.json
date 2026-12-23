@@ -1,0 +1,437 @@
+{
+  "total_passengers": 1200,
+  "survived_count": 462,
+  "died_count": 738,
+  "survival_rate_pct": 38.5,
+  "female_pct": 32.3,
+  "male_pct": 67.7,
+  "by_sex": [
+    {
+      "label": "female",
+      "total": 388,
+      "survived": 298,
+      "died": 90,
+      "rate_pct": 76.8
+    },
+    {
+      "label": "male",
+      "total": 812,
+      "survived": 164,
+      "died": 648,
+      "rate_pct": 20.2
+    }
+  ],
+  "by_class": [
+    {
+      "label": "1st Class",
+      "total": 292,
+      "survived": 203,
+      "died": 89,
+      "rate_pct": 69.5
+    },
+    {
+      "label": "2nd Class",
+      "total": 268,
+      "survived": 113,
+      "died": 155,
+      "rate_pct": 42.2
+    },
+    {
+      "label": "3rd Class",
+      "total": 640,
+      "survived": 146,
+      "died": 494,
+      "rate_pct": 22.8
+    }
+  ],
+  "by_age_group": [
+    {
+      "label": "Child (0-11)",
+      "total": 83,
+      "survived": 54,
+      "died": 29,
+      "rate_pct": 65.1
+    },
+    {
+      "label": "Teen (12-17)",
+      "total": 230,
+      "survived": 73,
+      "died": 157,
+      "rate_pct": 31.7
+    },
+    {
+      "label": "Young Adult (18-29)",
+      "total": 408,
+      "survived": 133,
+      "died": 275,
+      "rate_pct": 32.6
+    },
+    {
+      "label": "Adult (30-54)",
+      "total": 447,
+      "survived": 185,
+      "died": 262,
+      "rate_pct": 41.4
+    },
+    {
+      "label": "Senior (55+)",
+      "total": 32,
+      "survived": 17,
+      "died": 15,
+      "rate_pct": 53.1
+    }
+  ],
+  "by_embarked": [
+    {
+      "label": "Cherbourg",
+      "total": 240,
+      "survived": 109,
+      "died": 131,
+      "rate_pct": 45.4
+    },
+    {
+      "label": "Queenstown",
+      "total": 101,
+      "survived": 32,
+      "died": 69,
+      "rate_pct": 31.7
+    },
+    {
+      "label": "Southampton",
+      "total": 859,
+      "survived": 321,
+      "died": 538,
+      "rate_pct": 37.4
+    }
+  ],
+  "by_family": [
+    {
+      "label": "Solo",
+      "total": 460,
+      "survived": 156,
+      "died": 304,
+      "rate_pct": 33.9
+    },
+    {
+      "label": "Small (2-4)",
+      "total": 595,
+      "survived": 258,
+      "died": 337,
+      "rate_pct": 43.4
+    },
+    {
+      "label": "Large (5+)",
+      "total": 145,
+      "survived": 48,
+      "died": 97,
+      "rate_pct": 33.1
+    }
+  ],
+  "by_fare_band": [
+    {
+      "label": "Low (<\u00a310)",
+      "total": 219,
+      "survived": 51,
+      "died": 168,
+      "rate_pct": 23.3
+    },
+    {
+      "label": "Medium (\u00a310-25)",
+      "total": 559,
+      "survived": 159,
+      "died": 400,
+      "rate_pct": 28.4
+    },
+    {
+      "label": "High (\u00a325-60)",
+      "total": 222,
+      "survived": 109,
+      "died": 113,
+      "rate_pct": 49.1
+    },
+    {
+      "label": "Luxury (\u00a360+)",
+      "total": 200,
+      "survived": 143,
+      "died": 57,
+      "rate_pct": 71.5
+    }
+  ],
+  "by_title": [
+    {
+      "label": "Mrs",
+      "total": 106,
+      "survived": 81,
+      "died": 25,
+      "rate_pct": 76.4
+    },
+    {
+      "label": "Miss",
+      "total": 261,
+      "survived": 198,
+      "died": 63,
+      "rate_pct": 75.9
+    },
+    {
+      "label": "Master",
+      "total": 169,
+      "survived": 45,
+      "died": 124,
+      "rate_pct": 26.6
+    },
+    {
+      "label": "Rare",
+      "total": 43,
+      "survived": 25,
+      "died": 18,
+      "rate_pct": 58.1
+    },
+    {
+      "label": "Mr",
+      "total": 621,
+      "survived": 113,
+      "died": 508,
+      "rate_pct": 18.2
+    }
+  ],
+  "by_cabin": [
+    {
+      "label": "Cabin Recorded",
+      "total": 288,
+      "survived": 183,
+      "died": 105,
+      "rate_pct": 63.5
+    },
+    {
+      "label": "No Cabin",
+      "total": 912,
+      "survived": 279,
+      "died": 633,
+      "rate_pct": 30.6
+    }
+  ],
+  "sex_class_heatmap": {
+    "sexes": [
+      "Female",
+      "Male"
+    ],
+    "classes": [
+      "1st Class",
+      "2nd Class",
+      "3rd Class"
+    ],
+    "rates": [
+      [
+        93.8,
+        76.5,
+        63.4
+      ],
+      [
+        50.3,
+        22.4,
+        9.2
+      ]
+    ],
+    "counts": [
+      [
+        129,
+        98,
+        161
+      ],
+      [
+        163,
+        170,
+        479
+      ]
+    ]
+  },
+  "class_age_heatmap": {
+    "classes": [
+      "1st Class",
+      "2nd Class",
+      "3rd Class"
+    ],
+    "age_groups": [
+      "Child",
+      "Teen",
+      "Young Adult",
+      "Adult",
+      "Senior"
+    ],
+    "rates": [
+      [
+        96.4,
+        75.0,
+        69.8,
+        65.3,
+        64.0
+      ],
+      [
+        71.4,
+        60.0,
+        43.4,
+        34.1,
+        16.7
+      ],
+      [
+        41.5,
+        21.3,
+        22.6,
+        20.0,
+        0.0
+      ]
+    ],
+    "counts": [
+      [
+        28,
+        16,
+        53,
+        170,
+        25
+      ],
+      [
+        14,
+        40,
+        76,
+        132,
+        6
+      ],
+      [
+        41,
+        174,
+        279,
+        145,
+        1
+      ]
+    ]
+  },
+  "age_stats": {
+    "mean": 27.4,
+    "median": 27.0,
+    "min": 0.6,
+    "max": 74.1,
+    "survived_mean": 27.8,
+    "died_mean": 27.1
+  },
+  "fare_stats": {
+    "mean": 37.16,
+    "median": 18.05,
+    "max": 434.44,
+    "survived_mean": 56.0,
+    "died_mean": 25.37
+  },
+  "corr_matrix": {
+    "columns": [
+      "Survived",
+      "IsFemale",
+      "Pclass",
+      "Age",
+      "SibSp",
+      "Parch",
+      "FamilySize",
+      "Fare",
+      "HasCabin"
+    ],
+    "values": [
+      [
+        1.0,
+        0.544,
+        -0.393,
+        0.024,
+        0.025,
+        0.002,
+        0.018,
+        0.298,
+        0.289
+      ],
+      [
+        0.544,
+        1.0,
+        -0.172,
+        0.03,
+        -0.005,
+        -0.031,
+        -0.022,
+        0.079,
+        0.15
+      ],
+      [
+        -0.393,
+        -0.172,
+        1.0,
+        -0.36,
+        0.092,
+        0.15,
+        0.151,
+        -0.671,
+        -0.634
+      ],
+      [
+        0.024,
+        0.03,
+        -0.36,
+        1.0,
+        -0.322,
+        -0.351,
+        -0.426,
+        0.193,
+        0.206
+      ],
+      [
+        0.025,
+        -0.005,
+        0.092,
+        -0.322,
+        1.0,
+        0.238,
+        0.823,
+        0.007,
+        -0.049
+      ],
+      [
+        0.002,
+        -0.031,
+        0.15,
+        -0.351,
+        0.238,
+        1.0,
+        0.747,
+        -0.0,
+        -0.091
+      ],
+      [
+        0.018,
+        -0.022,
+        0.151,
+        -0.426,
+        0.823,
+        0.747,
+        1.0,
+        0.005,
+        -0.086
+      ],
+      [
+        0.298,
+        0.079,
+        -0.671,
+        0.193,
+        0.007,
+        -0.0,
+        0.005,
+        1.0,
+        0.456
+      ],
+      [
+        0.289,
+        0.15,
+        -0.634,
+        0.206,
+        -0.049,
+        -0.091,
+        -0.086,
+        0.456,
+        1.0
+      ]
+    ]
+  }
+}

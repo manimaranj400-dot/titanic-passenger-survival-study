@@ -1,0 +1,35 @@
+{
+  "raw_file": "titanic_raw.csv",
+  "cleaned_file": "titanic_cleaned.csv",
+  "initial_rows": 1224,
+  "initial_cols": 12,
+  "final_rows": 1200,
+  "final_cols": 23,
+  "exact_duplicates_found": 24,
+  "duplicates_removed": 24,
+  "initial_missing_by_column": {
+    "Age": 232,
+    "Fare": 10,
+    "Cabin": 934,
+    "Embarked": 15
+  },
+  "initial_total_missing_cells": 1191,
+  "final_total_missing_cells": 0,
+  "whitespace_cells_trimmed": 46,
+  "casing_cells_normalized": 40,
+  "outlier_ages_fixed": 2,
+  "outlier_fares_fixed": 2,
+  "engineered_columns": [
+    "Title",
+    "HasCabin",
+    "Deck",
+    "FamilySize",
+    "IsAlone",
+    "FamilyCategory",
+    "AgeGroup",
+    "FareBand",
+    "EmbarkedPort",
+    "ClassLabel",
+    "SurvivedLabel"
+  ]
+}
