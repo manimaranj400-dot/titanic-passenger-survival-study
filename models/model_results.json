@@ -1,0 +1,621 @@
+{
+  "train_size": 960,
+  "test_size": 240,
+  "num_features": 17,
+  "positive_rate_pct": 38.5,
+  "models": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.7708,
+      "precision": 0.7128,
+      "recall": 0.7053,
+      "f1": 0.709,
+      "roc_auc": 0.8615,
+      "roc_curve": [
+        {
+          "fpr": 0.0,
+          "tpr": 0.0
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.053
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.158
+        },
+        {
+          "fpr": 0.007,
+          "tpr": 0.221
+        },
+        {
+          "fpr": 0.007,
+          "tpr": 0.263
+        },
+        {
+          "fpr": 0.014,
+          "tpr": 0.347
+        },
+        {
+          "fpr": 0.021,
+          "tpr": 0.4
+        },
+        {
+          "fpr": 0.028,
+          "tpr": 0.474
+        },
+        {
+          "fpr": 0.048,
+          "tpr": 0.558
+        },
+        {
+          "fpr": 0.103,
+          "tpr": 0.568
+        },
+        {
+          "fpr": 0.124,
+          "tpr": 0.632
+        },
+        {
+          "fpr": 0.145,
+          "tpr": 0.674
+        },
+        {
+          "fpr": 0.186,
+          "tpr": 0.705
+        },
+        {
+          "fpr": 0.193,
+          "tpr": 0.726
+        },
+        {
+          "fpr": 0.2,
+          "tpr": 0.789
+        },
+        {
+          "fpr": 0.214,
+          "tpr": 0.821
+        },
+        {
+          "fpr": 0.241,
+          "tpr": 0.853
+        },
+        {
+          "fpr": 0.269,
+          "tpr": 0.853
+        },
+        {
+          "fpr": 0.303,
+          "tpr": 0.853
+        },
+        {
+          "fpr": 0.324,
+          "tpr": 0.863
+        },
+        {
+          "fpr": 0.386,
+          "tpr": 0.895
+        },
+        {
+          "fpr": 0.503,
+          "tpr": 0.926
+        },
+        {
+          "fpr": 0.683,
+          "tpr": 0.947
+        },
+        {
+          "fpr": 0.966,
+          "tpr": 0.989
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        }
+      ],
+      "confusion_matrix": {
+        "tp": 67,
+        "tn": 118,
+        "fp": 27,
+        "fn": 28
+      }
+    },
+    {
+      "model": "Boosted Stumps (GBDT)",
+      "accuracy": 0.8083,
+      "precision": 0.7526,
+      "recall": 0.7684,
+      "f1": 0.7604,
+      "roc_auc": 0.8671,
+      "roc_curve": [
+        {
+          "fpr": 0.0,
+          "tpr": 0.0
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.042
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.095
+        },
+        {
+          "fpr": 0.007,
+          "tpr": 0.221
+        },
+        {
+          "fpr": 0.007,
+          "tpr": 0.284
+        },
+        {
+          "fpr": 0.007,
+          "tpr": 0.305
+        },
+        {
+          "fpr": 0.007,
+          "tpr": 0.347
+        },
+        {
+          "fpr": 0.021,
+          "tpr": 0.463
+        },
+        {
+          "fpr": 0.028,
+          "tpr": 0.505
+        },
+        {
+          "fpr": 0.083,
+          "tpr": 0.568
+        },
+        {
+          "fpr": 0.131,
+          "tpr": 0.653
+        },
+        {
+          "fpr": 0.152,
+          "tpr": 0.716
+        },
+        {
+          "fpr": 0.159,
+          "tpr": 0.747
+        },
+        {
+          "fpr": 0.172,
+          "tpr": 0.779
+        },
+        {
+          "fpr": 0.186,
+          "tpr": 0.789
+        },
+        {
+          "fpr": 0.214,
+          "tpr": 0.821
+        },
+        {
+          "fpr": 0.248,
+          "tpr": 0.821
+        },
+        {
+          "fpr": 0.276,
+          "tpr": 0.853
+        },
+        {
+          "fpr": 0.283,
+          "tpr": 0.863
+        },
+        {
+          "fpr": 0.297,
+          "tpr": 0.863
+        },
+        {
+          "fpr": 0.338,
+          "tpr": 0.874
+        },
+        {
+          "fpr": 0.483,
+          "tpr": 0.937
+        },
+        {
+          "fpr": 0.793,
+          "tpr": 0.968
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        }
+      ],
+      "confusion_matrix": {
+        "tp": 73,
+        "tn": 121,
+        "fp": 24,
+        "fn": 22
+      }
+    },
+    {
+      "model": "Gaussian Naive Bayes",
+      "accuracy": 0.7542,
+      "precision": 0.6452,
+      "recall": 0.8421,
+      "f1": 0.7306,
+      "roc_auc": 0.8406,
+      "roc_curve": [
+        {
+          "fpr": 0.0,
+          "tpr": 0.0
+        },
+        {
+          "fpr": 0.159,
+          "tpr": 0.716
+        },
+        {
+          "fpr": 0.221,
+          "tpr": 0.789
+        },
+        {
+          "fpr": 0.248,
+          "tpr": 0.811
+        },
+        {
+          "fpr": 0.255,
+          "tpr": 0.811
+        },
+        {
+          "fpr": 0.269,
+          "tpr": 0.811
+        },
+        {
+          "fpr": 0.269,
+          "tpr": 0.811
+        },
+        {
+          "fpr": 0.283,
+          "tpr": 0.821
+        },
+        {
+          "fpr": 0.29,
+          "tpr": 0.821
+        },
+        {
+          "fpr": 0.29,
+          "tpr": 0.842
+        },
+        {
+          "fpr": 0.29,
+          "tpr": 0.842
+        },
+        {
+          "fpr": 0.303,
+          "tpr": 0.842
+        },
+        {
+          "fpr": 0.303,
+          "tpr": 0.842
+        },
+        {
+          "fpr": 0.303,
+          "tpr": 0.842
+        },
+        {
+          "fpr": 0.31,
+          "tpr": 0.842
+        },
+        {
+          "fpr": 0.31,
+          "tpr": 0.842
+        },
+        {
+          "fpr": 0.31,
+          "tpr": 0.842
+        },
+        {
+          "fpr": 0.31,
+          "tpr": 0.853
+        },
+        {
+          "fpr": 0.317,
+          "tpr": 0.853
+        },
+        {
+          "fpr": 0.317,
+          "tpr": 0.853
+        },
+        {
+          "fpr": 0.317,
+          "tpr": 0.853
+        },
+        {
+          "fpr": 0.317,
+          "tpr": 0.863
+        },
+        {
+          "fpr": 0.317,
+          "tpr": 0.863
+        },
+        {
+          "fpr": 0.324,
+          "tpr": 0.863
+        },
+        {
+          "fpr": 0.338,
+          "tpr": 0.863
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        }
+      ],
+      "confusion_matrix": {
+        "tp": 80,
+        "tn": 101,
+        "fp": 44,
+        "fn": 15
+      }
+    },
+    {
+      "model": "KNN (k=11)",
+      "accuracy": 0.8042,
+      "precision": 0.7449,
+      "recall": 0.7684,
+      "f1": 0.7565,
+      "roc_auc": 0.8521,
+      "roc_curve": [
+        {
+          "fpr": 0.0,
+          "tpr": 0.158
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.158
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.158
+        },
+        {
+          "fpr": 0.007,
+          "tpr": 0.253
+        },
+        {
+          "fpr": 0.007,
+          "tpr": 0.253
+        },
+        {
+          "fpr": 0.021,
+          "tpr": 0.347
+        },
+        {
+          "fpr": 0.021,
+          "tpr": 0.347
+        },
+        {
+          "fpr": 0.083,
+          "tpr": 0.589
+        },
+        {
+          "fpr": 0.083,
+          "tpr": 0.589
+        },
+        {
+          "fpr": 0.083,
+          "tpr": 0.589
+        },
+        {
+          "fpr": 0.145,
+          "tpr": 0.695
+        },
+        {
+          "fpr": 0.145,
+          "tpr": 0.695
+        },
+        {
+          "fpr": 0.172,
+          "tpr": 0.768
+        },
+        {
+          "fpr": 0.172,
+          "tpr": 0.768
+        },
+        {
+          "fpr": 0.228,
+          "tpr": 0.811
+        },
+        {
+          "fpr": 0.228,
+          "tpr": 0.811
+        },
+        {
+          "fpr": 0.255,
+          "tpr": 0.842
+        },
+        {
+          "fpr": 0.255,
+          "tpr": 0.842
+        },
+        {
+          "fpr": 0.255,
+          "tpr": 0.842
+        },
+        {
+          "fpr": 0.338,
+          "tpr": 0.874
+        },
+        {
+          "fpr": 0.338,
+          "tpr": 0.874
+        },
+        {
+          "fpr": 0.531,
+          "tpr": 0.905
+        },
+        {
+          "fpr": 0.531,
+          "tpr": 0.905
+        },
+        {
+          "fpr": 0.759,
+          "tpr": 0.958
+        },
+        {
+          "fpr": 0.759,
+          "tpr": 0.958
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        }
+      ],
+      "confusion_matrix": {
+        "tp": 73,
+        "tn": 120,
+        "fp": 25,
+        "fn": 22
+      }
+    }
+  ],
+  "top_features": [
+    {
+      "feature": "IsFemale",
+      "weight": 0.6297,
+      "abs_weight": 0.6297
+    },
+    {
+      "feature": "IsPclass1",
+      "weight": 0.5077,
+      "abs_weight": 0.5077
+    },
+    {
+      "feature": "Title_Miss",
+      "weight": 0.4799,
+      "abs_weight": 0.4799
+    },
+    {
+      "feature": "LogFare",
+      "weight": 0.3131,
+      "abs_weight": 0.3131
+    },
+    {
+      "feature": "Title_Mrs",
+      "weight": 0.2832,
+      "abs_weight": 0.2832
+    },
+    {
+      "feature": "IsChild",
+      "weight": 0.2453,
+      "abs_weight": 0.2453
+    },
+    {
+      "feature": "IsPclass2",
+      "weight": 0.2235,
+      "abs_weight": 0.2235
+    },
+    {
+      "feature": "HasCabin",
+      "weight": 0.1926,
+      "abs_weight": 0.1926
+    },
+    {
+      "feature": "IsAlone",
+      "weight": -0.146,
+      "abs_weight": 0.146
+    },
+    {
+      "feature": "Age",
+      "weight": -0.1124,
+      "abs_weight": 0.1124
+    },
+    {
+      "feature": "IsEmbC",
+      "weight": -0.0971,
+      "abs_weight": 0.0971
+    },
+    {
+      "feature": "IsEmbQ",
+      "weight": 0.0767,
+      "abs_weight": 0.0767
+    },
+    {
+      "feature": "Title_Rare",
+      "weight": 0.0535,
+      "abs_weight": 0.0535
+    },
+    {
+      "feature": "SibSp",
+      "weight": -0.0285,
+      "abs_weight": 0.0285
+    },
+    {
+      "feature": "Parch",
+      "weight": 0.0205,
+      "abs_weight": 0.0205
+    },
+    {
+      "feature": "FamilySize",
+      "weight": -0.0072,
+      "abs_weight": 0.0072
+    },
+    {
+      "feature": "Title_Master",
+      "weight": 0.0036,
+      "abs_weight": 0.0036
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": 1,
+      "count": 225,
+      "survival_rate_pct": 68.4,
+      "avg_pclass": 2.59,
+      "avg_age": 26.7,
+      "avg_fare": 16.16,
+      "avg_family": 2.0,
+      "female_pct": 100.0,
+      "name": "Female Priority Group"
+    },
+    {
+      "cluster_id": 2,
+      "count": 293,
+      "survival_rate_pct": 67.9,
+      "avg_pclass": 1.04,
+      "avg_age": 35.9,
+      "avg_fare": 99.98,
+      "avg_family": 2.08,
+      "female_pct": 43.3,
+      "name": "First-Class Elite"
+    },
+    {
+      "cluster_id": 0,
+      "count": 241,
+      "survival_rate_pct": 26.1,
+      "avg_pclass": 2.78,
+      "avg_age": 14.8,
+      "avg_fare": 20.71,
+      "avg_family": 4.71,
+      "female_pct": 14.9,
+      "name": "Travelling Families"
+    },
+    {
+      "cluster_id": 3,
+      "count": 441,
+      "survival_rate_pct": 10.4,
+      "avg_pclass": 2.7,
+      "avg_age": 29.0,
+      "avg_fare": 15.13,
+      "avg_family": 1.6,
+      "female_pct": 0.0,
+      "name": "Solo Steerage Men"
+    }
+  ]
+}
